@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030305">
+    <title>aliverse.ir | جهان علی هنری — امپراطوری سلطنتی گیمینگ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Vazirmatn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ============ DARK ROYAL GOTHIC GAMING GOD-MODE TOKENS ============ */
+        :root {
+            --void: #030305;
+            --obsidian: #0A0A0F;
+            --gold-1: #BF953F;
+            --gold-2: #FCF6BA;
+            --gold-3: #B38728;
+            --gold-4: #AA771C;
+            --crimson: #991B1B;
+            --crimson-bright: #DC2626;
+            --border-gold: rgba(191, 149, 63, 0.28);
+            --border-gold-strong: rgba(252, 246, 186, 0.55);
+            --text-main: #F5F2EB;
+            --text-muted: #A39B8B;
+        }
+
+        * { font-family: 'Vazirmatn', sans-serif; box-sizing: border-box; }
+
+        body {
+            background-color: var(--void);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.7;
+            background-image:
+                radial-gradient(ellipse 80% 50% at 50% -10%, rgba(153, 27, 27, 0.28), transparent 60%),
+                radial-gradient(ellipse 60% 45% at 88% 88%, rgba(191, 149, 63, 0.14), transparent 55%);
+        }
+
+        #royalCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 42%, var(--gold-3) 72%, var(--gold-4) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .royal-card {
+            position: relative;
+            background: linear-gradient(160deg, rgba(16, 16, 24, 0.93) 0%, rgba(7, 7, 11, 0.97) 100%);
+            border: 1px solid var(--border-gold);
+            box-shadow: 0 12px 38px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(252, 246, 186, 0.08);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .royal-card:hover {
+            border-color: rgba(252, 246, 186, 0.45);
+            box-shadow: 0 16px 46px rgba(0, 0, 0, 0.85), 0 0 24px rgba(153, 27, 27, 0.2);
+        }
+
+        .gothic-corner::after {
+            content: "";
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 14px;
+            height: 14px;
+            border-top: 2px solid var(--gold-1);
+            border-right: 2px solid var(--gold-1);
+            pointer-events: none;
+            opacity: 0.78;
+        }
+
+        .gold-btn {
+            background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 50%, var(--gold-3) 100%);
+            color: #090704;
+            font-weight: 800;
+            box-shadow: 0 6px 20px rgba(191, 149, 63, 0.28);
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+        .gold-btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+
+        .crimson-btn {
+            background: linear-gradient(135deg, #7F1D1D 0%, #DC2626 100%);
+            color: #FFF5F5;
+            font-weight: 700;
+            border: 1px solid rgba(252, 165, 165, 0.25);
+            box-shadow: 0 4px 18px rgba(153, 27, 27, 0.45);
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+        .crimson-btn:hover { transform: translateY(-1px); filter: brightness(1.1); }
+
+        .ghost-btn {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-gold);
+            color: var(--text-main);
+            transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+        }
+        .ghost-btn:hover {
+            border-color: var(--border-gold-strong);
+            background: rgba(191, 149, 63, 0.12);
+            color: var(--gold-2);
+        }
+
+        .nav-tab {
+            color: var(--text-muted);
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .nav-tab:hover { color: var(--text-main); }
+        .nav-tab.active {
+            color: var(--gold-2);
+            border-bottom-color: var(--gold-1);
+            text-shadow: 0 0 12px rgba(191, 149, 63, 0.45);
+        }
+
+        .sub-tab {
+            color: var(--text-muted);
+            border: 1px solid transparent;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+        }
+        .sub-tab:hover { color: var(--text-main); background: rgba(255, 255, 255, 0.04); }
+        .sub-tab.active {
+            color: #090704;
+            background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 100%);
+            font-weight: 800;
+        }
+
+        .view-fade { animation: viewEnter 0.25s ease forwards; }
+        @keyframes viewEnter {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .royal-input {
+            background: rgba(3, 3, 5, 0.88);
+            border: 1px solid var(--border-gold);
+            color: var(--text-main);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .royal-input:focus {
+            outline: none;
+            border-color: var(--gold-2);
+            box-shadow: 0 0 0 3px rgba(191, 149, 63, 0.16);
+        }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: var(--void); }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(var(--gold-1), var(--crimson)); border-radius: 999px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Rising Golden & Crimson Embers Canvas -->
+    <canvas id="royalCanvas"></canvas>
+
+    <!-- Hidden File Inputs for Persistent Photos -->
+    <input id="photoFileInput" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
+    <input id="pcPhotoFileInput" type="file" accept="image/*" class="hidden" onchange="handlePcPhotoUpload(event)">
+    <input id="clanAvatarFileInput" type="file" accept="image/*" class="hidden" onchange="handleClanAvatarUpload(event)">
+
+    <!-- Sticky Header & Navigation -->
+    <header class="sticky top-0 z-40 border-b border-[var(--border-gold)] bg-[#030305]/92 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
+            <!-- Brand Crest -->
+            <button onclick="switchView('home')" class="flex items-center gap-2.5 shrink-0 text-right">
+                <div class="w-9 h-9 rounded-xl border border-[var(--border-gold)] bg-gradient-to-br from-[#1b1407] to-[#2c0808] flex items-center justify-center">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                        <defs><linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF6BA"/><stop offset="100%" stop-color="#BF953F"/></linearGradient></defs>
+                        <path d="M3 18L5 8L9.5 12L12 4L14.5 12L19 8L21 18H3Z" fill="url(#cg1)" stroke="#991B1B" stroke-width="0.9"/>
+                    </svg>
+                </div>
+                <div class="leading-none">
+                    <div class="font-black text-sm tracking-wide gold-text">aliverse.ir</div>
+                    <div class="text-[10px] text-[var(--text-muted)] mt-0.5">جهان علی هنری</div>
+                </div>
+            </button>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-1 h-full">
+                <button onclick="switchView('home')" data-view="home" class="nav-tab active h-full px-3 text-xs font-semibold flex items-center">خانه</button>
+                <button onclick="switchView('clan')" data-view="clan" class="nav-tab h-full px-3 text-xs font-semibold flex items-center">کلن VØX・Vanta</button>
+                <button onclick="switchView('rig')" data-view="rig" class="nav-tab h-full px-3 text-xs font-semibold flex items-center">سیستم من</button>
+                <button onclick="switchView('tools')" data-view="tools" class="nav-tab h-full px-3 text-xs font-semibold flex items-center">اخبار و ابزار گیمینگ</button>
+                <button onclick="switchView('religious')" data-view="religious" class="nav-tab h-full px-3 text-xs font-semibold flex items-center">مذهبی و تقویم</button>
+                <button id="navLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden nav-tab h-full px-3 text-xs font-bold gold-text items-center gap-1">
+                    <svg class="w-3.5 h-3.5 text-red-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/></svg>
+                    پنل لیدر
+                </button>
+            </nav>
+
+            <!-- Header Actions: Install PWA + Auth Status Pill -->
+            <div class="flex items-center gap-2 shrink-0">
+                <button id="installAppBtn" onclick="installPWA()" class="gold-btn px-3 py-1.5 rounded-xl text-[11px] flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span class="hidden sm:inline">نصب برنامه</span>
+                </button>
+                <button id="headerAuthOpenBtn" onclick="openAuthGate()" class="ghost-btn px-3 py-1.5 rounded-xl text-[11px] font-bold">ورود / ثبت‌نام</button>
+                <div id="headerUserPill" class="hidden items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0b0b12] border border-[var(--border-gold)] text-[11px]">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span id="headerUserName" class="font-bold gold-text max-w-[90px] truncate">کاربر</span>
+                    <button onclick="logoutUser()" class="text-red-400 hover:text-red-300 font-bold" title="خروج">✕</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Scrollable Nav -->
+        <div class="lg:hidden flex items-center gap-1 overflow-x-auto px-3 pb-2 border-t border-white/5 pt-1.5">
+            <button onclick="switchView('home')" data-view="home" class="sub-tab active px-3 py-1.5 rounded-xl text-[11px]">خانه</button>
+            <button onclick="switchView('clan')" data-view="clan" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">کلن VØX・Vanta</button>
+            <button onclick="switchView('rig')" data-view="rig" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">سیستم من</button>
+            <button onclick="switchView('tools')" data-view="tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">اخبار و ابزار</button>
+            <button onclick="switchView('religious')" data-view="religious" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مذهبی و تقویم</button>
+            <button id="mNavLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden sub-tab px-3 py-1.5 rounded-xl text-[11px] gold-text">پنل لیدر</button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-3 sm:px-5 py-6 md:py-8 space-y-6">
+
+        <!-- ================= 1. HOME & PROFILE ================= -->
+        <section id="view-home" class="app-view view-fade space-y-6">
+            <div class="royal-card gothic-corner rounded-3xl p-6 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/60 border border-red-800/60 text-[11px] font-bold text-red-300">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+                        پورتال رسمی علی هنری • Cloudflare Pages Ready
+                    </div>
+                    <h1 class="text-3xl md:text-5xl font-black leading-tight">
+                        امپراطوری گیمینگ <span class="gold-text">aliverse.ir</span>
+                    </h1>
+                    <p class="text-sm text-[var(--text-muted)] max-w-xl leading-7">
+                        پایگاه رسمی <b class="text-white">علی هنری</b> و کلن <b class="gold-text">VØX・Vanta</b>. پروفایل حرفه‌ای اعضای کلن، جدول امتیازدهی هوشمند، ماموریت‌های هفتگی، اطلاعیه‌ها، مسابقات و ابزارهای گیمینگ در یک فضای Dark Royal Gothic.
+                    </p>
+                    <div class="flex flex-wrap gap-2.5 pt-2">
+                        <button onclick="switchView('clan')" class="crimson-btn px-6 py-3 rounded-xl text-xs">ورود به پورتال کلن VØX・Vanta</button>
+                        <button onclick="switchView('rig')" class="gold-btn px-5 py-3 rounded-xl text-xs">مشاهده سیستم گیمینگ</button>
+                        <button onclick="copyText('@Soulless1388', 'آیدی ارتباطی')" class="ghost-btn px-5 py-3 rounded-xl text-xs font-mono">کپی آیدی @Soulless1388</button>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 flex flex-col items-center gap-4">
+                    <div class="relative w-44 h-44 rounded-3xl p-1.5" style="background:linear-gradient(135deg,#BF953F,#991B1B,#FCF6BA);">
+                        <div class="w-full h-full rounded-[20px] overflow-hidden bg-[#050508] flex items-center justify-center">
+                            <img id="heroAvatarImg" src="1791385408965.png" alt="علی هنری" class="w-full h-full object-cover" onerror="this.classList.add('hidden'); document.getElementById('heroAvatarFallback').classList.remove('hidden');">
+                            <div id="heroAvatarFallback" class="hidden w-full h-full flex flex-col items-center justify-center text-center p-4">
+                                <span class="text-4xl font-black gold-text">AH</span>
+                                <span class="text-[10px] text-[var(--text-muted)] mt-1">علی هنری</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-2 text-[11px]">
+                        <button onclick="copyText('Ali1388Honary', 'آپارات')" class="ghost-btn px-3 py-1.5 rounded-xl font-mono">آپارات: <span class="gold-text">Ali1388Honary</span></button>
+                        <button onclick="copyText('alihonari1388', 'یوتیوب')" class="ghost-btn px-3 py-1.5 rounded-xl font-mono">یوتیوب: <span class="gold-text">alihonari1388</span></button>
+                        <button onclick="copyText('aliand1388', 'اینستاگرام')" class="ghost-btn px-3 py-1.5 rounded-xl font-mono">اینستاگرام: <span class="gold-text">aliand1388</span></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="royal-card rounded-2xl p-5"><div class="text-xs text-[var(--text-muted)]">کلن رسمی</div><div class="text-lg font-black gold-text mt-1">VØX・Vanta</div></div>
+                <div class="royal-card rounded-2xl p-5"><div class="text-xs text-[var(--text-muted)]">کارت گرافیک</div><div class="text-sm font-mono font-bold text-red-400 mt-1">RX 5700 XT 8GB</div></div>
+                <div class="royal-card rounded-2xl p-5"><div class="text-xs text-[var(--text-muted)]">بهترین رفلکس شما</div><div id="homeBestReaction" class="text-lg font-mono font-black gold-text mt-1">-- ms</div></div>
+                <div class="royal-card rounded-2xl p-5"><div class="text-xs text-[var(--text-muted)]">تعداد اعضای ثبت‌شده</div><div id="homeClanCount" class="text-lg font-mono font-black text-emerald-400 mt-1">3</div></div>
+            </div>
+        </section>
+
+        <!-- ================= 2. CLAN VØX・Vanta PORTAL ================= -->
+        <section id="view-clan" class="app-view hidden view-fade space-y-6">
+            <div class="royal-card gothic-corner rounded-3xl p-7 md:p-9 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div class="space-y-2">
+                    <div class="text-xs text-red-400 font-bold">Call of Duty: Mobile Official Clan Portal</div>
+                    <h2 class="text-3xl md:text-4xl font-black gold-text">VØX・Vanta</h2>
+                    <p class="text-sm text-[var(--text-muted)] max-w-xl">پروفایل شخصی اعضا با عکس و رنک، جدول امتیازدهی هوشمند، ماموریت‌های هفتگی، اطلاعیه‌ها و مسابقات رسمی کلن.</p>
+                </div>
+                <div class="flex flex-wrap gap-2 shrink-0">
+                    <button onclick="copyText('@Soulless1388', 'آیدی ارتباطی کلن')" class="crimson-btn px-5 py-3 rounded-xl text-xs font-mono">کپی آیدی @Soulless1388</button>
+                    <button onclick="copyText('VØX・Vanta', 'نام کلن')" class="ghost-btn px-5 py-3 rounded-xl text-xs">کپی نام کلن</button>
+                </div>
+            </div>
+
+            <!-- Inner Clan Sub-Tabs -->
+            <div class="royal-card rounded-2xl p-1.5 flex flex-wrap gap-1">
+                <button onclick="switchClanSubTab('profile')" data-ctab="profile" class="sub-tab active px-3.5 py-2 rounded-xl text-xs">پروفایل کلن من</button>
+                <button onclick="switchClanSubTab('leaderboard')" data-ctab="leaderboard" class="sub-tab px-3.5 py-2 rounded-xl text-xs">جدول امتیازدهی</button>
+                <button onclick="switchClanSubTab('missions')" data-ctab="missions" class="sub-tab px-3.5 py-2 rounded-xl text-xs">ماموریت‌های کلن</button>
+                <button onclick="switchClanSubTab('announcements')" data-ctab="announcements" class="sub-tab px-3.5 py-2 rounded-xl text-xs">اطلاعیه‌های کلن</button>
+                <button onclick="switchClanSubTab('tournaments')" data-ctab="tournaments" class="sub-tab px-3.5 py-2 rounded-xl text-xs">مسابقات کلن</button>
+                <button onclick="switchClanSubTab('rules')" data-ctab="rules" class="sub-tab px-3.5 py-2 rounded-xl text-xs">قوانین، لودآوت و عضویت</button>
+            </div>
+
+            <!-- SUB-TAB 1: MY CLAN PROFILE -->
+            <div id="ctab-profile" class="ctab-view grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <form onsubmit="saveMyClanProfile(event)" class="lg:col-span-7 royal-card rounded-3xl p-6 space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="font-bold text-base gold-text">ثبت و ویرایش پروفایل کلن من</h3>
+                        <button type="button" onclick="document.getElementById('clanAvatarFileInput').click()" class="ghost-btn px-3.5 py-1.5 rounded-xl text-xs">آپلود عکس پروفایل</button>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">اسم داخل بازی (IGN)</label>
+                            <input id="cpIgn" required type="text" oninput="updateClanCardPreview()" placeholder="مثلاً: VØX・Ali" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">لول بازی (1 تا 350)</label>
+                            <input id="cpLevel" required type="number" min="1" max="350" value="350" oninput="updateClanCardPreview()" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">تعداد لجند بتل‌رویال (BR Legendary)</label>
+                            <input id="cpBrLeg" required type="number" min="0" max="60" value="4" oninput="updateClanCardPreview()" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">تعداد لجند مولتی‌پلیر (MP Legendary)</label>
+                            <input id="cpMpLeg" required type="number" min="0" max="60" value="5" oninput="updateClanCardPreview()" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs font-mono">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">رنک فعلی مولتی‌پلیر (MP)</label>
+                            <select id="cpMpRank" onchange="updateClanCardPreview()" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                                <option>Rookie</option><option>Veteran</option><option>Elite</option><option>Pro</option>
+                                <option>Master</option><option>Grand Master</option><option selected>Legendary</option><option>Top 5000</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-[var(--text-muted)] mb-1">رنک فعلی بتل‌رویال (BR)</label>
+                            <select id="cpBrRank" onchange="updateClanCardPreview()" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                                <option>Rookie</option><option>Veteran</option><option>Elite</option><option>Pro</option>
+                                <option>Master</option><option>Grand Master</option><option selected>Legendary</option><option>Top 5000</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="gold-btn w-full py-2.5 rounded-xl text-xs">ذخیره و ثبت در لیدربرد</button>
+                </form>
+
+                <!-- Live Dark Royal Gothic Member Card Preview -->
+                <div class="lg:col-span-5 royal-card gothic-corner rounded-3xl p-6 flex flex-col items-center justify-center text-center gap-4">
+                    <div class="text-[10px] font-bold text-red-400 tracking-widest">LIVE CLAN MEMBER CARD</div>
+                    <div class="relative w-28 h-28 rounded-2xl p-1" style="background:linear-gradient(135deg,#BF953F,#991B1B,#FCF6BA);">
+                        <div class="w-full h-full rounded-xl overflow-hidden bg-[#050508] flex items-center justify-center">
+                            <img id="cpPreviewImg" src="" alt="آواتار عضو" class="hidden w-full h-full object-cover">
+                            <svg id="cpPreviewFallback" class="w-12 h-12 text-amber-300/75" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 id="cpPreviewIgn" class="text-xl font-black gold-text">VØX・Member</h4>
+                        <div class="text-xs text-[var(--text-muted)] font-mono mt-0.5">Level <span id="cpPreviewLevel" class="text-white font-bold">350</span></div>
+                    </div>
+                    <div class="w-full grid grid-cols-2 gap-2 text-[11px]">
+                        <div class="p-2.5 rounded-xl bg-[#07070b] border border-[var(--border-gold)]"><div class="text-[var(--text-muted)]">MP</div><div id="cpPreviewMp" class="font-bold gold-text">Legendary (5x)</div></div>
+                        <div class="p-2.5 rounded-xl bg-[#07070b] border border-red-900/50"><div class="text-[var(--text-muted)]">BR</div><div id="cpPreviewBr" class="font-bold text-red-300">Legendary (4x)</div></div>
+                    </div>
+                    <div class="w-full p-3 rounded-xl bg-red-950/40 border border-[var(--border-gold)] flex items-center justify-between text-xs">
+                        <span class="text-[var(--text-muted)]">امتیاز کل تخمینی:</span>
+                        <b id="cpPreviewScore" class="font-mono text-base gold-text">0</b>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUB-TAB 2: DYNAMIC LEADERBOARD -->
+            <div id="ctab-leaderboard" class="ctab-view hidden royal-card rounded-3xl p-6 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <h3 class="font-bold text-base gold-text">جدول امتیازدهی و لیدربرد کلن</h3>
+                    <span class="text-[10px] text-[var(--text-muted)] font-mono">Score = (Lv×2) + (BR×150) + (MP×150) + RankBonus + Missions</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right text-xs min-w-[680px]">
+                        <thead>
+                            <tr class="border-b border-[var(--border-gold)] text-[var(--text-muted)]">
+                                <th class="py-2.5 px-2">رتبه</th>
+                                <th class="py-2.5 px-2">عضو کلن</th>
+                                <th class="py-2.5 px-2">لول</th>
+                                <th class="py-2.5 px-2">لجند (BR/MP)</th>
+                                <th class="py-2.5 px-2">رنک فعلی (MP/BR)</th>
+                                <th class="py-2.5 px-2">ماموریت</th>
+                                <th class="py-2.5 px-2">امتیاز کل</th>
+                            </tr>
+                        </thead>
+                        <tbody id="clanLeaderboardBody" class="divide-y divide-white/5"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- SUB-TAB 3: CLAN MISSIONS -->
+            <div id="ctab-missions" class="ctab-view hidden space-y-4">
+                <div class="royal-card rounded-2xl p-5 space-y-2">
+                    <div class="flex justify-between text-xs"><span class="font-bold gold-text">پیشرفت ماموریت‌های این هفته</span><span id="clanMissionProgressText" class="font-mono text-emerald-400">0%</span></div>
+                    <div class="w-full h-2.5 rounded-full bg-[#07070c] border border-[var(--border-gold)] overflow-hidden"><div id="clanMissionProgressBar" class="h-full rounded-full bg-gradient-to-l from-amber-300 to-emerald-500 transition-all" style="width:0%"></div></div>
+                </div>
+                <div id="clanMissionsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </div>
+
+            <!-- SUB-TAB 4: CLAN ANNOUNCEMENTS -->
+            <div id="ctab-announcements" class="ctab-view hidden space-y-4">
+                <form id="leaderAnnouncementForm" onsubmit="addClanAnnouncement(event)" class="hidden royal-card rounded-2xl p-5 space-y-3 border border-amber-500/50">
+                    <div class="text-xs font-bold gold-text">افزودن اطلاعیه جدید (مخصوص لیدر علی هنری)</div>
+                    <input id="annTitleInput" required type="text" placeholder="تیتر اطلاعیه..." class="royal-input w-full px-3.5 py-2 rounded-xl text-xs">
+                    <textarea id="annBodyInput" required rows="2" placeholder="متن اطلاعیه..." class="royal-input w-full px-3.5 py-2 rounded-xl text-xs"></textarea>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-xs flex items-center gap-1.5 text-amber-200"><input id="annPinInput" type="checkbox"> پین کردن در بالا</label>
+                        <button type="submit" class="gold-btn px-5 py-2 rounded-xl text-xs">انتشار اطلاعیه</button>
+                    </div>
+                </form>
+                <div id="clanAnnouncementsList" class="space-y-3"></div>
+            </div>
+
+            <!-- SUB-TAB 5: CLAN TOURNAMENTS -->
+            <div id="ctab-tournaments" class="ctab-view hidden grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
+            <!-- SUB-TAB 6: RULES, LOADOUT & JOIN REQUEST -->
+            <div id="ctab-rules" class="ctab-view hidden space-y-5">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3">
+                    <div class="royal-card rounded-2xl p-4 space-y-1"><span class="text-[10px] font-bold text-red-400">قانون ۰۱</span><h4 class="font-bold text-sm gold-text">شرط لول و رنک لجند</h4><p class="text-[11px] text-[var(--text-muted)]">لول بالای ۱۵۰ و رنک Legendary.</p></div>
+                    <div class="royal-card rounded-2xl p-4 space-y-1"><span class="text-[10px] font-bold text-red-400">قانون ۰۲</span><h4 class="font-bold text-sm gold-text">تگ اجباری VØX・</h4><p class="text-[11px] text-[var(--text-muted)]">قرار دادن پیشوند کلن در اسم بازی.</p></div>
+                    <div class="royal-card rounded-2xl p-4 space-y-1"><span class="text-[10px] font-bold text-red-400">قانون ۰۳</span><h4 class="font-bold text-sm gold-text">حضور در کلن‌وار</h4><p class="text-[11px] text-[var(--text-muted)]">کسب حداقل امتیاز نودهای هفتگی.</p></div>
+                    <div class="royal-card rounded-2xl p-4 space-y-1"><span class="text-[10px] font-bold text-red-400">قانون ۰۴</span><h4 class="font-bold text-sm gold-text">احترام و اخلاق</h4><p class="text-[11px] text-[var(--text-muted)]">توهین به اعضا = اخراج فوری.</p></div>
+                    <div class="royal-card rounded-2xl p-4 space-y-1"><span class="text-[10px] font-bold text-red-400">قانون ۰۵</span><h4 class="font-bold text-sm gold-text">بدون چیت و باگ</h4><p class="text-[11px] text-[var(--text-muted)]">هرگونه فایل دستکاری‌شده ممنوع است.</p></div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                    <div class="lg:col-span-6 royal-card rounded-3xl p-6 space-y-3">
+                        <h3 class="font-bold text-base gold-text">لودآوت متا AK117 و تنظیمات VazNext 120 FPS</h3>
+                        <ul class="text-xs text-[var(--text-muted)] space-y-1.5 list-disc list-inside">
+                            <li><b>AK117 MP:</b> Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag</li>
+                            <li><b>VazNext:</b> Engine: OpenGL+ / Vulkan • Frame Rate: 120 FPS • Anti-Aliasing: Off • Resolution: 1080p</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <button onclick="copyText('AK117: Monolithic, Marksman, No Stock, OWC Laser, 48 Round Mag | VazNext: 120 FPS', 'لودآوت AK117')" class="ghost-btn px-4 py-2 rounded-xl text-xs">کپی لودآوت</button>
+                            <button onclick="copyText('@Soulless1388', 'آیدی @Soulless1388')" class="crimson-btn px-4 py-2 rounded-xl text-xs font-mono">کپی آیدی @Soulless1388</button>
+                        </div>
+                    </div>
+                    <form onsubmit="handleClanJoin(event)" class="lg:col-span-6 royal-card rounded-3xl p-6 space-y-3">
+                        <h3 class="font-bold text-base gold-text">درخواست عضویت در کلن</h3>
+                        <input required type="text" placeholder="نام و تگ داخل بازی (UID / IGN)" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                        <div class="grid grid-cols-2 gap-2">
+                            <input required type="text" placeholder="K/D یا رنک" class="royal-input px-3 py-2.5 rounded-xl text-xs">
+                            <select class="royal-input px-3 py-2.5 rounded-xl text-xs"><option>مولتی‌پلیر (MP)</option><option>بتل‌رویال (BR)</option><option>هر دو</option></select>
+                        </div>
+                        <input required type="text" placeholder="آیدی ارتباطی (@...)" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                        <button type="submit" class="gold-btn w-full py-2.5 rounded-xl text-xs">ارسال درخواست به لیدر</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 3. PC SPECS ================= -->
+        <section id="view-rig" class="app-view hidden view-fade space-y-6">
+            <div class="royal-card gothic-corner rounded-3xl p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="text-xs font-bold text-red-400">Official Gaming Rig</div>
+                    <h2 class="text-2xl md:text-3xl font-black gold-text">سیستم گیمینگ علی هنری</h2>
+                    <div class="space-y-2.5 text-xs">
+                        <div class="p-3.5 rounded-xl bg-[#07070b] border border-[var(--border-gold)] flex justify-between"><span class="text-[var(--text-muted)]">پردازنده (CPU)</span><b class="font-mono gold-text">Intel Core i3-12100F</b></div>
+                        <div class="p-3.5 rounded-xl bg-[#07070b] border border-red-900/60 flex justify-between"><span class="text-[var(--text-muted)]">کارت گرافیک (GPU)</span><b class="font-mono text-red-300">XFX AMD Radeon RX 5700 XT 8GB</b></div>
+                        <div class="p-3.5 rounded-xl bg-[#07070b] border border-[var(--border-gold)] flex justify-between"><span class="text-[var(--text-muted)]">رم (RAM)</span><b class="font-mono gold-text">16GB DDR4 3200MHz Dual</b></div>
+                        <div class="p-3.5 rounded-xl bg-[#07070b] border border-[var(--border-gold)] flex justify-between"><span class="text-[var(--text-muted)]">حافظه (Storage)</span><b class="font-mono text-emerald-400">SSD High-Speed NVMe</b></div>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="copyText('CPU: Intel Core i3-12100F | GPU: XFX AMD Radeon RX 5700 XT 8GB | RAM: 16GB DDR4 3200MHz | SSD', 'مشخصات سیستم')" class="gold-btn px-4 py-2 rounded-xl text-xs">کپی مشخصات</button>
+                        <button onclick="document.getElementById('pcPhotoFileInput').click()" class="ghost-btn px-4 py-2 rounded-xl text-xs">آپلود عکس سیستم</button>
+                    </div>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="aspect-video rounded-2xl p-1.5 border border-[var(--border-gold-strong)] bg-[#050508] overflow-hidden">
+                        <img id="pcRigImg" src="fa847bb0.jpeg" alt="سیستم گیمینگ علی هنری" class="w-full h-full object-cover rounded-xl" onerror="this.classList.add('hidden'); document.getElementById('pcRigFallback').classList.remove('hidden');">
+                        <div id="pcRigFallback" class="hidden w-full h-full rounded-xl flex items-center justify-center text-xs text-[var(--text-muted)]">تصویر سیستم (fa847bb0.jpeg)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. GAMING NEWS & TOOLS ================= -->
+        <section id="view-tools" class="app-view hidden view-fade space-y-6">
+            <div><h2 class="text-2xl font-black gold-text">اخبار و ابزارهای گیمینگ</h2><p class="text-xs text-[var(--text-muted)] mt-1">لیک‌های CODM + ابزارهای رفلکس، eDPI و اسم‌ساز</p></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="royal-card rounded-2xl p-5 space-y-1.5"><span class="text-[10px] font-bold text-amber-300">CODM NEWS</span><h3 class="font-bold text-sm gold-text">باف متای اسلحه‌ها در سیزن جدید</h3><p class="text-xs text-[var(--text-muted)]">افزایش کنترل لگد در فواصل متوسط برای اسلحه‌های تهاجمی و SMGها.</p></div>
+                <div class="royal-card rounded-2xl p-5 space-y-1.5"><span class="text-[10px] font-bold text-red-400">VazNext 120 FPS</span><h3 class="font-bold text-sm gold-text">تنظیمات بدون لگ روی RX 5700 XT</h3><p class="text-xs text-[var(--text-muted)]">استفاده از Vulkan و رزولوشن 1080p برای بیشترین پایداری فریم.</p></div>
+                <div class="royal-card rounded-2xl p-5 space-y-1.5"><span class="text-[10px] font-bold text-emerald-400">PC GAMES</span><h3 class="font-bold text-sm gold-text">عملکرد روان بازی‌های روز</h3><p class="text-xs text-[var(--text-muted)]">سازگاری عالی با تنظیمات High و FSR روی 1080p.</p></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                <!-- Reaction Test -->
+                <div class="royal-card rounded-3xl p-5 space-y-3 text-center">
+                    <div class="flex justify-between text-xs"><span class="font-bold gold-text">تست رفلکس</span><b id="rxBest" class="font-mono text-emerald-400">-- ms</b></div>
+                    <button id="rxBox" onclick="handleReactionClick()" class="w-full h-36 rounded-2xl border border-[var(--border-gold)] bg-[#0b0b12] flex flex-col items-center justify-center gap-1 select-none">
+                        <div id="rxText" class="text-sm font-black gold-text">برای شروع کلیک کن</div>
+                        <div id="rxSub" class="text-[11px] text-[var(--text-muted)]">وقتی سبز شد بزن!</div>
+                    </button>
+                </div>
+                <!-- eDPI Calc -->
+                <div class="royal-card rounded-3xl p-5 space-y-3">
+                    <div class="font-bold text-xs gold-text">ماشین‌حساب eDPI</div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <input id="edpiDpi" type="number" value="800" oninput="calcEdpi()" class="royal-input px-3 py-2 rounded-xl text-xs font-mono" placeholder="DPI">
+                        <input id="edpiSens" type="number" step="0.1" value="1.8" oninput="calcEdpi()" class="royal-input px-3 py-2 rounded-xl text-xs font-mono" placeholder="Sens">
+                    </div>
+                    <div class="p-3 rounded-xl bg-[#07070b] border border-[var(--border-gold)] text-center">
+                        <div id="edpiResult" class="text-2xl font-mono font-black gold-text">1440</div>
+                        <div id="edpiStyle" class="text-[11px] text-emerald-400 mt-0.5">متعادل (پرو)</div>
+                    </div>
+                </div>
+                <!-- Gamer Name Generator -->
+                <div class="royal-card rounded-3xl p-5 space-y-3">
+                    <div class="font-bold text-xs gold-text">اسم‌ساز گیمینگ VØX</div>
+                    <div class="flex gap-2">
+                        <input id="gamerNameInput" type="text" value="Ali" class="royal-input flex-1 px-3 py-2 rounded-xl text-xs">
+                        <button onclick="generateGamerNames()" class="gold-btn px-4 rounded-xl text-xs">بساز</button>
+                    </div>
+                    <div id="gamerNamesList" class="grid grid-cols-1 gap-1.5 max-h-36 overflow-y-auto"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 5. RELIGIOUS & CALENDAR HUB ================= -->
+        <section id="view-religious" class="app-view hidden view-fade space-y-6">
+            <div class="royal-card rounded-3xl p-6 space-y-4">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-xl font-black gold-text">مذهبی و تقویم روزانه</h2>
+                    <span id="relClockBig" class="font-mono text-xl font-black gold-text">00:00:00</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+                    <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]"><div class="text-[10px] text-[var(--text-muted)]">تاریخ شمسی</div><div id="calShamsi" class="text-xs font-bold gold-text mt-1">...</div></div>
+                    <div class="p-4 rounded-2xl bg-[#07070b] border border-red-900/50"><div class="text-[10px] text-[var(--text-muted)]">تاریخ قمری</div><div id="calGhamari" class="text-xs font-bold text-red-200 mt-1">...</div></div>
+                    <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]"><div class="text-[10px] text-[var(--text-muted)]">تاریخ میلادی</div><div id="calMiladi" class="text-xs font-bold font-mono mt-1">...</div></div>
+                </div>
+                <div class="p-4 rounded-2xl bg-[#0d0808] border border-red-900/40 text-xs text-[var(--text-muted)]">
+                    <b class="text-amber-200 block mb-1">یادآوری روزانه:</b>
+                    برای آرامش ذهن و تمرکز بهتر، پیش از شروع اسکریم‌ها و بازی، چند لحظه به یاد خدا و ذکر صلوات اختصاص بده.
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6. LEADER COMMAND PANEL ================= -->
+        <section id="view-leader" class="app-view hidden view-fade space-y-6">
+            <div class="royal-card rounded-3xl p-6 space-y-4">
+                <div class="flex flex-wrap justify-between items-center gap-2">
+                    <div><h2 class="text-xl font-black gold-text">پنل فرماندهی لیدر کل (علی هنری)</h2><p class="text-xs text-[var(--text-muted)] mt-0.5">مدیریت کاربران، صندوق درخواست‌های عضویت و اطلاعیه‌های کلن</p></div>
+                    <span class="px-3 py-1 rounded-full bg-[#07070b] border border-[var(--border-gold)] text-[11px] font-mono text-amber-200">0641113129 | hly573500@gmail.com</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)] space-y-2">
+                        <div class="text-xs font-bold gold-text">صندوق درخواست‌های کلن و پیام‌ها</div>
+                        <div id="leaderMessagesList" class="space-y-2 max-h-60 overflow-y-auto text-xs"></div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)] space-y-3 text-center">
+                        <div class="text-xs font-bold gold-text">تغییر عکس پروفایل لیدر</div>
+                        <div class="flex justify-center gap-2">
+                            <button onclick="document.getElementById('photoFileInput').click()" class="gold-btn px-4 py-2 rounded-xl text-xs">آپلود عکس جدید</button>
+                            <button onclick="resetLeaderPhoto()" class="ghost-btn px-4 py-2 rounded-xl text-xs">بازگردانی پیش‌فرض</button>
+                        </div>
+                        <div class="text-[11px] text-[var(--text-muted)] pt-2 border-t border-white/5">تعداد کاربران ثبت‌نام‌شده: <b id="ldStatUsers" class="gold-text font-mono">0</b></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= 3-VIEW AUTH GATEWAY MODAL ================= -->
+    <div id="authGate" class="hidden fixed inset-0 z-50 bg-[#030305]/95 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="royal-card gothic-corner w-full max-w-md rounded-3xl p-7 space-y-5 my-auto">
+            <div class="flex justify-between items-start">
+                <div>
+                    <h2 class="text-lg font-black gold-text">aliverse.ir | ورود به سیستم</h2>
+                    <p id="authSubtitle" class="text-[11px] text-[var(--text-muted)] mt-0.5">حساب کاربری یا احراز هویت لیدر کل</p>
+                </div>
+                <button onclick="document.getElementById('authGate').classList.add('hidden')" class="ghost-btn px-2.5 py-1 rounded-lg text-xs">✕</button>
+            </div>
+
+            <div class="rounded-xl p-1 bg-[#07070b] border border-[var(--border-gold)] grid grid-cols-3 gap-1 text-[11px]">
+                <button id="authNavLogin" onclick="switchAuthView('login')" class="sub-tab active py-1.5 rounded-lg font-bold">ورود</button>
+                <button id="authNavRegister" onclick="switchAuthView('register')" class="sub-tab py-1.5 rounded-lg font-bold">ثبت‌نام</button>
+                <button id="authNavForgot" onclick="switchAuthView('forgot')" class="sub-tab py-1.5 rounded-lg font-bold">فراموشی رمز</button>
+            </div>
+
+            <!-- VIEW 1: LOGIN -->
+            <div id="authViewLogin" class="space-y-4">
+                <div class="rounded-xl p-1 bg-[#050508] border border-[var(--border-gold)]/70 grid grid-cols-2 gap-1">
+                    <button id="loginRoleUser" onclick="switchLoginRole('user')" class="sub-tab active py-1.5 rounded-lg text-xs">کاربر عادی</button>
+                    <button id="loginRoleLeader" onclick="switchLoginRole('leader')" class="sub-tab py-1.5 rounded-lg text-xs">لیدر کل</button>
+                </div>
+                <form id="userLoginForm" onsubmit="handleUserLogin(event)" class="space-y-3">
+                    <input id="loginPhoneInput" required type="tel" inputmode="numeric" placeholder="شماره همراه (09...)" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono text-left" dir="ltr">
+                    <input id="loginPassInput" required type="password" placeholder="رمز عبور" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono">
+                    <p id="userLoginError" class="hidden text-xs font-bold text-red-400 bg-red-950/60 border border-red-700/60 rounded-xl px-3 py-2"></p>
+                    <button type="submit" class="gold-btn w-full py-2.5 rounded-xl text-xs">ورود کاربر</button>
+                </form>
+                <form id="leaderAuthForm" onsubmit="handleLeaderLogin(event)" class="hidden space-y-2.5">
+                    <input id="leaderNationalIdInput" required type="text" inputmode="numeric" maxlength="10" placeholder="کد ملی (۱۰ رقمی)" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono text-left" dir="ltr">
+                    <div class="grid grid-cols-2 gap-2">
+                        <input id="leaderFirstNameInput" required type="text" placeholder="نام" class="royal-input px-3 py-2.5 rounded-xl text-xs">
+                        <input id="leaderLastNameInput" required type="text" placeholder="نام خانوادگی" class="royal-input px-3 py-2.5 rounded-xl text-xs">
+                    </div>
+                    <input id="leaderEmailInput" required type="email" placeholder="ایمیل لیدر" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono text-left" dir="ltr">
+                    <input id="leaderPassInput" required type="password" placeholder="رمز عبور لیدر" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono">
+                    <p id="leaderAuthError" class="hidden text-xs font-bold text-red-400 bg-red-950/60 border border-red-700/60 rounded-xl px-3 py-2"></p>
+                    <button type="submit" class="crimson-btn w-full py-2.5 rounded-xl text-xs">ورود فرمانده (علی هنری)</button>
+                </form>
+            </div>
+
+            <!-- VIEW 2: REGISTER -->
+            <div id="authViewRegister" class="hidden space-y-3">
+                <form onsubmit="handleUserRegister(event)" class="space-y-3">
+                    <input id="regName" required type="text" placeholder="نام و نام خانوادگی" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs">
+                    <input id="regPhone" required type="tel" inputmode="numeric" placeholder="شماره همراه" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs font-mono text-left" dir="ltr">
+                    <input id="regPass" required type="password" minlength="4" placeholder="رمز عبور دلخواه" class="royal-input w-full px-3.5 py-2.5 rounded-xl text-xs font-mono">
+                    <p id="regError" class="hidden text-xs font-bold text-red-400 bg-red-950/60 border border-red-700/60 rounded-xl px-3 py-2"></p>
+                    <button type="submit" class="gold-btn w-full py-2.5 rounded-xl text-xs">ایجاد حساب و ورود</button>
+                </form>
+            </div>
+
+            <!-- VIEW 3: FORGOT -->
+            <div id="authViewForgot" class="hidden space-y-3">
+                <form onsubmit="handleForgotPassword(event)" class="space-y-3">
+                    <input id="fpPhone" required type="tel" inputmode="numeric" placeholder="شماره همراه ثبت‌شده" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono text-left" dir="ltr">
+                    <input id="fpNewPass" required type="password" minlength="4" placeholder="رمز عبور جدید" class="royal-input w-full px-4 py-2.5 rounded-xl text-xs font-mono">
+                    <p id="fpMessage" class="hidden text-xs font-bold rounded-xl px-3 py-2"></p>
+                    <button type="submit" class="crimson-btn w-full py-2.5 rounded-xl text-xs">ثبت رمز جدید</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-6 left-6 z-[60] hidden royal-card px-4 py-2.5 rounded-xl text-xs font-bold gold-text"></div>
+
+    <script>
+        /* =====================================================================
+           CLOUDFLARE WORKER + KV INTEGRATION POINT
+           Whenever you deploy your Cloudflare Worker (e.g. /api/clan),
+           replace localStorage read/write calls below with:
+             const res = await fetch('https://aliverse.ir/api/clan');
+             await fetch('https://aliverse.ir/api/clan', { method: 'POST', body: ... });
+           ===================================================================== */
+        const WORKER_API_URL = ''; // Leave empty to use localStorage; set to your Worker URL when ready.
+
+        const KEY_USERS = 'aliverse_users';
+        const KEY_CURRENT = 'aliverse_current_user';
+        const KEY_MSGS = 'aliverse_messages_db';
+        const KEY_PHOTO = 'aliverse_leader_photo';
+        const KEY_PC_PHOTO = 'aliverse_pc_photo';
+        const KEY_RX_BEST = 'aliverse_rx_best';
+        const KEY_CLAN_MEMBERS = 'aliverse_clan_members';
+        const KEY_CLAN_MISSIONS = 'aliverse_clan_missions_done';
+        const KEY_CLAN_ANNS = 'aliverse_clan_announcements';
+        const KEY_CLAN_TOURNS = 'aliverse_clan_tournaments_joined';
+
+        const LEADER_AUTH = {
+            nationalId: '0641113129',
+            firstName: 'علی',
+            lastName: 'هنری',
+            email: 'hly573500@gmail.com',
+            pass: 'A64@111a'
+        };
+
+        let currentUser = null;
+        let deferredPrompt = null;
+        let cpTempAvatar = '';
+
+        /* PWA Install Prompt */
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+        });
+        async function installPWA() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                await deferredPrompt.userChoice;
+                deferredPrompt = null;
+            } else {
+                showToast('برای نصب، از منوی مرورگر گزینه Add to Home Screen را بزنید');
+            }
+        }
+
+        /* Storage & Utils */
+        function getUsers() { try { return JSON.parse(localStorage.getItem(KEY_USERS) || '[]'); } catch { return []; } }
+        function saveUsers(list) { localStorage.setItem(KEY_USERS, JSON.stringify(list)); }
+        function getMsgs() { try { return JSON.parse(localStorage.getItem(KEY_MSGS) || '[]'); } catch { return []; } }
+        function normalizeDigits(str) {
+            return String(str || '')
+                .replace(/[۰-۹]/g, d => String(d.charCodeAt(0) - 1776))
+                .replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 1632))
+                .trim();
+        }
+        function showToast(msg) {
+            const el = document.getElementById('toast');
+            el.innerText = msg; el.classList.remove('hidden');
+            clearTimeout(window._t);
+            window._t = setTimeout(() => el.classList.add('hidden'), 2600);
+        }
+        function copyText(text, label) {
+            const ta = document.createElement('textarea');
+            ta.value = text; document.body.appendChild(ta); ta.select();
+            try { document.execCommand('copy'); showToast(`${label} کپی شد`); } catch { showToast('خطا در کپی'); }
+            document.body.removeChild(ta);
+        }
+
+        /* Embers Canvas */
+        const canvas = document.getElementById('royalCanvas'), ctx = canvas.getContext('2d');
+        let particles = [];
+        function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resizeCanvas); resizeCanvas();
+        for (let i = 0; i < 40; i++) particles.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height, r: Math.random()*2+0.6, vy: Math.random()*0.6+0.2, vx: (Math.random()-0.5)*0.3, alpha: Math.random()*0.5+0.2, color: Math.random()>0.35?'212,175,55':'220,38,38' });
+        (function loop(){ ctx.clearRect(0,0,canvas.width,canvas.height); for(const p of particles){ p.y-=p.vy; p.x+=p.vx; if(p.y<-10){p.y=canvas.height+10; p.x=Math.random()*canvas.width;} ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fillStyle=`rgba(${p.color},${p.alpha})`; ctx.fill(); } requestAnimationFrame(loop); })();
+
+        /* Navigation */
+        function switchView(id) {
+            document.querySelectorAll('.app-view').forEach(v => v.classList.add('hidden'));
+            const el = document.getElementById('view-' + id);
+            if (el) { el.classList.remove('hidden'); el.classList.remove('view-fade'); void el.offsetWidth; el.classList.add('view-fade'); }
+            document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('active', b.dataset.view === id));
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        function switchClanSubTab(id) {
+            document.querySelectorAll('.ctab-view').forEach(v => v.classList.add('hidden'));
+            const t = document.getElementById('ctab-' + id);
+            if (t) t.classList.remove('hidden');
+            document.querySelectorAll('[data-ctab]').forEach(b => b.classList.toggle('active', b.dataset.ctab === id));
+        }
+
+        /* Persistent Photos */
+        function applySavedPhoto() {
+            const src = localStorage.getItem(KEY_PHOTO) || '1791385408965.png';
+            const img = document.getElementById('heroAvatarImg');
+            if (img) { img.classList.remove('hidden'); img.src = src; document.getElementById('heroAvatarFallback').classList.add('hidden'); }
+        }
+        function handlePhotoUpload(e) {
+            const f = e.target.files?.[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = ev => { try { localStorage.setItem(KEY_PHOTO, ev.target.result); applySavedPhoto(); showToast('عکس پروفایل ذخیره شد'); } catch { showToast('حجم عکس زیاد است'); } };
+            r.readAsDataURL(f); e.target.value = '';
+        }
+        function resetLeaderPhoto() { localStorage.removeItem(KEY_PHOTO); applySavedPhoto(); showToast('عکس پروفایل بازگردانی شد'); }
+        function applySavedPcPhoto() {
+            const src = localStorage.getItem(KEY_PC_PHOTO) || 'fa847bb0.jpeg';
+            const img = document.getElementById('pcRigImg');
+            if (img) { img.classList.remove('hidden'); img.src = src; document.getElementById('pcRigFallback').classList.add('hidden'); }
+        }
+        function handlePcPhotoUpload(e) {
+            const f = e.target.files?.[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = ev => { try { localStorage.setItem(KEY_PC_PHOTO, ev.target.result); applySavedPcPhoto(); showToast('عکس سیستم ذخیره شد'); } catch { showToast('حجم عکس زیاد است'); } };
+            r.readAsDataURL(f); e.target.value = '';
+        }
+
+        /* ============ AUTH GATEWAY ============ */
+        function openAuthGate() { document.getElementById('authGate').classList.remove('hidden'); }
+        function switchAuthView(view) {
+            ['login','register','forgot'].forEach(k => {
+                document.getElementById('authView' + k.charAt(0).toUpperCase() + k.slice(1)).classList.toggle('hidden', k !== view);
+                document.getElementById('authNav' + k.charAt(0).toUpperCase() + k.slice(1)).classList.toggle('active', k === view);
+            });
+        }
+        function switchLoginRole(role) {
+            const isUser = role === 'user';
+            document.getElementById('userLoginForm').classList.toggle('hidden', !isUser);
+            document.getElementById('leaderAuthForm').classList.toggle('hidden', isUser);
+            document.getElementById('loginRoleUser').classList.toggle('active', isUser);
+            document.getElementById('loginRoleLeader').classList.toggle('active', !isUser);
+        }
+        function handleUserRegister(e) {
+            e.preventDefault();
+            const name = document.getElementById('regName').value.trim();
+            const phone = normalizeDigits(document.getElementById('regPhone').value);
+            const password = document.getElementById('regPass').value.trim();
+            const err = document.getElementById('regError');
+            const users = getUsers();
+            if (users.some(x => normalizeDigits(x.phone) === phone)) { err.innerText = 'این شماره قبلاً ثبت شده است.'; err.classList.remove('hidden'); return; }
+            err.classList.add('hidden');
+            const u = { id: 'U-' + Date.now(), name, phone, password, role: 'user' };
+            users.unshift(u); saveUsers(users); setCurrentUser(u); showToast(`خوش آمدی ${name}`);
+        }
+        function handleUserLogin(e) {
+            e.preventDefault();
+            const phone = normalizeDigits(document.getElementById('loginPhoneInput').value);
+            const pass = document.getElementById('loginPassInput').value.trim();
+            const err = document.getElementById('userLoginError');
+            const u = getUsers().find(x => normalizeDigits(x.phone) === phone);
+            if (!u || (u.password && u.password !== pass)) { err.innerText = 'شماره یا رمز عبور اشتباه است.'; err.classList.remove('hidden'); return; }
+            err.classList.add('hidden'); setCurrentUser(u); showToast(`خوش آمدی ${u.name}`);
+        }
+        function handleForgotPassword(e) {
+            e.preventDefault();
+            const phone = normalizeDigits(document.getElementById('fpPhone').value);
+            const newPass = document.getElementById('fpNewPass').value.trim();
+            const msg = document.getElementById('fpMessage');
+            const users = getUsers(); const u = users.find(x => normalizeDigits(x.phone) === phone);
+            if (!u) { msg.className = 'text-xs font-bold text-red-400 bg-red-950/60 border border-red-700/60 rounded-xl px-3 py-2'; msg.innerText = 'کاربری با این شماره یافت نشد.'; return; }
+            u.password = newPass; saveUsers(users);
+            msg.className = 'text-xs font-bold text-emerald-300 bg-emerald-950/60 border border-emerald-600/60 rounded-xl px-3 py-2';
+            msg.innerText = 'رمز جدید با موفقیت ثبت شد.';
+        }
+        function handleLeaderLogin(e) {
+            e.preventDefault();
+            const nid = normalizeDigits(document.getElementById('leaderNationalIdInput').value);
+            const fn = document.getElementById('leaderFirstNameInput').value.trim();
+            const ln = document.getElementById('leaderLastNameInput').value.trim();
+            const em = document.getElementById('leaderEmailInput').value.trim().toLowerCase();
+            const pw = document.getElementById('leaderPassInput').value.trim();
+            const err = document.getElementById('leaderAuthError');
+            const ok = nid === LEADER_AUTH.nationalId && fn === LEADER_AUTH.firstName && ln === LEADER_AUTH.lastName && em === LEADER_AUTH.email && pw === LEADER_AUTH.pass;
+            if (!ok) { err.innerText = 'هر ۵ فیلد احراز هویت لیدر باید دقیقاً صحیح باشند.'; err.classList.remove('hidden'); return; }
+            err.classList.add('hidden');
+            setCurrentUser({ id: 'LEADER', name: 'علی هنری', role: 'leader' });
+            switchView('leader'); showToast('خوش آمدی فرمانده علی هنری');
+        }
+        function setCurrentUser(u) {
+            currentUser = u;
+            localStorage.setItem(KEY_CURRENT, JSON.stringify(u));
+            document.getElementById('authGate').classList.add('hidden');
+            document.getElementById('headerAuthOpenBtn').classList.add('hidden');
+            const p = document.getElementById('headerUserPill'); p.classList.remove('hidden'); p.classList.add('flex');
+            document.getElementById('headerUserName').innerText = u.name;
+            const isL = u.role === 'leader';
+            document.getElementById('navLeaderBtn').classList.toggle('hidden', !isL);
+            document.getElementById('navLeaderBtn').classList.toggle('flex', isL);
+            document.getElementById('mNavLeaderBtn').classList.toggle('hidden', !isL);
+            const annForm = document.getElementById('leaderAnnouncementForm');
+            if (annForm) annForm.classList.toggle('hidden', !isL);
+            if (isL) renderLeaderPanel();
+        }
+        function logoutUser() {
+            currentUser = null; localStorage.removeItem(KEY_CURRENT);
+            document.getElementById('headerUserPill').classList.add('hidden');
+            document.getElementById('headerAuthOpenBtn').classList.remove('hidden');
+            document.getElementById('navLeaderBtn').classList.add('hidden');
+            document.getElementById('mNavLeaderBtn').classList.add('hidden');
+            document.getElementById('leaderAnnouncementForm').classList.add('hidden');
+            switchView('home'); showToast('خارج شدید');
+        }
+
+        /* ============ CLAN VØX・Vanta PORTAL LOGIC ============ */
+        const RANK_BONUS = { 'Rookie': 20, 'Veteran': 50, 'Elite': 90, 'Pro': 140, 'Master': 200, 'Grand Master': 280, 'Legendary': 400, 'Top 5000': 650 };
+        const CLAN_MISSIONS = [
+            { id:'m1', title:'حضور در کلن‌وار', desc:'کسب حداقل ۱۵۰۰ امتیاز نود هفتگی', pts:180 },
+            { id:'m2', title:'۵ برد مولتی‌پلیر', desc:'مود Rank یا Hardpoint', pts:150 },
+            { id:'m3', title:'۳ کیل بالای ۱۰ در بتل', desc:'مود Isolated یا Alcatraz', pts:160 },
+            { id:'m4', title:'ارسال کلیپ هایلایت', desc:'اشتراک‌گذاری کلیپ در کلن', pts:100 },
+            { id:'m5', title:'کمک به هم‌تیمی', desc:'همراهی با اعضای جدید کلن', pts:120 }
+        ];
+        const CLAN_TOURNAMENTS = [
+            { id:'t1', title:'کاستوم روم تک‌به‌تک اسنایپ', date:'جمعه ۱۲ دی • ساعت ۲۱:۰۰', prize:'۱۶۰ CP + تگ ویژه', slots:'24/32' },
+            { id:'t2', title:'تورنمنت اسکواد بتل‌رویال', date:'سه‌شنبه ۱۶ دی • ساعت ۲۲:۰۰', prize:'۳۲۰ CP برای اسکواد برتر', slots:'12/25' },
+            { id:'t3', title:'نبرد ۵ به ۵ مولتی‌پلیر', date:'پنج‌شنبه ۱۸ دی • ساعت ۲۰:۳۰', prize:'مقام Elite در کلن + تگ', slots:'8/10' }
+        ];
+
+        function getClanMembers() {
+            try { const r = localStorage.getItem(KEY_CLAN_MEMBERS); if (r) return JSON.parse(r); } catch {}
+            const seed = [
+                { id:'c1', ign:'VØX・Ali (Leader)', avatar:'', level:350, brLeg:6, mpLeg:8, mpRank:'Top 5000', brRank:'Legendary', missionPts:360 },
+                { id:'c2', ign:'VØX・Shadow', avatar:'', level:320, brLeg:4, mpLeg:5, mpRank:'Legendary', brRank:'Grand Master', missionPts:240 },
+                { id:'c3', ign:'VØX・Ghost', avatar:'', level:290, brLeg:3, mpLeg:4, mpRank:'Grand Master', brRank:'Legendary', missionPts:180 }
+            ];
+            localStorage.setItem(KEY_CLAN_MEMBERS, JSON.stringify(seed));
+            return seed;
+        }
+        function calcClanScore(m) {
+            return (Number(m.level)||0)*2 + (Number(m.brLeg)||0)*150 + (Number(m.mpLeg)||0)*150 + (RANK_BONUS[m.mpRank]||0) + (RANK_BONUS[m.brRank]||0) + (Number(m.missionPts)||0);
+        }
+        function handleClanAvatarUpload(e) {
+            const f = e.target.files?.[0]; if (!f) return;
+            const r = new FileReader();
+            r.onload = ev => { cpTempAvatar = ev.target.result; updateClanCardPreview(); showToast('عکس پروفایل کلن بارگذاری شد'); };
+            r.readAsDataURL(f); e.target.value = '';
+        }
+        function updateClanCardPreview() {
+            const ign = document.getElementById('cpIgn').value.trim() || 'VØX・Member';
+            const level = Number(document.getElementById('cpLevel').value) || 1;
+            const brLeg = Number(document.getElementById('cpBrLeg').value) || 0;
+            const mpLeg = Number(document.getElementById('cpMpLeg').value) || 0;
+            const mpRank = document.getElementById('cpMpRank').value;
+            const brRank = document.getElementById('cpBrRank').value;
+            const done = JSON.parse(localStorage.getItem(KEY_CLAN_MISSIONS) || '[]');
+            const mPts = CLAN_MISSIONS.filter(m => done.includes(m.id)).reduce((s, m) => s + m.pts, 0);
+            document.getElementById('cpPreviewIgn').innerText = ign;
+            document.getElementById('cpPreviewLevel').innerText = level;
+            document.getElementById('cpPreviewMp').innerText = `${mpRank} (${mpLeg}x)`;
+            document.getElementById('cpPreviewBr').innerText = `${brRank} (${brLeg}x)`;
+            document.getElementById('cpPreviewScore').innerText = calcClanScore({ level, brLeg, mpLeg, mpRank, brRank, missionPts: mPts }).toLocaleString('en-US');
+            if (cpTempAvatar) {
+                document.getElementById('cpPreviewImg').src = cpTempAvatar;
+                document.getElementById('cpPreviewImg').classList.remove('hidden');
+                document.getElementById('cpPreviewFallback').classList.add('hidden');
+            }
+        }
+        function saveMyClanProfile(e) {
+            e.preventDefault();
+            const ign = document.getElementById('cpIgn').value.trim();
+            const level = Math.min(350, Math.max(1, Number(document.getElementById('cpLevel').value) || 1));
+            const brLeg = Number(document.getElementById('cpBrLeg').value) || 0;
+            const mpLeg = Number(document.getElementById('cpMpLeg').value) || 0;
+            const mpRank = document.getElementById('cpMpRank').value;
+            const brRank = document.getElementById('cpBrRank').value;
+            const done = JSON.parse(localStorage.getItem(KEY_CLAN_MISSIONS) || '[]');
+            const missionPts = CLAN_MISSIONS.filter(m => done.includes(m.id)).reduce((s, m) => s + m.pts, 0);
+            const list = getClanMembers();
+            const existing = list.find(m => m.ign.toLowerCase() === ign.toLowerCase());
+            if (existing) {
+                Object.assign(existing, { level, brLeg, mpLeg, mpRank, brRank, missionPts, avatar: cpTempAvatar || existing.avatar });
+            } else {
+                list.push({ id: 'm-' + Date.now(), ign, avatar: cpTempAvatar, level, brLeg, mpLeg, mpRank, brRank, missionPts });
+            }
+            localStorage.setItem(KEY_CLAN_MEMBERS, JSON.stringify(list));
+            renderClanLeaderboard();
+            showToast(`پروفایل «${ign}» در لیدربرد ثبت شد`);
+            switchClanSubTab('leaderboard');
+        }
+        function renderClanLeaderboard() {
+            const list = getClanMembers().map(m => ({ ...m, score: calcClanScore(m) })).sort((a, b) => b.score - a.score);
+            document.getElementById('homeClanCount').innerText = list.length;
+            const badge = i => i===0?'👑 #1':i===1?'🥈 #2':i===2?'🥉 #3':`#${i+1}`;
+            document.getElementById('clanLeaderboardBody').innerHTML = list.map((m, i) => `
+                <tr>
+                    <td class="py-3 px-2 font-mono font-bold ${i===0?'gold-text':i===1?'text-neutral-200':i===2?'text-amber-500':''}">${badge(i)}</td>
+                    <td class="py-3 px-2"><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-lg overflow-hidden border border-[var(--border-gold)] bg-[#07070b] flex items-center justify-center shrink-0">${m.avatar?`<img src="${m.avatar}" class="w-full h-full object-cover">`:`<span class="text-[10px] font-bold gold-text">${m.ign.slice(0,2)}</span>`}</div><span class="font-bold">${m.ign}</span></div></td>
+                    <td class="py-3 px-2 font-mono">${m.level}</td>
+                    <td class="py-3 px-2 font-mono text-amber-200">${m.brLeg} / ${m.mpLeg}</td>
+                    <td class="py-3 px-2 text-[11px] text-[var(--text-muted)]">${m.mpRank} / ${m.brRank}</td>
+                    <td class="py-3 px-2 font-mono text-emerald-400">+${m.missionPts||0}</td>
+                    <td class="py-3 px-2 font-mono font-black gold-text">${m.score.toLocaleString('en-US')}</td>
+                </tr>`).join('');
+        }
+        function renderClanMissions() {
+            const done = JSON.parse(localStorage.getItem(KEY_CLAN_MISSIONS) || '[]');
+            const pct = Math.round((done.length / CLAN_MISSIONS.length) * 100);
+            document.getElementById('clanMissionProgressText').innerText = `${pct}% (${done.length}/${CLAN_MISSIONS.length})`;
+            document.getElementById('clanMissionProgressBar').style.width = `${pct}%`;
+            document.getElementById('clanMissionsGrid').innerHTML = CLAN_MISSIONS.map(m => {
+                const isDone = done.includes(m.id);
+                return `<div class="royal-card rounded-2xl p-5 flex flex-col justify-between gap-3 ${isDone?'border-emerald-600/70':''}"><div><div class="flex justify-between items-start"><h4 class="font-bold text-sm gold-text">${m.title}</h4><span class="font-mono text-[11px] text-emerald-400">+${m.pts}</span></div><p class="text-xs text-[var(--text-muted)] mt-1">${m.desc}</p></div><button onclick="toggleClanMission('${m.id}')" class="${isDone?'ghost-btn text-emerald-400':'gold-btn'} w-full py-2 rounded-xl text-xs">${isDone?'انجام شده ✓':'ثبت انجام ماموریت'}</button></div>`;
+            }).join('');
+        }
+        function toggleClanMission(id) {
+            let done = JSON.parse(localStorage.getItem(KEY_CLAN_MISSIONS) || '[]');
+            done = done.includes(id) ? done.filter(x => x !== id) : [...done, id];
+            localStorage.setItem(KEY_CLAN_MISSIONS, JSON.stringify(done));
+            const totalPts = CLAN_MISSIONS.filter(m => done.includes(m.id)).reduce((s, m) => s + m.pts, 0);
+            const members = getClanMembers();
+            const ign = document.getElementById('cpIgn').value.trim();
+            const me = ign ? members.find(m => m.ign.toLowerCase() === ign.toLowerCase()) : members[0];
+            if (me) { me.missionPts = totalPts; localStorage.setItem(KEY_CLAN_MEMBERS, JSON.stringify(members)); }
+            renderClanMissions(); updateClanCardPreview(); renderClanLeaderboard();
+            showToast('امتیاز ماموریت کلن به‌روز شد');
+        }
+        function getClanAnnouncements() {
+            try { const r = localStorage.getItem(KEY_CLAN_ANNS); if (r) return JSON.parse(r); } catch {}
+            return [
+                { id:1, title:'شروع اسکریم‌های هفتگی فصل جدید', body:'تمامی اعضا راس ساعت ۲۱:۰۰ پنج‌شنبه در لابی کلن حاضر باشند.', date:'۱۴۰۵/۱۰/۱۰', pinned:true },
+                { id:2, title:'آپدیت قوانین تگ اجباری VØX・', body:'اعضای جدید ۷۲ ساعت فرصت دارند پیشوند رسمی را روی اسم بازی قرار دهند.', date:'۱۴۰۵/۱۰/۰۸', pinned:false }
+            ];
+        }
+        function renderClanAnnouncements() {
+            const list = getClanAnnouncements().sort((a, b) => (b.pinned?1:0) - (a.pinned?1:0));
+            document.getElementById('clanAnnouncementsList').innerHTML = list.map(a => `<div class="royal-card rounded-2xl p-5 space-y-1.5 ${a.pinned?'border-amber-400/60':''}"><div class="flex justify-between items-center"><h4 class="font-bold text-sm gold-text">${a.pinned?'📌 ':''}${a.title}</h4><span class="text-[10px] font-mono text-[var(--text-muted)]">${a.date}</span></div><p class="text-xs text-[var(--text-muted)] leading-6">${a.body}</p></div>`).join('');
+        }
+        function addClanAnnouncement(e) {
+            e.preventDefault();
+            if (currentUser?.role !== 'leader') return showToast('فقط لیدر مجاز است');
+            const list = getClanAnnouncements();
+            list.unshift({ id:Date.now(), title:document.getElementById('annTitleInput').value.trim(), body:document.getElementById('annBodyInput').value.trim(), date:new Intl.DateTimeFormat('fa-IR').format(new Date()), pinned:document.getElementById('annPinInput').checked });
+            localStorage.setItem(KEY_CLAN_ANNS, JSON.stringify(list));
+            e.target.reset(); renderClanAnnouncements(); showToast('اطلاعیه جدید منتشر شد');
+        }
+        function renderClanTournaments() {
+            const joined = JSON.parse(localStorage.getItem(KEY_CLAN_TOURNS) || '[]');
+            document.getElementById('ctab-tournaments').innerHTML = CLAN_TOURNAMENTS.map(t => {
+                const isIn = joined.includes(t.id);
+                return `<div class="royal-card rounded-2xl p-5 flex flex-col justify-between gap-4"><div class="space-y-1.5"><span class="text-[10px] font-mono text-red-400 font-bold">ظرفیت: ${t.slots}</span><h4 class="font-bold text-sm gold-text">${t.title}</h4><p class="text-[11px] text-[var(--text-muted)]">${t.date}</p><div class="text-xs text-amber-200 font-bold">جایزه: ${t.prize}</div></div><button onclick="toggleTournament('${t.id}')" class="${isIn?'ghost-btn text-emerald-400':'crimson-btn'} w-full py-2 rounded-xl text-xs">${isIn?'ثبت‌نام شده ✓ (لغو)':'ثبت‌نام / اعلام آمادگی'}</button></div>`;
+            }).join('');
+        }
+        function toggleTournament(id) {
+            let joined = JSON.parse(localStorage.getItem(KEY_CLAN_TOURNS) || '[]');
+            joined = joined.includes(id) ? joined.filter(x => x !== id) : [...joined, id];
+            localStorage.setItem(KEY_CLAN_TOURNS, JSON.stringify(joined));
+            renderClanTournaments(); showToast('وضعیت ثبت‌نام مسابقه ذخیره شد');
+        }
+        function handleClanJoin(e) {
+            e.preventDefault();
+            const f = e.target.querySelectorAll('input,select');
+            const m = getMsgs();
+            m.unshift({ id:Date.now(), sender:`درخواست کلن: ${f[0].value.trim()}`, contact:f[3].value.trim(), body:`K/D یا رنک: ${f[1].value.trim()} | مود: ${f[2].value}`, date:new Date().toLocaleString('fa-IR') });
+            localStorage.setItem(KEY_MSGS, JSON.stringify(m));
+            e.target.reset(); showToast('درخواست عضویت به پنل لیدر ارسال شد');
+            if (currentUser?.role === 'leader') renderLeaderPanel();
+        }
+
+        /* ============ TOOLS & CALENDAR ============ */
+        let rxState = 'idle', rxTimer = null, rxStart = 0;
+        function loadRxBest() { const b = localStorage.getItem(KEY_RX_BEST); const t = b ? `${b} ms` : '-- ms'; document.getElementById('rxBest').innerText = t; document.getElementById('homeBestReaction').innerText = t; }
+        function handleReactionClick() {
+            const box = document.getElementById('rxBox'), txt = document.getElementById('rxText');
+            if (rxState === 'idle' || rxState === 'done') { rxState = 'waiting'; box.style.background = '#450a0a'; txt.innerText = 'صبر کن...'; rxTimer = setTimeout(() => { rxState = 'ready'; rxStart = performance.now(); box.style.background = '#064e3b'; txt.innerText = 'الان کلیک کن!'; }, 1200 + Math.random()*2000); }
+            else if (rxState === 'waiting') { clearTimeout(rxTimer); rxState = 'done'; box.style.background = '#0b0b12'; txt.innerText = 'خیلی زود!'; }
+            else { const ms = Math.round(performance.now() - rxStart); rxState = 'done'; box.style.background = '#0b0b12'; txt.innerText = `${ms} ms`; const p = Number(localStorage.getItem(KEY_RX_BEST)); if (!p || ms < p) { localStorage.setItem(KEY_RX_BEST, String(ms)); loadRxBest(); } }
+        }
+        function calcEdpi() {
+            const d = +document.getElementById('edpiDpi').value || 0, s = +document.getElementById('edpiSens').value || 0, e = Math.round(d * s);
+            document.getElementById('edpiResult').innerText = e;
+            document.getElementById('edpiStyle').innerText = e < 900 ? 'دقیق / اسنایپر' : e <= 1800 ? 'متعادل (پرو)' : 'سریع / راشر';
+        }
+        function generateGamerNames() {
+            const b = document.getElementById('gamerNameInput').value.trim() || 'Ali';
+            const st = [`VØX・${b}亗`, `♛ ${b}・GOD`, `☠︎ ${b}・Vanta`, `『VØX』${b}ツ`, `† ${b}・Soulless`];
+            document.getElementById('gamerNamesList').innerHTML = st.map(s => `<button onclick="copyText('${s}','اسم گیمینگ')" class="ghost-btn p-2 rounded-xl flex justify-between text-[11px] font-mono"><span class="gold-text font-bold">${s}</span><span>کپی</span></button>`).join('');
+        }
+        function renderCalendar() {
+            const now = new Date();
+            document.getElementById('relClockBig').innerText = now.toLocaleTimeString('en-GB');
+            try { document.getElementById('calShamsi').innerText = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'full' }).format(now); } catch { document.getElementById('calShamsi').innerText = now.toLocaleDateString('fa-IR'); }
+            try { document.getElementById('calGhamari').innerText = new Intl.DateTimeFormat('fa-IR-u-ca-islamic', { dateStyle: 'full' }).format(now); } catch { document.getElementById('calGhamari').innerText = '---'; }
+            document.getElementById('calMiladi').innerText = now.toLocaleDateString('en-US', { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' });
+        }
+        function renderLeaderPanel() {
+            document.getElementById('ldStatUsers').innerText = getUsers().length;
+            const list = getMsgs();
+            document.getElementById('leaderMessagesList').innerHTML = list.length ? list.map(x => `<div class="p-3 rounded-xl bg-[#050508] border border-white/10"><div class="flex justify-between"><b class="gold-text">${x.sender}</b><span class="text-[10px] text-[var(--text-muted)]">${x.date}</span></div><div class="text-[var(--text-muted)] mt-1">${x.contact} • ${x.body}</div></div>`).join('') : '<div class="text-[var(--text-muted)] text-center py-4">صندوق خالی است.</div>';
+        }
+
+        /* Bootstrap */
+        applySavedPhoto();
+        applySavedPcPhoto();
+        loadRxBest();
+        calcEdpi();
+        generateGamerNames();
+        updateClanCardPreview();
+        renderClanLeaderboard();
+        renderClanMissions();
+        renderClanAnnouncements();
+        renderClanTournaments();
+        renderCalendar();
+        setInterval(renderCalendar, 1000);
+        try { const saved = localStorage.getItem(KEY_CURRENT); if (saved) setCurrentUser(JSON.parse(saved)); } catch {}
+    </script>
+</body>
+</html>
