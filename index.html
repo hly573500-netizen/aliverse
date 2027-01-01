@@ -9,8 +9,8 @@
     <meta name="apple-mobile-web-app-title" content="aliverse.ir">
     <title>aliverse.ir | جهان علی هنری — امپراطوری سلطنتی VØX・Vanta</title>
     <link rel="manifest" href="./manifest.json">
-    <link rel="icon" type="image/svg+xml" href="./icon-512.svg">
-    <link rel="apple-touch-icon" href="./icon-512.svg">
+    <link rel="icon" type="image/jpeg" href="./1798812351961.jpg">
+    <link rel="apple-touch-icon" href="./1798812351961.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,8 +69,6 @@
         .sub-tab { color: var(--text-muted); border: 1px solid transparent; white-space: nowrap; }
         .sub-tab.active { color: #090704; background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); font-weight: 800; }
         .royal-input { background: rgba(4,4,8,0.92); border: 1px solid var(--border-gold); color: var(--text-main); }
-        .scene-banner { width: 100%; height: 195px; object-fit: cover; border-radius: 18px; border: 1px solid var(--border-gold); }
-        .gun-img { width: 100%; height: 150px; object-fit: cover; border-radius: 16px; border: 1px solid var(--border-gold); }
         .ttt-cell { width: 74px; height: 74px; border-radius: 16px; background: rgba(6,6,11,0.95); border: 1px solid var(--border-gold); font-size: 1.8rem; font-weight: 900; display: flex; align-items: center; justify-content: center; cursor: pointer; }
         .view-fade { animation: viewEnter .24s ease forwards; }
         @keyframes viewEnter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
@@ -82,12 +80,11 @@
 
     <input id="photoFileInput" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
     <input id="pcPhotoFileInput" type="file" accept="image/*" class="hidden" onchange="handlePcPhotoUpload(event)">
-    <input id="clanAvatarFileInput" type="file" accept="image/*" class="hidden" onchange="handleClanAvatarUpload(event)">
 
     <header class="sticky top-0 z-40 border-b border-[var(--border-gold)] bg-[#030305]/92 backdrop-blur-xl">
         <div class="max-w-7xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
             <button onclick="switchView('home')" class="flex items-center gap-2.5 shrink-0 text-right">
-                <img src="./icon-512.svg" alt="لوگو" class="w-10 h-10 rounded-xl border border-[var(--border-gold-strong)]">
+                <img src="./1798812351961.jpg" onerror="this.onerror=null;this.src='./1791385408965.png';" alt="aliverse.ir" class="w-10 h-10 object-cover rounded-xl border border-[var(--border-gold-strong)] bg-[#07070b]">
                 <div class="leading-none">
                     <div class="font-black text-sm gold-text">aliverse.ir</div>
                     <div class="text-[10px] text-[var(--text-muted)] mt-0.5">VØX・Vanta • ۳۵ عضو</div>
@@ -100,7 +97,7 @@
                 <button onclick="switchView('loadouts')" data-view="loadouts" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">اتچمنت گان‌ها</button>
                 <button onclick="switchView('rig')" data-view="rig" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">سیستم من</button>
                 <button onclick="switchView('media')" data-view="media" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">آپارات و یوتیوب</button>
-                <button onclick="switchView('tools')" data-view="tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزار و اخبار</button>
+                <button onclick="switchView('tools')" data-view="tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزارها</button>
                 <button onclick="switchView('shop')" data-view="shop" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">فروشگاه</button>
                 <button onclick="switchView('religious')" data-view="religious" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">مذهبی و تقویم</button>
                 <button id="navLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden nav-tab h-full px-2.5 text-xs font-bold gold-text items-center">پنل لیدر</button>
@@ -122,7 +119,7 @@
         <div class="xl:hidden flex items-center gap-1 overflow-x-auto px-3 pb-2 border-t border-white/5 pt-1.5">
             <button onclick="switchView('home')" data-view="home" class="sub-tab active px-3 py-1.5 rounded-xl text-[11px]">خانه</button>
             <button onclick="switchView('clan')" data-view="clan" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">کلن (۳۵)</button>
-            <button onclick="switchView('loadouts')" data-view="loadouts" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">اتچمنت گان‌ها</button>
+            <button onclick="switchView('loadouts')" data-view="loadouts" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">اتچمنت</button>
             <button onclick="switchView('rig')" data-view="rig" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">سیستم</button>
             <button onclick="switchView('media')" data-view="media" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مدیا</button>
             <button onclick="switchView('tools')" data-view="tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزارها</button>
@@ -134,33 +131,78 @@
 
     <main class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-3 sm:px-5 py-6 space-y-6">
         <section id="view-home" class="app-view view-fade space-y-6">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxwb2x5Z29uIHBvaW50cz0iNjAwLDY1IDc2MCwxNTUgNzIwLDMzNSA2MDAsNDAwIDQ4MCwzMzUgNDQwLDE1NSIgZmlsbD0icmdiYSgwLDAsMCwwLjQ1KSIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjQiLz4KICAgICAgICA8cGF0aCBkPSJNNTEwLDI3NSBMNTQwLDE1NSBMNjAwLDIxMCBMNjYwLDEyMCBMNzIwLDIxMCBMNzgwLDE1NSBMODEwLDI3NSBaIiBmaWxsPSJ1cmwoI2cxKSIgb3BhY2l0eT0iMC45IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNjAsLTE1KSIvPgogICAgICAgIDxjaXJjbGUgY3g9IjYwMCIgY3k9IjIyMCIgcj0iMTQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iMTQgMTAiIG9wYWNpdHk9IjAuNjUiLz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPlNPVkVSRUlHTiBHT0QtTU9ERTwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDA1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSJib2xkIj5Ww5hY44O7VmFudGEg4oCUIGFsaXZlcnNlLmlyPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+2KfZhdm+2LHYp9i32YjYsduMINiz2YTYt9mG2KrbjCDbs9u1INmG2YHYsdmHIOKAoiBDT0RNICYgUEM8L3RleHQ+CiAgICA8L3N2Zz4=" alt="بنر سلطنتی" class="scene-banner">
-            <div class="god-frame p-6 md:p-9 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <span class="god-corner tl"></span><span class="god-corner br"></span>
-                <div class="lg:col-span-8 space-y-3">
-                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-950/70 border border-[var(--border-gold)] text-[11px] font-bold text-amber-200">
-                        اعضای فعال کلن: <span id="homeClanCount" class="font-mono text-emerald-400">35</span> نفر • PWA Ready
+            <!-- Hero Banner / Profile Crest (First thing seen on site entry) -->
+            <div class="god-frame p-6 md:p-10 text-center flex flex-col items-center gap-5">
+                <span class="god-corner tl"></span><span class="god-corner tr"></span><span class="god-corner bl"></span><span class="god-corner br"></span>
+
+                <!-- Profile Portrait Centered at Top -->
+                <div class="relative">
+                    <div class="character-halo w-36 h-36 sm:w-44 sm:h-44 mx-auto shadow-[0_0_45px_rgba(212,175,55,0.28)]">
+                        <img id="heroAvatarImg" src="./1791385408965.png" onerror="this.onerror=null;this.src='./1798812351961.jpg';" alt="علی هنری" class="w-full h-full object-cover rounded-[24px] bg-[#050508]">
                     </div>
-                    <h1 class="text-3xl md:text-5xl font-black">جهان <span class="gold-text">aliverse.ir</span> — علی هنری</h1>
-                    <p class="text-xs md:text-sm text-[var(--text-muted)]">پورتال کامل ۳۵ عضو کلن VØX・Vanta، اتچمنت‌های متای MP و BR همراه با تصویر گان، ابزارهای کاربردی، اوقات شرعی و پنل فرماندهی.</p>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <button onclick="switchView('clan')" class="crimson-btn px-5 py-2.5 rounded-xl text-xs">لیدربرد ۳۵ نفره کلن</button>
-                        <button onclick="switchView('loadouts')" class="gold-btn px-5 py-2.5 rounded-xl text-xs">اتچمنت گان‌ها (MP & BR)</button>
-                        <button onclick="switchView('tools')" class="ghost-btn px-5 py-2.5 rounded-xl text-xs">ابزارهای کاربردی</button>
-                    </div>
+                    <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-0.5 rounded-full bg-gradient-to-l from-[#7F1D1D] to-[#DC2626] border border-[var(--gold-2)] text-[10px] font-black text-white shadow-lg">
+                        LEADER • VØX・Vanta
+                    </span>
                 </div>
-                <div class="lg:col-span-4 flex flex-col items-center gap-3">
-                    <div class="character-halo w-44 h-44">
-                        <img id="heroAvatarImg" src="1791385408965.png" alt="علی هنری" class="w-full h-full object-cover rounded-[24px] bg-[#050508]" onerror="this.src='./icon-512.svg';">
+
+                <!-- Titles -->
+                <div class="space-y-2 pt-2 max-w-2xl mx-auto">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#090910] border border-[var(--border-gold)] text-[11px] font-bold text-amber-200">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        aliverse.ir • پایگاه رسمی
                     </div>
-                    <div class="text-xs text-[var(--text-muted)] font-mono">رفلکس: <b id="homeBestReaction" class="gold-text">-- ms</b></div>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight">
+                        امپراطوری <span class="gold-text">علی هنری</span>
+                    </h1>
+                    <p class="text-sm sm:text-base font-bold text-red-400 tracking-wide">
+                        ارتش VØX・Vanta — کالاف دیوتی موبایل و دنیای گیمینگ
+                    </p>
+                </div>
+
+                <!-- Short Personal Bio / Introduction -->
+                <p class="text-xs sm:text-sm text-[var(--text-muted)] max-w-xl leading-7">
+                    من <b class="text-white">علی هنری</b> هستم؛ گیمر کالاف دیوتی موبایل (روی گوشی و شبیه‌ساز VazNext با ۱۲۰ فریم)، لیدر کلن ۳۵ نفره <b class="gold-text">VØX・Vanta</b> و تولیدکننده محتوا در آپارات، یوتیوب و اینستاگرام. اینجا پایگاه اصلی ارتش VØX، جدول اعضا، اتچمنت‌های متا و ابزارهای کاربردی گیمینگ است.
+                </p>
+
+                <!-- Quick Action Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+                    <button onclick="switchView('clan')" class="crimson-btn px-5 py-2.5 rounded-xl text-xs">ورود به ارتش VØX (۳۵ نفر)</button>
+                    <button onclick="switchView('loadouts')" class="gold-btn px-5 py-2.5 rounded-xl text-xs">اتچمنت گان‌ها (MP &amp; BR)</button>
+                    <button onclick="switchView('rig')" class="ghost-btn px-5 py-2.5 rounded-xl text-xs">سیستم گیمینگ من</button>
+                    <button onclick="copyText('@Soulless1388', 'آیدی @Soulless1388')" class="ghost-btn px-4 py-2.5 rounded-xl text-xs font-mono">کپی @Soulless1388</button>
+                </div>
+
+                <!-- Compact Stats Strip inside Hero -->
+                <div class="w-full max-w-2xl grid grid-cols-3 gap-2.5 pt-3 border-t border-white/10 text-center">
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
+                        <div class="text-[10px] text-[var(--text-muted)]">اعضای ارتش VØX</div>
+                        <div id="homeClanCount" class="text-sm sm:text-base font-mono font-black text-emerald-400 mt-0.5">35</div>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
+                        <div class="text-[10px] text-[var(--text-muted)]">بهترین رفلکس</div>
+                        <div id="homeBestReaction" class="text-sm sm:text-base font-mono font-black gold-text mt-0.5">-- ms</div>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
+                        <div class="text-[10px] text-[var(--text-muted)]">فریم‌ریت سیستم</div>
+                        <div class="text-sm sm:text-base font-mono font-black text-red-400 mt-0.5">120 FPS</div>
+                    </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div class="god-frame p-4 space-y-2"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNEQzI2MjYiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjREMyNjI2Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDQTVBNSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjREMyNjI2Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNBNUE1IiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjRkNBNUE1IiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiNEQzI2MjYiIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0ZDQTVBNSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0ZDQTVBNSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDQTVBNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0E1QTUiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPk1QIE1FVEE8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iYm9sZCI+Q09ETSBNVUxUSVBMQVlFUjwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDQ1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjRkNBNUE1IiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiPtin2KrahtmF2YbYquKAjNmH2KfbjCDZhdiq2KfYjCDYsdmG2qkg2YTYrNmG2K8g2Ygg2qnYp9iz2KrZiNmFINix2YjZhTwvdGV4dD4KICAgIDwvc3ZnPg==" class="gun-img" alt="MP"><h3 class="font-bold text-sm gold-text">مولتی‌پلیر متا</h3><p class="text-xs text-[var(--text-muted)]">اتچمنت‌های سریع ADS برای رنک لجند.</p></div>
-                <div class="god-frame p-4 space-y-2"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiNENEFGMzciIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0ZDRjZCQSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0ZDRjZCQSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkJSIExPQURPVVQ8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iYm9sZCI+Q09ETSBCQVRUTEUgUk9ZQUxFPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+2YTZiNiv2KLZiNiqINio2KrZhNiMINiy2YjZhiDZvtin24zYp9mG24wg2Ygg2KfYs9qp2YjYp9ivINuz27Ug2YbZgdix2Yc8L3RleHQ+CiAgICA8L3N2Zz4=" class="gun-img" alt="BR"><h3 class="font-bold text-sm gold-text">بتل‌رویال اسکواد</h3><p class="text-xs text-[var(--text-muted)]">کاستوم گان و لودآوت برد زون آخر.</p></div>
-                <div class="god-frame p-4 space-y-2"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCw2NSkiPgogICAgICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjI4MCIgaGVpZ2h0PSIzNDAiIHJ4PSIyNCIgZmlsbD0iIzA5MGExMCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjQiLz4KICAgICAgICAgIDxyZWN0IHg9IjIyIiB5PSIyNCIgd2lkdGg9IjIzNiIgaGVpZ2h0PSIyOTIiIHJ4PSIxNCIgZmlsbD0icmdiYSgxMCwxMiwyMCwwLjkpIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICAgICAgICA8cmVjdCB4PSI1MiIgeT0iNjIiIHdpZHRoPSIxNzYiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjRDRBRjM3IiBvcGFjaXR5PSIwLjciLz4KICAgICAgICAgIDxyZWN0IHg9IjUyIiB5PSIxMTYiIHdpZHRoPSIxNzYiIGhlaWdodD0iNzIiIHJ4PSIxMCIgZmlsbD0iIzE2MTgyNCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICAgIDxjaXJjbGUgY3g9IjEwNSIgY3k9IjI0OCIgcj0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSI1Ii8+CiAgICAgICAgICA8Y2lyY2xlIGN4PSIxOTUiIGN5PSIyNDgiIHI9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iNSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkdBTUlORyBSSUc8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iYm9sZCI+aTMtMTIxMDBGICsgUlggNTcwMCBYVCA4R0I8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQ0NSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0ZDRjZCQSIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIj4xNkdCIEREUjQgMzIwME1IeiDigKIgVmF6TmV4dCAxMjAgRlBTPC90ZXh0PgogICAgPC9zdmc+" class="gun-img" alt="PC"><h3 class="font-bold text-sm gold-text">i3-12100F + RX 5700 XT</h3><p class="text-xs text-[var(--text-muted)]">اجرای روان بازی‌ها و VazNext 120 FPS.</p></div>
+            <!-- Social Channels Mini Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <a href="https://www.aparat.com/Ali1388Honary" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
+                    <div><div class="text-[10px] text-[var(--text-muted)]">آپارات</div><div class="text-xs font-bold gold-text font-mono">Ali1388Honary</div></div>
+                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
+                </a>
+                <a href="https://youtube.com/@alihonari1388?si=ZSf2V1C609XrfQ7-" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
+                    <div><div class="text-[10px] text-[var(--text-muted)]">یوتیوب</div><div class="text-xs font-bold gold-text font-mono">@alihonari1388</div></div>
+                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
+                </a>
+                <a href="https://www.instagram.com/aliand1388?bqrl=M2lneHF2bzZpd2M5" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
+                    <div><div class="text-[10px] text-[var(--text-muted)]">اینستاگرام</div><div class="text-xs font-bold gold-text font-mono">aliand1388</div></div>
+                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
+                </a>
             </div>
         </section>
 
@@ -206,17 +248,24 @@
         </section>
 
         <section id="view-rig" class="app-view hidden view-fade space-y-5">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2MCw2NSkiPgogICAgICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjI4MCIgaGVpZ2h0PSIzNDAiIHJ4PSIyNCIgZmlsbD0iIzA5MGExMCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjQiLz4KICAgICAgICAgIDxyZWN0IHg9IjIyIiB5PSIyNCIgd2lkdGg9IjIzNiIgaGVpZ2h0PSIyOTIiIHJ4PSIxNCIgZmlsbD0icmdiYSgxMCwxMiwyMCwwLjkpIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICAgICAgICA8cmVjdCB4PSI1MiIgeT0iNjIiIHdpZHRoPSIxNzYiIGhlaWdodD0iMjgiIHJ4PSI2IiBmaWxsPSIjRDRBRjM3IiBvcGFjaXR5PSIwLjciLz4KICAgICAgICAgIDxyZWN0IHg9IjUyIiB5PSIxMTYiIHdpZHRoPSIxNzYiIGhlaWdodD0iNzIiIHJ4PSIxMCIgZmlsbD0iIzE2MTgyNCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgICAgIDxjaXJjbGUgY3g9IjEwNSIgY3k9IjI0OCIgcj0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSI1Ii8+CiAgICAgICAgICA8Y2lyY2xlIGN4PSIxOTUiIGN5PSIyNDgiIHI9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEFGMzciIHN0cm9rZS13aWR0aD0iNSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkdBTUlORyBSSUc8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iYm9sZCI+aTMtMTIxMDBGICsgUlggNTcwMCBYVCA4R0I8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQ0NSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0ZDRjZCQSIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIj4xNkdCIEREUjQgMzIwME1IeiDigKIgVmF6TmV4dCAxMjAgRlBTPC90ZXh0PgogICAgPC9zdmc+" class="scene-banner" alt="PC">
-            <div class="god-frame p-6 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">CPU: <b class="gold-text font-mono">Intel Core i3-12100F</b></div>
-                <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">GPU: <b class="text-red-300 font-mono">XFX AMD Radeon RX 5700 XT 8GB</b></div>
-                <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">RAM: <b class="gold-text font-mono">16GB DDR4 3200MHz</b></div>
-                <div class="p-4 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">Storage & Sim: <b class="text-emerald-400 font-mono">NVMe SSD • VazNext 120 FPS</b></div>
+            <div class="god-frame p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-6 space-y-3 text-xs">
+                    <h2 class="text-2xl font-black gold-text">سیستم گیمینگ علی هنری</h2>
+                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">CPU: <b class="gold-text font-mono">Intel Core i3-12100F</b></div>
+                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">GPU: <b class="text-red-300 font-mono">XFX AMD Radeon RX 5700 XT 8GB</b></div>
+                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">RAM: <b class="gold-text font-mono">16GB DDR4 3200MHz</b></div>
+                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">Storage & Sim: <b class="text-emerald-400 font-mono">NVMe SSD • VazNext 120 FPS</b></div>
+                    <button onclick="document.getElementById('pcPhotoFileInput').click()" class="ghost-btn px-4 py-2 rounded-xl text-xs">تغییر عکس سیستم</button>
+                </div>
+                <div class="lg:col-span-6">
+                    <div class="character-halo aspect-video">
+                        <img id="pcRigImg" src="./fa847bb0.jpeg" onerror="this.onerror=null;this.src='./1798812351961.jpg';" alt="سیستم گیمینگ" class="w-full h-full object-cover rounded-[24px] bg-[#050508]">
+                    </div>
+                </div>
             </div>
         </section>
 
         <section id="view-media" class="app-view hidden view-fade space-y-5">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiM4QjVDRjYiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjOEI1Q0Y2Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0UwRjJGRSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjOEI1Q0Y2Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRTBGMkZFIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxjaXJjbGUgY3g9IjYwMCIgY3k9IjIyMCIgcj0iMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNFMEYyRkUiIHN0cm9rZS13aWR0aD0iMyIgb3BhY2l0eT0iMC43Ii8+CiAgICAgICAgPHBhdGggZD0iTTYwMCw5NSBMNjM1LDE4NSBMNzMwLDE5NSBMNjU4LDI1NSBMNjgwLDM1MCBMNjAwLDI5OCBMNTIwLDM1MCBMNTQyLDI1NSBMNDcwLDE5NSBMNTY1LDE4NSBaIiBmaWxsPSJ1cmwoI2cxKSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgIAogICAgICA8cmVjdCB4PSI0MiIgeT0iMzQiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDIiIHJ4PSIxMiIgZmlsbD0icmdiYSgwLDAsMCwwLjY4KSIgc3Ryb2tlPSIjRTBGMkZFIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iMTcyIiB5PSI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0UwRjJGRSIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCI+UEMgJiBDT05TT0xFPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0MDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZm9udC13ZWlnaHQ9ImJvbGQiPtio2KfYstuM4oCM2YfYp9uMINix2YjYsiDZiCDbstuw27LbtzwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDQ1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjRTBGMkZFIiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiPk1ldHJvIDIwMzkg4oCiIEZhYmxlIOKAoiBCbGFjayBPcHMgNiDigKIgV2Fyem9uZTwvdGV4dD4KICAgIDwvc3ZnPg==" class="scene-banner" alt="Media">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="god-frame p-5 space-y-2"><h3 class="font-bold gold-text">آپارات | Ali1388Honary</h3><a href="https://www.aparat.com/Ali1388Honary" target="_blank" class="gold-btn inline-flex px-4 py-2 rounded-xl text-xs">باز کردن</a></div>
                 <div class="god-frame p-5 space-y-2"><h3 class="font-bold gold-text">یوتیوب | @AliHonari1388</h3><a href="https://youtube.com/@alihonari1388?si=ZSf2V1C609XrfQ7-" target="_blank" class="gold-btn inline-flex px-4 py-2 rounded-xl text-xs">باز کردن</a></div>
@@ -263,7 +312,6 @@
         </section>
 
         <section id="view-shop" class="app-view hidden view-fade space-y-5">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxjaXJjbGUgY3g9IjYwMCIgY3k9IjIyMCIgcj0iMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGQ0Y2QkEiIHN0cm9rZS13aWR0aD0iMyIgb3BhY2l0eT0iMC43Ii8+CiAgICAgICAgPHBhdGggZD0iTTYwMCw5NSBMNjM1LDE4NSBMNzMwLDE5NSBMNjU4LDI1NSBMNjgwLDM1MCBMNjAwLDI5OCBMNTIwLDM1MCBMNTQyLDI1NSBMNDcwLDE5NSBMNTY1LDE4NSBaIiBmaWxsPSJ1cmwoI2cxKSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgIAogICAgICA8cmVjdCB4PSI0MiIgeT0iMzQiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDIiIHJ4PSIxMiIgZmlsbD0icmdiYSgwLDAsMCwwLjY4KSIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iMTcyIiB5PSI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0ZDRjZCQSIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCI+Uk9ZQUwgU0hPUDwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDA1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSJib2xkIj7Zgdix2YjYtNqv2KfZhyDYs9mE2LfZhtiq24wgVsOYWDwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDQ1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjRkNGNkJBIiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiPtmE2Yjar9mI2Iwg2KjZhtix2Iwg2b7aqSDYs9mG2LMg2Ygg2qnYp9mG2YHbjNqvINin2K7Yqti12KfYtduMPC90ZXh0PgogICAgPC9zdmc+" class="scene-banner" alt="Shop">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">طراحی لوگوی VØX</h3><button onclick="addToCart('لوگوی VØX')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
                 <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">پک سنس و کی‌مپینگ</h3><button onclick="addToCart('پک سنس')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
@@ -273,7 +321,6 @@
         </section>
 
         <section id="view-religious" class="app-view hidden view-fade space-y-5">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxMEI5ODEiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTBCOTgxIi8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0E3RjNEMCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTBCOTgxIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjQTdGM0QwIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxjaXJjbGUgY3g9IjYwMCIgY3k9IjIyMCIgcj0iMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNBN0YzRDAiIHN0cm9rZS13aWR0aD0iMyIgb3BhY2l0eT0iMC43Ii8+CiAgICAgICAgPHBhdGggZD0iTTYwMCw5NSBMNjM1LDE4NSBMNzMwLDE5NSBMNjU4LDI1NSBMNjgwLDM1MCBMNjAwLDI5OCBMNTIwLDM1MCBMNTQyLDI1NSBMNDcwLDE5NSBMNTY1LDE4NSBaIiBmaWxsPSJ1cmwoI2cxKSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgIAogICAgICA8cmVjdCB4PSI0MiIgeT0iMzQiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDIiIHJ4PSIxMiIgZmlsbD0icmdiYSgwLDAsMCwwLjY4KSIgc3Ryb2tlPSIjQTdGM0QwIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPHRleHQgeD0iMTcyIiB5PSI2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI0E3RjNEMCIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCI+U1BJUklUVUFMIEhVQjwvdGV4dD4KICAgICAgPHRleHQgeD0iMTE1NiIgeT0iNDA1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iVGFob21hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSJib2xkIj7Zhdiw2YfYqNuM2Iwg2KrZgtmI24zZhSDZiCDYp9mI2YLYp9iqINi02LHYuduMPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNBN0YzRDAiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+2KfYsNin2YbigIzar9mI2Iwg2YLYqNmE2YfYjCDYsdqp2LnYquKAjNi02YXYp9ixINmIINiq2LPYqNuM2K3Yp9iqINiy2YfYsdinICjYsyk8L3RleHQ+CiAgICA8L3N2Zz4=" class="scene-banner" alt="Religious">
             <div class="god-frame p-6 space-y-4">
                 <div class="flex flex-wrap justify-between items-center gap-2">
                     <h2 class="text-xl font-black gold-text">اوقات شرعی، تقویم و ذکر</h2>
@@ -321,7 +368,7 @@
     <div id="installGuideModal" class="hidden fixed inset-0 z-[70] bg-[#030305]/92 flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
         <div class="god-frame w-full max-w-md p-6 space-y-3 text-xs">
             <h3 class="text-base font-black gold-text">نصب اپلیکیشن aliverse.ir</h3>
-            <p class="text-[var(--text-muted)]">در اندروید (Chrome) اگر دکمه نصب غیرفعال بود، از منو <b>Add to Home screen</b> یا <b>ایجاد میانبر</b> را بزنید؛ در آیفون (Safari) از Share گزینه <b>Add to Home Screen</b> را انتخاب کنید. پس از انتشار روی HTTPS با <code>manifest.json</code> و <code>sw.js</code> امکان نصب کامل PWA فعال می‌شود.</p>
+            <p class="text-[var(--text-muted)]">در اندروید (Chrome) از منوی سه‌نقطه گزینه <b>Add to Home screen / Install app</b> را بزنید؛ در آیفون (Safari) از <b>Share</b> گزینه <b>Add to Home Screen</b> را انتخاب کنید.</p>
             <button onclick="installGuideModal.classList.add('hidden')" class="gold-btn w-full py-2 rounded-xl">بستن</button>
         </div>
     </div>
@@ -329,86 +376,375 @@
     <div id="toast" class="fixed bottom-6 left-6 z-[80] hidden god-frame px-4 py-2.5 text-xs font-bold gold-text"></div>
 
     <script>
-        const SEED_35 = [{"id": "vox-01", "ign": "VØX・Ali亗", "role": "Leader", "avatar": "", "level": 350, "brLeg": 14, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 420, "kd": 2.85}, {"id": "vox-02", "ign": "VØX・Shadow亗", "role": "Co-Leader", "avatar": "", "level": 347, "brLeg": 13, "mpLeg": 14, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 411, "kd": 2.81}, {"id": "vox-03", "ign": "VØX・Ghost亗", "role": "Officer", "avatar": "", "level": 344, "brLeg": 12, "mpLeg": 12, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 402, "kd": 2.77}, {"id": "vox-04", "ign": "VØX・Vanta亗", "role": "Officer", "avatar": "", "level": 341, "brLeg": 11, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 393, "kd": 2.73}, {"id": "vox-05", "ign": "VØX・Reza亗", "role": "Officer", "avatar": "", "level": 338, "brLeg": 10, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 384, "kd": 2.69}, {"id": "vox-06", "ign": "VØX・Parsa亗", "role": "Rusher", "avatar": "", "level": 335, "brLeg": 9, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 375, "kd": 2.65}, {"id": "vox-07", "ign": "VØX・Amir", "role": "BR Captain", "avatar": "", "level": 332, "brLeg": 8, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 366, "kd": 2.61}, {"id": "vox-08", "ign": "VØX・Sina", "role": "Member", "avatar": "", "level": 329, "brLeg": 7, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 357, "kd": 2.57}, {"id": "vox-09", "ign": "VØX・Kian", "role": "Sniper", "avatar": "", "level": 326, "brLeg": 6, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 348, "kd": 2.53}, {"id": "vox-10", "ign": "VØX・Aria", "role": "Rusher", "avatar": "", "level": 323, "brLeg": 14, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 339, "kd": 2.49}, {"id": "vox-11", "ign": "VØX・Nima", "role": "BR Captain", "avatar": "", "level": 320, "brLeg": 13, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 330, "kd": 2.45}, {"id": "vox-12", "ign": "VØX・Armin", "role": "Member", "avatar": "", "level": 317, "brLeg": 12, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 321, "kd": 2.41}, {"id": "vox-13", "ign": "VØX・Dorsa", "role": "Sniper", "avatar": "", "level": 314, "brLeg": 11, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 312, "kd": 2.37}, {"id": "vox-14", "ign": "VØX・Rayan", "role": "Rusher", "avatar": "", "level": 311, "brLeg": 10, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 303, "kd": 2.33}, {"id": "vox-15", "ign": "VØX・Taha", "role": "BR Captain", "avatar": "", "level": 308, "brLeg": 9, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 294, "kd": 2.29}, {"id": "vox-16", "ign": "VØX・Mahdi", "role": "Member", "avatar": "", "level": 305, "brLeg": 8, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 285, "kd": 2.25}, {"id": "vox-17", "ign": "VØX・Erfan", "role": "Sniper", "avatar": "", "level": 302, "brLeg": 7, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 276, "kd": 2.21}, {"id": "vox-18", "ign": "VØX・Pouya", "role": "Rusher", "avatar": "", "level": 299, "brLeg": 6, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 267, "kd": 2.17}, {"id": "vox-19", "ign": "VØX・Kourosh", "role": "BR Captain", "avatar": "", "level": 296, "brLeg": 14, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 258, "kd": 2.13}, {"id": "vox-20", "ign": "VØX・Soroush", "role": "Member", "avatar": "", "level": 293, "brLeg": 13, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 249, "kd": 2.09}, {"id": "vox-21", "ign": "VØX・Farhad", "role": "Sniper", "avatar": "", "level": 290, "brLeg": 12, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 240, "kd": 2.05}, {"id": "vox-22", "ign": "VØX・Milad", "role": "Rusher", "avatar": "", "level": 287, "brLeg": 11, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Grand Master", "missionPts": 231, "kd": 2.01}, {"id": "vox-23", "ign": "VØX・Sepehr", "role": "BR Captain", "avatar": "", "level": 284, "brLeg": 10, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Master", "missionPts": 222, "kd": 1.97}, {"id": "vox-24", "ign": "VØX・Omid", "role": "Member", "avatar": "", "level": 281, "brLeg": 9, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 213, "kd": 1.93}, {"id": "vox-25", "ign": "VØX・Hamed", "role": "Sniper", "avatar": "", "level": 278, "brLeg": 8, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 204, "kd": 1.89}, {"id": "vox-26", "ign": "VØX・Behzad", "role": "Rusher", "avatar": "", "level": 275, "brLeg": 7, "mpLeg": 10, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 195, "kd": 1.85}, {"id": "vox-27", "ign": "VØX・Danial", "role": "BR Captain", "avatar": "", "level": 272, "brLeg": 6, "mpLeg": 8, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 186, "kd": 1.81}, {"id": "vox-28", "ign": "VØX・Matin", "role": "Member", "avatar": "", "level": 269, "brLeg": 14, "mpLeg": 6, "mpRank": "Master", "brRank": "Legendary", "missionPts": 177, "kd": 1.77}, {"id": "vox-29", "ign": "VØX・Yasin", "role": "Sniper", "avatar": "", "level": 266, "brLeg": 13, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 168, "kd": 1.73}, {"id": "vox-30", "ign": "VØX・Arash", "role": "Rusher", "avatar": "", "level": 263, "brLeg": 12, "mpLeg": 13, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 159, "kd": 1.69}, {"id": "vox-31", "ign": "VØX・Salar", "role": "BR Captain", "avatar": "", "level": 260, "brLeg": 11, "mpLeg": 11, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 150, "kd": 1.65}, {"id": "vox-32", "ign": "VØX・Cyrus", "role": "Member", "avatar": "", "level": 257, "brLeg": 10, "mpLeg": 9, "mpRank": "Master", "brRank": "Legendary", "missionPts": 141, "kd": 1.61}, {"id": "vox-33", "ign": "VØX・Titan", "role": "Sniper", "avatar": "", "level": 254, "brLeg": 9, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 132, "kd": 1.57}, {"id": "vox-34", "ign": "VØX・Viper", "role": "Rusher", "avatar": "", "level": 251, "brLeg": 8, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 123, "kd": 1.53}, {"id": "vox-35", "ign": "VØX・Nova", "role": "BR Captain", "avatar": "", "level": 248, "brLeg": 7, "mpLeg": 14, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 114, "kd": 1.49}];
+        const SEED_35 = [{"id": "vox-01", "ign": "VØX・Ali亗", "role": "Leader", "level": 350, "brLeg": 14, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 420, "kd": 2.85}, {"id": "vox-02", "ign": "VØX・Shadow亗", "role": "Co-Leader", "level": 347, "brLeg": 13, "mpLeg": 14, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 411, "kd": 2.81}, {"id": "vox-03", "ign": "VØX・Ghost亗", "role": "Officer", "level": 344, "brLeg": 12, "mpLeg": 12, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 402, "kd": 2.77}, {"id": "vox-04", "ign": "VØX・Vanta亗", "role": "Officer", "level": 341, "brLeg": 11, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 393, "kd": 2.73}, {"id": "vox-05", "ign": "VØX・Reza亗", "role": "Officer", "level": 338, "brLeg": 10, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 384, "kd": 2.69}, {"id": "vox-06", "ign": "VØX・Parsa亗", "role": "Rusher", "level": 335, "brLeg": 9, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 375, "kd": 2.65}, {"id": "vox-07", "ign": "VØX・Amir", "role": "BR Captain", "level": 332, "brLeg": 8, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 366, "kd": 2.61}, {"id": "vox-08", "ign": "VØX・Sina", "role": "Member", "level": 329, "brLeg": 7, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 357, "kd": 2.57}, {"id": "vox-09", "ign": "VØX・Kian", "role": "Sniper", "level": 326, "brLeg": 6, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 348, "kd": 2.53}, {"id": "vox-10", "ign": "VØX・Aria", "role": "Rusher", "level": 323, "brLeg": 14, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 339, "kd": 2.49}, {"id": "vox-11", "ign": "VØX・Nima", "role": "BR Captain", "level": 320, "brLeg": 13, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 330, "kd": 2.45}, {"id": "vox-12", "ign": "VØX・Armin", "role": "Member", "level": 317, "brLeg": 12, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 321, "kd": 2.41}, {"id": "vox-13", "ign": "VØX・Dorsa", "role": "Sniper", "level": 314, "brLeg": 11, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 312, "kd": 2.37}, {"id": "vox-14", "ign": "VØX・Rayan", "role": "Rusher", "level": 311, "brLeg": 10, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 303, "kd": 2.33}, {"id": "vox-15", "ign": "VØX・Taha", "role": "BR Captain", "level": 308, "brLeg": 9, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 294, "kd": 2.29}, {"id": "vox-16", "ign": "VØX・Mahdi", "role": "Member", "level": 305, "brLeg": 8, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 285, "kd": 2.25}, {"id": "vox-17", "ign": "VØX・Erfan", "role": "Sniper", "level": 302, "brLeg": 7, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 276, "kd": 2.21}, {"id": "vox-18", "ign": "VØX・Pouya", "role": "Rusher", "level": 299, "brLeg": 6, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 267, "kd": 2.17}, {"id": "vox-19", "ign": "VØX・Kourosh", "role": "BR Captain", "level": 296, "brLeg": 14, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 258, "kd": 2.13}, {"id": "vox-20", "ign": "VØX・Soroush", "role": "Member", "level": 293, "brLeg": 13, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 249, "kd": 2.09}, {"id": "vox-21", "ign": "VØX・Farhad", "role": "Sniper", "level": 290, "brLeg": 12, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 240, "kd": 2.05}, {"id": "vox-22", "ign": "VØX・Milad", "role": "Rusher", "level": 287, "brLeg": 11, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Grand Master", "missionPts": 231, "kd": 2.01}, {"id": "vox-23", "ign": "VØX・Sepehr", "role": "BR Captain", "level": 284, "brLeg": 10, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Master", "missionPts": 222, "kd": 1.97}, {"id": "vox-24", "ign": "VØX・Omid", "role": "Member", "level": 281, "brLeg": 9, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 213, "kd": 1.93}, {"id": "vox-25", "ign": "VØX・Hamed", "role": "Sniper", "level": 278, "brLeg": 8, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 204, "kd": 1.89}, {"id": "vox-26", "ign": "VØX・Behzad", "role": "Rusher", "level": 275, "brLeg": 7, "mpLeg": 10, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 195, "kd": 1.85}, {"id": "vox-27", "ign": "VØX・Danial", "role": "BR Captain", "level": 272, "brLeg": 6, "mpLeg": 8, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 186, "kd": 1.81}, {"id": "vox-28", "ign": "VØX・Matin", "role": "Member", "level": 269, "brLeg": 14, "mpLeg": 6, "mpRank": "Master", "brRank": "Legendary", "missionPts": 177, "kd": 1.77}, {"id": "vox-29", "ign": "VØX・Yasin", "role": "Sniper", "level": 266, "brLeg": 13, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 168, "kd": 1.73}, {"id": "vox-30", "ign": "VØX・Arash", "role": "Rusher", "level": 263, "brLeg": 12, "mpLeg": 13, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 159, "kd": 1.69}, {"id": "vox-31", "ign": "VØX・Salar", "role": "BR Captain", "level": 260, "brLeg": 11, "mpLeg": 11, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 150, "kd": 1.65}, {"id": "vox-32", "ign": "VØX・Cyrus", "role": "Member", "level": 257, "brLeg": 10, "mpLeg": 9, "mpRank": "Master", "brRank": "Legendary", "missionPts": 141, "kd": 1.61}, {"id": "vox-33", "ign": "VØX・Titan", "role": "Sniper", "level": 254, "brLeg": 9, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 132, "kd": 1.57}, {"id": "vox-34", "ign": "VØX・Viper", "role": "Rusher", "level": 251, "brLeg": 8, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 123, "kd": 1.53}, {"id": "vox-35", "ign": "VØX・Nova", "role": "BR Captain", "level": 248, "brLeg": 7, "mpLeg": 14, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 114, "kd": 1.49}];
         const GUNS = [
-            { mode:"MP", name:"AK117 — Grim Ending", img:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNENEFGMzciIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDRjZCQSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRDRBRjM3Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjRkNGNkJBIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiNENEFGMzciIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0ZDRjZCQSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0ZDRjZCQSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDRjZCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkFTU0FVTFQgUklGTEU8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iYm9sZCI+QUsxMTcg4oCUIEdyaW0gRW5kaW5nPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNGQ0Y2QkEiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+TW9ub2xpdGhpYyDigKIgTWFya3NtYW4g4oCiIE5vIFN0b2NrIOKAoiBPV0MgTGFzZXI8L3RleHQ+CiAgICA8L3N2Zz4=", build:"Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag" },
-            { mode:"MP", name:"Fennec — Ascended", img:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiNEQzI2MjYiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjREMyNjI2Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZDQTVBNSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjREMyNjI2Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRkNBNUE1IiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjRkNBNUE1IiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiNEQzI2MjYiIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0ZDQTVBNSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0ZDQTVBNSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0ZDQTVBNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNGQ0E1QTUiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPlNNRyBSVVNIPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0MDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZm9udC13ZWlnaHQ9ImJvbGQiPkZlbm5lYyDigJQgQXNjZW5kZWQ8L3RleHQ+CiAgICAgIDx0ZXh0IHg9IjExNTYiIHk9IjQ0NSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0ZDQTVBNSIgZm9udC1mYW1pbHk9IlRhaG9tYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIj5ZS00gTGlnaHQg4oCiIE5vIFN0b2NrIOKAoiBFeHRlbmRlZCBNYWcgQSDigKIgR3JhbnVsYXRlZDwvdGV4dD4KICAgIDwvc3ZnPg==", build:"YKM Light Suppressor • No Stock • Extended Mag A • Granulated Grip Tape • Sleight of Hand" },
-            { mode:"BR", name:"BP50 — Battle Meta", img:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxMEI5ODEiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTBCOTgxIi8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0E3RjNEMCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTBCOTgxIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjQTdGM0QwIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjQTdGM0QwIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiMxMEI5ODEiIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0E3RjNEMCIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0E3RjNEMCIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0E3RjNEMCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNBN0YzRDAiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkJSIC8gTVAgVE9QPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0MDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZm9udC13ZWlnaHQ9ImJvbGQiPkJQNTAg4oCUIEJhdHRsZSBNZXRhPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNBN0YzRDAiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+TGVyb3kgNDM4IOKAoiBMb3JlIDltbSDigKIgU3RpcHBsZWQg4oCiIFRhY3RpY2FsIEZvcmVncmlwPC90ZXh0PgogICAgPC9zdmc+", build:"Leroy 438mm • Lore 9mm 60 • Stippled Grip • Tactical Foregrip A • Agency Suppressor" },
-            { mode:"BR", name:"DL Q33 — Zealot", img:"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDQ4MCI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA1MDUwOCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMzOEJERjgiIHN0b3Atb3BhY2l0eT0iMC4zNCIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDkwOTBmIi8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImcxIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMzhCREY4Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0UwRjJGRSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzhCREY4Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI0ODAiIGZpbGw9InVybCgjYmcpIi8+CiAgICAgIDxwYXRoIGQ9Ik0wLDQwMCBMMTIwMCw4MCIgc3Ryb2tlPSIjRTBGMkZFIiBzdHJva2Utb3BhY2l0eT0iMC4xNCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIAogICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1MCwxNTUpIj4KICAgICAgICAgIDxyZWN0IHg9IjMwIiB5PSI2OCIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSIzMiIgcng9IjgiIGZpbGw9InVybCgjZzEpIi8+CiAgICAgICAgICA8cmVjdCB4PSIxMjAiIHk9IjQyIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjI4IiByeD0iNiIgZmlsbD0iIzEyMTIxYSIgc3Ryb2tlPSIjRTBGMkZFIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0yMjAsMTAwIEwyNzUsMTAwIEwyNTUsMTc4IEwyMTUsMTc4IFoiIGZpbGw9IiMzOEJERjgiIG9wYWNpdHk9IjAuOSIvPgogICAgICAgICAgPHBhdGggZD0iTTM2MCwxMDAgTDQxNSwxMDAgTDQwNSwxNTUgTDM2OCwxNTUgWiIgZmlsbD0iI0UwRjJGRSIgb3BhY2l0eT0iMC44NSIvPgogICAgICAgICAgPHJlY3QgeD0iNDcwIiB5PSI3MyIgd2lkdGg9IjY2IiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iI0UwRjJGRSIvPgogICAgICAgIDwvZz4KICAgICAgICAKICAgICAgPHJlY3QgeD0iNDIiIHk9IjM0IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQyIiByeD0iMTIiIGZpbGw9InJnYmEoMCwwLDAsMC42OCkiIHN0cm9rZT0iI0UwRjJGRSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICAgIDx0ZXh0IHg9IjE3MiIgeT0iNjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNFMEYyRkUiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9ImJvbGQiPlNOSVBFUiBNRVRBPC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0MDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzOCIgZm9udC13ZWlnaHQ9ImJvbGQiPkRMIFEzMyDigJQgWmVhbG90PC90ZXh0PgogICAgICA8dGV4dCB4PSIxMTU2IiB5PSI0NDUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNFMEYyRkUiIGZvbnQtZmFtaWx5PSJUYWhvbWEsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSI+TUlQIExpZ2h0IOKAoiBSVEMgTGFzZXIg4oCiIEZNSiDigKIgU2xlaWdodCBvZiBIYW5kPC90ZXh0PgogICAgPC9zdmc+", build:"MIP Light • RTC Laser 7mW • FMJ • Sleight of Hand • Light Suppressor" }
+            { mode: "MP", name: "AK117 — Grim Ending", build: "Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag" },
+            { mode: "MP", name: "Fennec — Ascended", build: "YKM Light Suppressor • No Stock • Extended Mag A • Granulated Grip Tape • Sleight of Hand" },
+            { mode: "BR", name: "BP50 — Battle Meta", build: "Leroy 438mm • Lore 9mm 60 • Stippled Grip • Tactical Foregrip A • Agency Suppressor" },
+            { mode: "BR", name: "DL Q33 — Zealot", build: "MIP Light • RTC Laser 7mW • FMJ • Sleight of Hand • Light Suppressor" }
         ];
-        const KEY_CLAN="aliverse_clan_35_v1", KEY_RX="aliverse_rx_best", KEY_MSGS="aliverse_messages_db";
-        const LEADER_AUTH={ nationalId:"0641113129", firstName:"علی", lastName:"هنری", email:"hly573500@gmail.com", pass:"A64@111a" };
-        let deferredPrompt=null, cart=[];
+        const KEY_CLAN = "aliverse_clan_35_v1", KEY_RX = "aliverse_rx_best", KEY_MSGS = "aliverse_messages_db";
+        const LEADER_AUTH = { nationalId: "0641113129", firstName: "علی", lastName: "هنری", email: "hly573500@gmail.com", pass: "A64@111a" };
+        let deferredPrompt = null, cart = [];
 
-        window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredPrompt=e; });
-        async function installPWA(){ if(deferredPrompt){ deferredPrompt.prompt(); try{await deferredPrompt.userChoice;}catch{} deferredPrompt=null; } else installGuideModal.classList.remove("hidden"); }
-        function showToast(m){ toast.textContent=m; toast.classList.remove("hidden"); clearTimeout(window._t); window._t=setTimeout(()=>toast.classList.add("hidden"),2400); }
-        function copyText(t,l){ navigator.clipboard?.writeText(t).catch(()=>{}); showToast((l||"متن")+" کپی شد"); }
-        function switchView(id){ document.querySelectorAll(".app-view").forEach(v=>v.classList.add("hidden")); document.getElementById("view-"+id)?.classList.remove("hidden"); document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===id)); }
+        window.addEventListener("beforeinstallprompt", function(e) { e.preventDefault(); deferredPrompt = e; });
+        async function installPWA() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                try { await deferredPrompt.userChoice; } catch (err) {}
+                deferredPrompt = null;
+            } else {
+                document.getElementById("installGuideModal").classList.remove("hidden");
+            }
+        }
+        function showToast(m) {
+            const el = document.getElementById("toast");
+            el.textContent = m;
+            el.classList.remove("hidden");
+            clearTimeout(window._t);
+            window._t = setTimeout(function() { el.classList.add("hidden"); }, 2400);
+        }
+        function copyText(t, l) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(t).catch(function() {});
+            }
+            showToast((l || "متن") + " کپی شد");
+        }
+        function switchView(id) {
+            document.querySelectorAll(".app-view").forEach(function(v) { v.classList.add("hidden"); });
+            const target = document.getElementById("view-" + id);
+            if (target) target.classList.remove("hidden");
+            document.querySelectorAll("[data-view]").forEach(function(b) { b.classList.toggle("active", b.dataset.view === id); });
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
 
-        const THEMES=[{id:"royal",label:"طلایی",dot:"linear-gradient(135deg,#BF953F,#FCF6BA)"},{id:"cyber",label:"نئون آبی",dot:"linear-gradient(135deg,#38BDF8,#8B5CF6)"},{id:"emerald",label:"زمردی",dot:"linear-gradient(135deg,#10B981,#D97706)"}];
-        function applyTheme(id){ const t=THEMES.find(x=>x.id===id)||THEMES[0]; document.documentElement.setAttribute("data-theme",t.id); localStorage.setItem("aliverse_theme",t.id); themeDot.style.background=t.dot; themeLabel.textContent=t.label; }
-        function cycleTheme(){ const cur=localStorage.getItem("aliverse_theme")||"royal"; const nxt=THEMES[(THEMES.findIndex(x=>x.id===cur)+1)%THEMES.length]; applyTheme(nxt.id); showToast("تم: "+nxt.label); }
-        applyTheme(localStorage.getItem("aliverse_theme")||"royal");
+        const THEMES = [
+            { id: "royal", label: "طلایی", dot: "linear-gradient(135deg,#BF953F,#FCF6BA)" },
+            { id: "cyber", label: "نئون آبی", dot: "linear-gradient(135deg,#38BDF8,#8B5CF6)" },
+            { id: "emerald", label: "زمردی", dot: "linear-gradient(135deg,#10B981,#D97706)" }
+        ];
+        function applyTheme(id) {
+            const t = THEMES.find(function(x) { return x.id === id; }) || THEMES[0];
+            document.documentElement.setAttribute("data-theme", t.id);
+            localStorage.setItem("aliverse_theme", t.id);
+            document.getElementById("themeDot").style.background = t.dot;
+            document.getElementById("themeLabel").textContent = t.label;
+        }
+        function cycleTheme() {
+            const cur = localStorage.getItem("aliverse_theme") || "royal";
+            const idx = THEMES.findIndex(function(x) { return x.id === cur; });
+            const nxt = THEMES[(idx + 1) % THEMES.length];
+            applyTheme(nxt.id);
+            showToast("تم: " + nxt.label);
+        }
+        applyTheme(localStorage.getItem("aliverse_theme") || "royal");
 
-        function getClan35(){ try{ const r=JSON.parse(localStorage.getItem(KEY_CLAN)); if(Array.isArray(r)&&r.length) return r; }catch{} localStorage.setItem(KEY_CLAN,JSON.stringify(SEED_35)); return SEED_35.slice(); }
-        function resetClan35Seed(){ localStorage.setItem(KEY_CLAN,JSON.stringify(SEED_35)); renderClanLeaderboard(); showToast("لیست ۳۵ نفره بازنشانی شد"); }
-        function calcScore(m){ return (m.level||0)*2 + (m.brLeg||0)*150 + (m.mpLeg||0)*150 + (m.missionPts||0) + (m.mpRank==="Top 5000"?600:350); }
-        function renderClanLeaderboard(){
-            const f=clanRoleFilter.value;
-            const list=getClan35().filter(m=>f==="ALL"||m.role===f).map(m=>({...m,score:calcScore(m)})).sort((a,b)=>b.score-a.score);
-            homeClanCount.textContent=getClan35().length;
-            clanLeaderboardBody.innerHTML=list.map((m,i)=>{
-                const rankTag = i===0?"👑 #1":i===1?"🥈 #2":i===2?"🥉 #3":"#"+(i+1);
-                return `<tr><td class="py-2.5 px-2 font-mono font-bold ${i<3?"gold-text":""}">${rankTag}</td><td class="py-2.5 px-2 font-bold">${m.ign}</td><td class="py-2.5 px-2"><span class="px-2 py-0.5 rounded-full bg-red-950/60 border border-[var(--border-gold)] text-[10px]">${m.role}</span></td><td class="py-2.5 px-2 font-mono">${m.level}</td><td class="py-2.5 px-2 font-mono text-emerald-400">${m.kd}</td><td class="py-2.5 px-2 font-mono text-amber-200">${m.brLeg} / ${m.mpLeg}</td><td class="py-2.5 px-2 text-[10px]">${m.mpRank}</td><td class="py-2.5 px-2 font-mono font-black gold-text">${m.score.toLocaleString("en-US")}</td></tr>`;
+        function getClan35() {
+            try {
+                const r = JSON.parse(localStorage.getItem(KEY_CLAN));
+                if (Array.isArray(r) && r.length) return r;
+            } catch (e) {}
+            localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35));
+            return SEED_35.slice();
+        }
+        function resetClan35Seed() {
+            localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35));
+            renderClanLeaderboard();
+            showToast("لیست ۳۵ نفره بازنشانی شد");
+        }
+        function calcScore(m) {
+            return (m.level || 0) * 2 + (m.brLeg || 0) * 150 + (m.mpLeg || 0) * 150 + (m.missionPts || 0) + (m.mpRank === "Top 5000" ? 600 : 350);
+        }
+        function renderClanLeaderboard() {
+            const f = document.getElementById("clanRoleFilter").value;
+            const raw = getClan35();
+            document.getElementById("homeClanCount").textContent = raw.length;
+            const list = raw
+                .filter(function(m) { return f === "ALL" || m.role === f; })
+                .map(function(m) { return Object.assign({}, m, { score: calcScore(m) }); })
+                .sort(function(a, b) { return b.score - a.score; });
+            document.getElementById("clanLeaderboardBody").innerHTML = list.map(function(m, i) {
+                const rankTag = i === 0 ? "👑 #1" : (i === 1 ? "🥈 #2" : (i === 2 ? "🥉 #3" : "#" + (i + 1)));
+                return '<tr>' +
+                    '<td class="py-2.5 px-2 font-mono font-bold ' + (i < 3 ? 'gold-text' : '') + '">' + rankTag + '</td>' +
+                    '<td class="py-2.5 px-2 font-bold">' + m.ign + '</td>' +
+                    '<td class="py-2.5 px-2"><span class="px-2 py-0.5 rounded-full bg-red-950/60 border border-[var(--border-gold)] text-[10px]">' + m.role + '</span></td>' +
+                    '<td class="py-2.5 px-2 font-mono">' + m.level + '</td>' +
+                    '<td class="py-2.5 px-2 font-mono text-emerald-400">' + m.kd + '</td>' +
+                    '<td class="py-2.5 px-2 font-mono text-amber-200">' + m.brLeg + ' / ' + m.mpLeg + '</td>' +
+                    '<td class="py-2.5 px-2 text-[10px]">' + m.mpRank + '</td>' +
+                    '<td class="py-2.5 px-2 font-mono font-black gold-text">' + m.score.toLocaleString("en-US") + '</td>' +
+                    '</tr>';
             }).join("");
         }
-        function saveMyClanProfile(e){ e.preventDefault(); const list=getClan35(); list.unshift({id:"m-"+Date.now(),ign:cpIgn.value.trim(),role:cpRole.value,level:+cpLevel.value||300,kd:2.4,brLeg:+cpBrLeg.value||0,mpLeg:+cpMpLeg.value||0,mpRank:"Legendary",brRank:"Legendary",missionPts:210}); localStorage.setItem(KEY_CLAN,JSON.stringify(list)); e.target.reset(); renderClanLeaderboard(); showToast("عضو جدید اضافه شد"); }
+        function saveMyClanProfile(e) {
+            e.preventDefault();
+            const list = getClan35();
+            list.unshift({
+                id: "m-" + Date.now(),
+                ign: document.getElementById("cpIgn").value.trim(),
+                role: document.getElementById("cpRole").value,
+                level: Number(document.getElementById("cpLevel").value) || 300,
+                kd: 2.4,
+                brLeg: Number(document.getElementById("cpBrLeg").value) || 0,
+                mpLeg: Number(document.getElementById("cpMpLeg").value) || 0,
+                mpRank: "Legendary",
+                brRank: "Legendary",
+                missionPts: 210
+            });
+            localStorage.setItem(KEY_CLAN, JSON.stringify(list));
+            e.target.reset();
+            renderClanLeaderboard();
+            showToast("عضو جدید اضافه شد");
+        }
 
-        function filterGuns(mode,btn){ document.querySelectorAll("#view-loadouts .sub-tab").forEach(b=>b.classList.remove("active")); btn.classList.add("active"); renderGuns(mode); }
-        function renderGuns(mode="ALL"){ gunsGrid.innerHTML=GUNS.filter(g=>mode==="ALL"||g.mode===mode).map(g=>`<div class="god-frame p-5 space-y-3"><img src="${g.img}" class="gun-img" alt="${g.name}"><div class="flex justify-between items-center"><h3 class="font-black gold-text">${g.name}</h3><span class="text-[10px] px-2 py-0.5 rounded-full bg-red-950 border border-[var(--border-gold)]">${g.mode}</span></div><p class="text-xs font-mono text-[var(--text-muted)]">${g.build}</p><button onclick="copyText('${g.build}','اتچمنت ${g.name}')" class="gold-btn px-4 py-2 rounded-xl text-xs">کپی اتچمنت</button></div>`).join(""); }
+        function filterGuns(mode, btn) {
+            document.querySelectorAll("#view-loadouts .sub-tab").forEach(function(b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            renderGuns(mode);
+        }
+        function renderGuns(mode) {
+            const m = mode || "ALL";
+            document.getElementById("gunsGrid").innerHTML = GUNS
+                .filter(function(g) { return m === "ALL" || g.mode === m; })
+                .map(function(g) {
+                    return '<div class="god-frame p-5 space-y-3">' +
+                        '<div class="flex justify-between items-center"><h3 class="font-black gold-text">' + g.name + '</h3>' +
+                        '<span class="text-[10px] px-2 py-0.5 rounded-full bg-red-950 border border-[var(--border-gold)]">' + g.mode + '</span></div>' +
+                        '<p class="text-xs font-mono text-[var(--text-muted)] leading-6">' + g.build + '</p>' +
+                        '<button onclick="copyText('' + g.build + '', 'اتچمنت ' + g.name + '')" class="gold-btn px-4 py-2 rounded-xl text-xs">کپی اتچمنت</button>' +
+                        '</div>';
+                }).join("");
+        }
 
-        let rxState="idle",rxTimer=null,rxStart=0,cpsCount=0,cpsActive=false,board=Array(9).fill(""),rakat=0,tasbih=0;
-        function loadRxBest(){ const b=localStorage.getItem(KEY_RX); const t=b?b+" ms":"-- ms"; rxBest.textContent=t; homeBestReaction.textContent=t; }
-        function handleReactionClick(){ if(rxState==="idle"||rxState==="done"){ rxState="waiting"; rxBox.style.background="#450a0a"; rxBox.textContent="صبر کن..."; rxTimer=setTimeout(()=>{ rxState="ready"; rxStart=performance.now(); rxBox.style.background="#064e3b"; rxBox.textContent="بزن!"; },1100+Math.random()*1800); } else if(rxState==="waiting"){ clearTimeout(rxTimer); rxState="done"; rxBox.style.background="#0b0b12"; rxBox.textContent="زود زدی!"; } else{ const ms=Math.round(performance.now()-rxStart); rxState="done"; rxBox.style.background="#0b0b12"; rxBox.textContent=ms+" ms"; const p=Number(localStorage.getItem(KEY_RX)); if(!p||ms<p)localStorage.setItem(KEY_RX,String(ms)); loadRxBest(); } }
-        function hitCps(){ if(!cpsActive){ cpsActive=true; cpsCount=0; setTimeout(()=>{ cpsActive=false; cpsRes.textContent=`سرعت: ${(cpsCount/5).toFixed(1)} CPS`; },5000); } cpsCount++; document.getElementById("cpsCount").textContent=cpsCount; }
-        function calcEdpi(){ const e=Math.round((+edpiDpi.value||0)*(+edpiSens.value||0)); edpiResult.textContent=e; edpiStyle.textContent=e<900?"دقیق":e<=1800?"متعادل":"سریع"; }
-        function calcBmi(){ const h=(+bmiH.value||175)/100,w=+bmiW.value||70; bmiRes.textContent="BMI: "+(w/(h*h)).toFixed(1); }
-        function genPass(){ const c="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789@#$%"; passOut.value=Array.from({length:12},()=>c[Math.floor(Math.random()*c.length)]).join(""); }
-        function renderTtt(){ tttGrid.innerHTML=board.map((v,i)=>`<div class="ttt-cell" onclick="moveTtt(${i})">${v}</div>`).join(""); }
-        function checkWin(b){ for(const[a,c,d]of[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]])if(b[a]&&b[a]===b[c]&&b[a]===b[d])return b[a]; return b.includes("")?null:"draw"; }
-        function moveTtt(i){ if(board[i]||checkWin(board))return; board[i]="X"; let w=checkWin(board); if(!w){ const e=board.map((v,x)=>v?null:x).filter(x=>x!==null); if(e.length)board[e[Math.floor(Math.random()*e.length)]]="O"; w=checkWin(board); } renderTtt(); tttStatus.textContent=w==="X"?"بردی!":w==="O"?"ربات برد!":w==="draw"?"مساوی!":"نوبت شما"; }
-        function resetTtt(){ board=Array(9).fill(""); renderTtt(); tttStatus.textContent="نوبت شما (X)"; }
+        let rxState = "idle", rxTimer = null, rxStart = 0, cpsCount = 0, cpsActive = false, board = Array(9).fill(""), rakat = 0, tasbih = 0;
+        function loadRxBest() {
+            const b = localStorage.getItem(KEY_RX);
+            const t = b ? b + " ms" : "-- ms";
+            document.getElementById("rxBest").textContent = t;
+            document.getElementById("homeBestReaction").textContent = t;
+        }
+        function handleReactionClick() {
+            const rxBox = document.getElementById("rxBox");
+            if (rxState === "idle" || rxState === "done") {
+                rxState = "waiting"; rxBox.style.background = "#450a0a"; rxBox.textContent = "صبر کن...";
+                rxTimer = setTimeout(function() {
+                    rxState = "ready"; rxStart = performance.now(); rxBox.style.background = "#064e3b"; rxBox.textContent = "بزن!";
+                }, 1100 + Math.random() * 1800);
+            } else if (rxState === "waiting") {
+                clearTimeout(rxTimer); rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = "زود زدی!";
+            } else {
+                const ms = Math.round(performance.now() - rxStart);
+                rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = ms + " ms";
+                const p = Number(localStorage.getItem(KEY_RX));
+                if (!p || ms < p) localStorage.setItem(KEY_RX, String(ms));
+                loadRxBest();
+            }
+        }
+        function hitCps() {
+            if (!cpsActive) {
+                cpsActive = true; cpsCount = 0;
+                setTimeout(function() {
+                    cpsActive = false;
+                    document.getElementById("cpsRes").textContent = "سرعت: " + (cpsCount / 5).toFixed(1) + " CPS";
+                }, 5000);
+            }
+            cpsCount++;
+            document.getElementById("cpsCount").textContent = cpsCount;
+        }
+        function calcEdpi() {
+            const e = Math.round((Number(document.getElementById("edpiDpi").value) || 0) * (Number(document.getElementById("edpiSens").value) || 0));
+            document.getElementById("edpiResult").textContent = e;
+            document.getElementById("edpiStyle").textContent = e < 900 ? "دقیق" : (e <= 1800 ? "متعادل" : "سریع");
+        }
+        function calcBmi() {
+            const h = (Number(document.getElementById("bmiH").value) || 175) / 100;
+            const w = Number(document.getElementById("bmiW").value) || 70;
+            document.getElementById("bmiRes").textContent = "BMI: " + (w / (h * h)).toFixed(1);
+        }
+        function genPass() {
+            const c = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789@#$%";
+            document.getElementById("passOut").value = Array.from({ length: 12 }, function() { return c[Math.floor(Math.random() * c.length)]; }).join("");
+        }
+        function renderTtt() {
+            document.getElementById("tttGrid").innerHTML = board.map(function(v, i) {
+                return '<div class="ttt-cell" onclick="moveTtt(' + i + ')">' + v + '</div>';
+            }).join("");
+        }
+        function checkWin(b) {
+            const wins = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+            for (let i = 0; i < wins.length; i++) {
+                const a = wins[i][0], c = wins[i][1], d = wins[i][2];
+                if (b[a] && b[a] === b[c] && b[a] === b[d]) return b[a];
+            }
+            return b.indexOf("") !== -1 ? null : "draw";
+        }
+        function moveTtt(i) {
+            if (board[i] || checkWin(board)) return;
+            board[i] = "X";
+            let w = checkWin(board);
+            if (!w) {
+                const empty = [];
+                for (let k = 0; k < board.length; k++) if (!board[k]) empty.push(k);
+                if (empty.length) board[empty[Math.floor(Math.random() * empty.length)]] = "O";
+                w = checkWin(board);
+            }
+            renderTtt();
+            document.getElementById("tttStatus").textContent = w === "X" ? "بردی!" : (w === "O" ? "ربات برد!" : (w === "draw" ? "مساوی!" : "نوبت شما (X)"));
+        }
+        function resetTtt() {
+            board = Array(9).fill(""); renderTtt();
+            document.getElementById("tttStatus").textContent = "نوبت شما (X)";
+        }
 
-        function addToCart(x){ cart.push(x); cartList.innerHTML=cart.map(i=>"• "+i).join("<br>"); showToast(x+" اضافه شد"); }
-        function checkoutCart(){ if(!cart.length)return showToast("سبد خالی است"); const m=JSON.parse(localStorage.getItem(KEY_MSGS)||"[]"); m.unshift({sender:"سفارش",contact:"فروشگاه",body:cart.join("، "),date:new Date().toLocaleString("fa-IR")}); localStorage.setItem(KEY_MSGS,JSON.stringify(m)); cart=[]; cartList.textContent="سبد خرید خالی است."; showToast("ثبت شد"); }
+        function addToCart(x) {
+            cart.push(x);
+            document.getElementById("cartList").innerHTML = cart.map(function(i) { return "• " + i; }).join("<br>");
+            showToast(x + " اضافه شد");
+        }
+        function checkoutCart() {
+            if (!cart.length) return showToast("سبد خالی است");
+            const m = JSON.parse(localStorage.getItem(KEY_MSGS) || "[]");
+            m.unshift({ sender: "سفارش", contact: "فروشگاه", body: cart.join("، "), date: new Date().toLocaleString("fa-IR") });
+            localStorage.setItem(KEY_MSGS, JSON.stringify(m));
+            cart = [];
+            document.getElementById("cartList").textContent = "سبد خرید خالی است.";
+            showToast("ثبت شد");
+        }
 
-        const CITIES={"تهران":["05:45","07:12","12:10","14:52","17:10","18:32"],"مشهد":["05:14","06:40","11:38","14:20","16:38","18:00"],"اصفهان":["05:40","07:03","12:04","14:50","17:08","18:28"],"شیراز":["05:35","06:56","12:00","14:50","17:09","18:26"],"تبریز":["06:10","07:38","12:30","15:08","17:25","18:50"],"قم":["05:44","07:09","12:09","14:52","17:11","18:31"]};
-        const PN=["صبح","طلوع","ظهر","عصر","مغرب","عشا"];
-        function updateCityData(){ const c=citySelect.value,t=CITIES[c]||CITIES["تهران"]; prayerGrid.innerHTML=t.map((x,i)=>`<div class="p-2 rounded-xl bg-[#07070b] border border-white/10"><div class="text-[10px]">${PN[i]}</div><b class="font-mono gold-text">${x}</b></div>`).join(""); }
-        function incRakat(){ rakatCount.textContent=++rakat; } function resetRakat(){ rakat=0; rakatCount.textContent=0; }
-        function incTasbih(){ tasbih=(tasbih+1)%100; tasbihCount.textContent=tasbih; tasbihLabel.textContent=tasbih<34?"الله اکبر (۳۴)":tasbih<67?"الحمدلله (۳۳)":"سبحان الله (۳۳)"; } function resetTasbih(){ tasbih=0; tasbihCount.textContent=0; }
-        function playAzanChime(){ showToast("یادآور اذان فعال شد"); }
-        function tick(){ const n=new Date(),t=n.toLocaleTimeString("en-GB"); relClockBig.textContent=t; try{ const s=new Intl.DateTimeFormat("fa-IR",{dateStyle:"full"}).format(n); calShamsi.textContent=s; calGhamari.textContent=new Intl.DateTimeFormat("fa-IR-u-ca-islamic",{dateStyle:"full"}).format(n); }catch{} calMiladi.textContent=n.toLocaleDateString("en-US"); }
+        const CITIES = {
+            "تهران": ["05:45","07:12","12:10","14:52","17:10","18:32"],
+            "مشهد": ["05:14","06:40","11:38","14:20","16:38","18:00"],
+            "اصفهان": ["05:40","07:03","12:04","14:50","17:08","18:28"],
+            "شیراز": ["05:35","06:56","12:00","14:50","17:09","18:26"],
+            "تبریز": ["06:10","07:38","12:30","15:08","17:25","18:50"],
+            "قم": ["05:44","07:09","12:09","14:52","17:11","18:31"]
+        };
+        const PN = ["صبح","طلوع","ظهر","عصر","مغرب","عشا"];
+        function updateCityData() {
+            const c = document.getElementById("citySelect").value;
+            const t = CITIES[c] || CITIES["تهران"];
+            document.getElementById("prayerGrid").innerHTML = t.map(function(x, i) {
+                return '<div class="p-2 rounded-xl bg-[#07070b] border border-white/10"><div class="text-[10px]">' + PN[i] + '</div><b class="font-mono gold-text">' + x + '</b></div>';
+            }).join("");
+        }
+        function incRakat() { document.getElementById("rakatCount").textContent = ++rakat; }
+        function resetRakat() { rakat = 0; document.getElementById("rakatCount").textContent = 0; }
+        function incTasbih() {
+            tasbih = (tasbih + 1) % 100;
+            document.getElementById("tasbihCount").textContent = tasbih;
+            document.getElementById("tasbihLabel").textContent = tasbih < 34 ? "الله اکبر (۳۴)" : (tasbih < 67 ? "الحمدلله (۳۳)" : "سبحان الله (۳۳)");
+        }
+        function resetTasbih() { tasbih = 0; document.getElementById("tasbihCount").textContent = 0; }
+        function playAzanChime() { showToast("یادآور اذان فعال شد"); }
+        function tick() {
+            const n = new Date();
+            document.getElementById("relClockBig").textContent = n.toLocaleTimeString("en-GB");
+            try {
+                document.getElementById("calShamsi").textContent = new Intl.DateTimeFormat("fa-IR", { dateStyle: "full" }).format(n);
+                document.getElementById("calGhamari").textContent = new Intl.DateTimeFormat("fa-IR-u-ca-islamic", { dateStyle: "full" }).format(n);
+            } catch (e) {}
+            document.getElementById("calMiladi").textContent = n.toLocaleDateString("en-US");
+        }
 
-        function openAuthGate(){ authGate.classList.remove("hidden"); }
-        function handleLeaderLogin(e){ e.preventDefault(); const ok=leaderNationalIdInput.value.trim()===LEADER_AUTH.nationalId&&leaderFirstNameInput.value.trim()===LEADER_AUTH.firstName&&leaderLastNameInput.value.trim()===LEADER_AUTH.lastName&&leaderEmailInput.value.trim().toLowerCase()===LEADER_AUTH.email&&leaderPassInput.value.trim()===LEADER_AUTH.pass; if(!ok)return showToast("اطلاعات لیدر اشتباه است"); authGate.classList.add("hidden"); navLeaderBtn.classList.remove("hidden"); navLeaderBtn.classList.add("flex"); mNavLeaderBtn.classList.remove("hidden"); headerAuthOpenBtn.classList.add("hidden"); headerUserPill.classList.remove("hidden"); headerUserPill.classList.add("flex"); headerUserName.textContent="علی هنری"; switchView("leader"); }
-        function logoutUser(){ navLeaderBtn.classList.add("hidden"); mNavLeaderBtn.classList.add("hidden"); headerUserPill.classList.add("hidden"); headerAuthOpenBtn.classList.remove("hidden"); switchView("home"); }
-        function saveBroadcast(){ localStorage.setItem("aliverse_broadcast",bcInput.value.trim()); applyBroadcast(); } function clearBroadcast(){ localStorage.removeItem("aliverse_broadcast"); applyBroadcast(); }
-        function applyBroadcast(){ const v=localStorage.getItem("aliverse_broadcast")||""; broadcastBanner.classList.toggle("hidden",!v); broadcastBanner.textContent=v; }
-        function exportUsersCsv(){ const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob(["﻿clan_count,35
-"],{type:"text/csv;charset=utf-8;"})); a.download="vox_clan_35.csv"; a.click(); }
-        function handlePhotoUpload(e){ const f=e.target.files?.[0]; if(!f)return; const r=new FileReader(); r.onload=ev=>{ localStorage.setItem("aliverse_leader_photo",ev.target.result); heroAvatarImg.src=ev.target.result; }; r.readAsDataURL(f); }
-        function handlePcPhotoUpload(e){ showToast("تصویر سیستم به‌روز شد"); } function handleClanAvatarUpload(e){ showToast("آواتار آماده شد"); }
+        function openAuthGate() { document.getElementById("authGate").classList.remove("hidden"); }
+        function handleLeaderLogin(e) {
+            e.preventDefault();
+            const ok =
+                document.getElementById("leaderNationalIdInput").value.trim() === LEADER_AUTH.nationalId &&
+                document.getElementById("leaderFirstNameInput").value.trim() === LEADER_AUTH.firstName &&
+                document.getElementById("leaderLastNameInput").value.trim() === LEADER_AUTH.lastName &&
+                document.getElementById("leaderEmailInput").value.trim().toLowerCase() === LEADER_AUTH.email &&
+                document.getElementById("leaderPassInput").value.trim() === LEADER_AUTH.pass;
+            if (!ok) return showToast("اطلاعات لیدر اشتباه است");
+            document.getElementById("authGate").classList.add("hidden");
+            document.getElementById("navLeaderBtn").classList.remove("hidden");
+            document.getElementById("navLeaderBtn").classList.add("flex");
+            document.getElementById("mNavLeaderBtn").classList.remove("hidden");
+            document.getElementById("headerAuthOpenBtn").classList.add("hidden");
+            document.getElementById("headerUserPill").classList.remove("hidden");
+            document.getElementById("headerUserPill").classList.add("flex");
+            document.getElementById("headerUserName").textContent = "علی هنری";
+            switchView("leader");
+        }
+        function logoutUser() {
+            document.getElementById("navLeaderBtn").classList.add("hidden");
+            document.getElementById("mNavLeaderBtn").classList.add("hidden");
+            document.getElementById("headerUserPill").classList.add("hidden");
+            document.getElementById("headerAuthOpenBtn").classList.remove("hidden");
+            switchView("home");
+        }
+        function saveBroadcast() { localStorage.setItem("aliverse_broadcast", document.getElementById("bcInput").value.trim()); applyBroadcast(); }
+        function clearBroadcast() { localStorage.removeItem("aliverse_broadcast"); applyBroadcast(); }
+        function applyBroadcast() {
+            const v = localStorage.getItem("aliverse_broadcast") || "";
+            const b = document.getElementById("broadcastBanner");
+            b.classList.toggle("hidden", !v);
+            b.textContent = v;
+        }
+        function exportUsersCsv() {
+            const csvText = "﻿name,role,level,kd\n" + getClan35().map(function(m) {
+                return [m.ign, m.role, m.level, m.kd].join(",");
+            }).join("\n");
+            const a = document.createElement("a");
+            a.href = URL.createObjectURL(new Blob([csvText], { type: "text/csv;charset=utf-8;" }));
+            a.download = "vox_clan_35.csv";
+            a.click();
+        }
+        function handlePhotoUpload(e) {
+            const f = e.target.files && e.target.files[0];
+            if (!f) return;
+            const r = new FileReader();
+            r.onload = function(ev) {
+                localStorage.setItem("aliverse_leader_photo", ev.target.result);
+                document.getElementById("heroAvatarImg").src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+        }
+        function handlePcPhotoUpload(e) {
+            const f = e.target.files && e.target.files[0];
+            if (!f) return;
+            const r = new FileReader();
+            r.onload = function(ev) {
+                localStorage.setItem("aliverse_pc_photo", ev.target.result);
+                document.getElementById("pcRigImg").src = ev.target.result;
+            };
+            r.readAsDataURL(f);
+        }
 
-        const cv=royalCanvas,cx=cv.getContext("2d"); let pts=[];
-        function rz(){ cv.width=innerWidth; cv.height=innerHeight; } addEventListener("resize",rz); rz();
-        for(let i=0;i<36;i++) pts.push({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*2+.6,vy:Math.random()*.6+.2,c:i%3?"252,246,186":"220,38,38"});
-        (function lp(){ cx.clearRect(0,0,cv.width,cv.height); pts.forEach(p=>{ p.y-=p.vy; if(p.y<0)p.y=cv.height; cx.beginPath(); cx.arc(p.x,p.y,p.r,0,Math.PI*2); cx.fillStyle=`rgba(${p.c},.5)`; cx.fill(); }); requestAnimationFrame(lp); })();
+        const cv = document.getElementById("royalCanvas"), cx = cv.getContext("2d");
+        let pts = [];
+        function rz() { cv.width = window.innerWidth; cv.height = window.innerHeight; }
+        window.addEventListener("resize", rz); rz();
+        for (let i = 0; i < 36; i++) pts.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: Math.random() * 2 + 0.6, vy: Math.random() * 0.6 + 0.2, c: i % 3 ? "252,246,186" : "220,38,38" });
+        (function lp() {
+            cx.clearRect(0, 0, cv.width, cv.height);
+            pts.forEach(function(p) {
+                p.y -= p.vy;
+                if (p.y < 0) p.y = cv.height;
+                cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                cx.fillStyle = "rgba(" + p.c + ",0.5)"; cx.fill();
+            });
+            requestAnimationFrame(lp);
+        })();
 
-        renderClanLeaderboard(); renderGuns(); loadRxBest(); calcEdpi(); calcBmi(); genPass(); renderTtt(); updateCityData(); applyBroadcast(); tick(); setInterval(tick,1000);
-        quickNote.value=localStorage.getItem("aliverse_note")||"";
-        if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){ window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{})); }
+        renderClanLeaderboard();
+        renderGuns("ALL");
+        loadRxBest();
+        calcEdpi();
+        calcBmi();
+        genPass();
+        renderTtt();
+        updateCityData();
+        applyBroadcast();
+        tick();
+        setInterval(tick, 1000);
+        document.getElementById("quickNote").value = localStorage.getItem("aliverse_note") || "";
+        if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+            window.addEventListener("load", function() {
+                navigator.serviceWorker.register("./sw.js").catch(function() {});
+            });
+        }
     </script>
 </body>
 </html>
