@@ -75,6 +75,78 @@
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
+<svg class="hidden" aria-hidden="true">
+        <symbol id="ico-crown" viewBox="0 0 24 24" fill="none">
+            <path d="M3 18L5 7L9.5 11.5L12 4L14.5 11.5L19 7L21 18H3Z" fill="url(#goldGrad)" stroke="#FCF6BA" stroke-width="1.3"/>
+            <path d="M4 20.5H20" stroke="#FCF6BA" stroke-width="1.8" stroke-linecap="round"/>
+            <defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF6BA"/><stop offset="100%" stop-color="#B38728"/></linearGradient></defs>
+        </symbol>
+        <symbol id="ico-shield" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L4.5 5.6V11.4C4.5 16.4 7.7 20.8 12 22C16.3 20.8 19.5 16.4 19.5 11.4V5.6L12 2.5Z" fill="rgba(153,27,27,0.35)" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M12 7L14.8 11.5L12 16L9.2 11.5L12 7Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-cpu" viewBox="0 0 24 24" fill="none">
+            <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="#FCF6BA" stroke-width="1.7"/>
+            <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#DC2626"/>
+            <path d="M9 2.5V6M15 2.5V6M9 18V21.5M15 18V21.5M2.5 9H6M2.5 15H6M18 9H21.5M18 15H21.5" stroke="#BF953F" stroke-width="1.6" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-crosshair" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="7" stroke="#FCF6BA" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="2.2" fill="#DC2626"/>
+            <path d="M12 2V6.5M12 17.5V22M2 12H6.5M17.5 12H22" stroke="#BF953F" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-play" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9.5" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M10 8.3L16.2 12L10 15.7V8.3Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-shop" viewBox="0 0 24 24" fill="none">
+            <path d="M4 9L6 4H18L20 9M5 9H19V20H5V9Z" stroke="#FCF6BA" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.5 13H14.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-crescent" viewBox="0 0 24 24" fill="none">
+            <path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="rgba(252,246,186,0.25)" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M17.5 5.5L18.2 7.2L20 7.9L18.2 8.6L17.5 10.3L16.8 8.6L15 7.9L16.8 7.2Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-bolt" viewBox="0 0 24 24" fill="none">
+            <path d="M13.5 2.5L5 13.5H11.5L10.5 21.5L19 10.5H12.5L13.5 2.5Z" fill="#FCF6BA" stroke="#DC2626" stroke-width="1.1" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+<svg class="hidden" aria-hidden="true">
+        <symbol id="ico-crown" viewBox="0 0 24 24" fill="none">
+            <path d="M3 18L5 7L9.5 11.5L12 4L14.5 11.5L19 7L21 18H3Z" fill="url(#goldGrad)" stroke="#FCF6BA" stroke-width="1.3"/>
+            <path d="M4 20.5H20" stroke="#FCF6BA" stroke-width="1.8" stroke-linecap="round"/>
+            <defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF6BA"/><stop offset="100%" stop-color="#B38728"/></linearGradient></defs>
+        </symbol>
+        <symbol id="ico-shield" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L4.5 5.6V11.4C4.5 16.4 7.7 20.8 12 22C16.3 20.8 19.5 16.4 19.5 11.4V5.6L12 2.5Z" fill="rgba(153,27,27,0.35)" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M12 7L14.8 11.5L12 16L9.2 11.5L12 7Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-cpu" viewBox="0 0 24 24" fill="none">
+            <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="#FCF6BA" stroke-width="1.7"/>
+            <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#DC2626"/>
+            <path d="M9 2.5V6M15 2.5V6M9 18V21.5M15 18V21.5M2.5 9H6M2.5 15H6M18 9H21.5M18 15H21.5" stroke="#BF953F" stroke-width="1.6" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-crosshair" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="7" stroke="#FCF6BA" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="2.2" fill="#DC2626"/>
+            <path d="M12 2V6.5M12 17.5V22M2 12H6.5M17.5 12H22" stroke="#BF953F" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-play" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9.5" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M10 8.3L16.2 12L10 15.7V8.3Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-shop" viewBox="0 0 24 24" fill="none">
+            <path d="M4 9L6 4H18L20 9M5 9H19V20H5V9Z" stroke="#FCF6BA" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.5 13H14.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ico-crescent" viewBox="0 0 24 24" fill="none">
+            <path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="rgba(252,246,186,0.25)" stroke="#FCF6BA" stroke-width="1.6"/>
+            <path d="M17.5 5.5L18.2 7.2L20 7.9L18.2 8.6L17.5 10.3L16.8 8.6L15 7.9L16.8 7.2Z" fill="#FCF6BA"/>
+        </symbol>
+        <symbol id="ico-bolt" viewBox="0 0 24 24" fill="none">
+            <path d="M13.5 2.5L5 13.5H11.5L10.5 21.5L19 10.5H12.5L13.5 2.5Z" fill="#FCF6BA" stroke="#DC2626" stroke-width="1.1" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
     <canvas id="royalCanvas"></canvas>
     <div id="broadcastBanner" class="hidden relative z-50 bg-gradient-to-l from-[#5c0f0f] via-[#8f1d1d] to-[#5c0f0f] border-b border-[var(--gold-1)] text-amber-100 text-xs font-bold py-2 px-4 text-center"></div>
 
@@ -100,6 +172,8 @@
                 <button onclick="switchView('tools')" data-view="tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزارها</button>
                 <button onclick="switchView('shop')" data-view="shop" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">فروشگاه</button>
                 <button onclick="switchView('religious')" data-view="religious" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">مذهبی و تقویم</button>
+                                <button onclick="switchView('extra-codm')" data-view="extra-codm" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">گان‌های بیشتر</button>
+                <button onclick="switchView('extra-tools')" data-view="extra-tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزار بیشتر</button>
                 <button id="navLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden nav-tab h-full px-2.5 text-xs font-bold gold-text items-center">پنل لیدر</button>
             </nav>
 
@@ -125,6 +199,8 @@
             <button onclick="switchView('tools')" data-view="tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزارها</button>
             <button onclick="switchView('shop')" data-view="shop" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">فروشگاه</button>
             <button onclick="switchView('religious')" data-view="religious" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مذهبی</button>
+                        <button onclick="switchView('extra-codm')" data-view="extra-codm" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">گان‌های بیشتر</button>
+            <button onclick="switchView('extra-tools')" data-view="extra-tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزار بیشتر</button>
             <button id="mNavLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden sub-tab px-3 py-1.5 rounded-xl text-[11px] gold-text">لیدر</button>
         </div>
     </header>
@@ -298,6 +374,14 @@
                     <b class="gold-text text-xs">رمزساز قوی</b>
                     <div class="flex gap-2"><input id="passOut" readonly class="royal-input flex-1 px-3 py-1.5 rounded-xl text-xs font-mono"><button onclick="genPass()" class="gold-btn px-3 py-1.5 rounded-xl text-xs">تولید</button></div>
                 </div>
+                                <div class="god-frame p-5 space-y-2.5">
+                    <b class="gold-text text-xs">تگ‌ساز و اسم گیمینگ VØX</b>
+                    <div class="flex gap-2">
+                        <input id="gamerNameInput" type="text" value="Ali" placeholder="اسم خودت..." class="royal-input flex-1 px-3 py-2 rounded-xl text-xs">
+                        <button onclick="generateGamerNames()" class="gold-btn px-4 rounded-xl text-xs">بساز</button>
+                    </div>
+                    <div id="gamerNamesList" class="space-y-1.5 max-h-36 overflow-y-auto"></div>
+                </div>
                 <div class="god-frame p-5 space-y-2">
                     <b class="gold-text text-xs">یادداشت سریع</b>
                     <textarea id="quickNote" rows="3" oninput="localStorage.setItem('aliverse_note',this.value)" class="royal-input w-full px-3 py-2 rounded-xl text-xs"></textarea>
@@ -350,6 +434,66 @@
                 <div id="leaderMessagesList" class="space-y-2 text-xs"></div>
             </div>
         </section>
+    
+        <!-- ADDED (NON-DESTRUCTIVE): EXTRA CODM GUNS & BR GALLERY -->
+        <section id="view-extra-codm" class="app-view hidden view-fade space-y-5">
+            <div class="god-frame p-6 space-y-2">
+                <span class="god-corner tl"></span><span class="god-corner br"></span>
+                <h2 class="text-2xl font-black gold-text">گالری تکمیلی اتچمنت‌های کالاف (MP &amp; BR)</h2>
+                <p class="text-xs text-[var(--text-muted)]">مجموعه اضافه‌شده بدون حذف هیچ‌یک از بخش‌های قبلی سایت.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">MG42 — MP Meta</b><p class="font-mono text-[var(--text-muted)]">VDD 685mm • Recoil Booster • Krausnick 56M • 13mm 200 • Polymer Grip</p><button onclick="copyText(this.previousElementSibling.textContent,'MG42')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">DR-H — Ranked MP</b><p class="font-mono text-[var(--text-muted)]">OWC Ranger • No Stock • OWC Laser • 25 OTM Mag • Granulated Grip</p><button onclick="copyText(this.previousElementSibling.textContent,'DR-H')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">AK47 — BR Custom</b><p class="font-mono text-[var(--text-muted)]">GRU Combo • Spetsnaz PKM • 40 Round • Serpent Wrap • Skeleton Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'AK47 BR')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">Type 19 — Hybrid</b><p class="font-mono text-[var(--text-muted)]">Maritime Barrel • Light Suppressor • Polymer Grip • 35 Round Mag • Agile Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'Type 19')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">USS 9 — Rush SMG</b><p class="font-mono text-[var(--text-muted)]">First Responder • FSS Carbine Pro • 32 Round 9mm • Stippled • No Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'USS 9')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">Locus — SnD Sniper</b><p class="font-mono text-[var(--text-muted)]">MIP Light • OWC Skeleton • OWC Laser • Stippled • Stopping Power</p><button onclick="copyText(this.previousElementSibling.textContent,'Locus')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+            
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">XM4 — Test Server Buff</b><p class="font-mono text-[var(--text-muted)]">Agency Suppressor • Task Force Barrel • 50 Round Mag • Serpent Wrap • Raider Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'XM4')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">RAM7 — MP &amp; BR</b><p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • Strike Barrel • 50 Round • Stippled Grip • No Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'RAM7')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">OTs 9 — Rush Meta</b><p class="font-mono text-[var(--text-muted)]">GRU Suppressor • Task Force • 40 Round Fast • Serpent Wrap • KGB Pad</p><button onclick="copyText(this.previousElementSibling.textContent,'OTs 9')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+</div>
+        </section>
+
+        <!-- ADDED (NON-DESTRUCTIVE): EXTRA PRACTICAL UTILITIES -->
+        <section id="view-extra-tools" class="app-view hidden view-fade space-y-5">
+            <div class="god-frame p-6 space-y-2">
+                <span class="god-corner tl"></span><span class="god-corner br"></span>
+                <h2 class="text-2xl font-black gold-text">ابزارهای تکمیلی روزمره و گیمینگ</h2>
+                <p class="text-xs text-[var(--text-muted)]">ماشین‌حساب K/D، تخمین زمان رنک، تبدیل فریم/پینگ و چک‌لیست اسکریم.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                <div class="god-frame p-5 space-y-3">
+                    <b class="gold-text">محاسبه K/D واقعی</b>
+                    <div class="grid grid-cols-2 gap-2">
+                        <input id="kdKillsInput" type="number" value="25" placeholder="تعداد کیل" class="royal-input px-3 py-2 rounded-xl font-mono">
+                        <input id="kdDeathsInput" type="number" value="8" placeholder="تعداد مرگ" class="royal-input px-3 py-2 rounded-xl font-mono">
+                    </div>
+                    <button onclick="calcExtraKd()" class="gold-btn px-4 py-2 rounded-xl">محاسبه K/D</button>
+                    <div id="kdExtraResult" class="font-mono text-emerald-400 font-bold">K/D: 3.13</div>
+                </div>
+                <div class="god-frame p-5 space-y-3">
+                    <b class="gold-text">چک‌لیست اسکریم کلن VØX</b>
+                    <ul class="space-y-1.5 text-[var(--text-muted)] list-disc list-inside">
+                        <li>تست پینگ و FPS روی VazNext (120 FPS)</li>
+                        <li>روشن بودن میکروفون و هماهنگی اسکواد</li>
+                        <li>آماده بودن لودآوت‌های MP و BR</li>
+                        <li>حضور ۱۰ دقیقه قبل از شروع کاستوم</li>
+                    </ul>
+                </div>
+            
+                <div class="god-frame p-5 space-y-3">
+                    <b class="gold-text text-xs">پشتیبان‌گیری و وضعیت ارتش ۳۵ نفره VØX</b>
+                    <p class="text-[var(--text-muted)]">خروجی JSON کامل لیست اعضا، رنک‌ها و امتیازها بدون حذف داده‌ها.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="downloadClan35JsonBackup()" class="gold-btn px-4 py-2 rounded-xl">دانلود پشتیبان JSON</button>
+                        <button onclick="exportUsersCsv()" class="ghost-btn px-4 py-2 rounded-xl">خروجی CSV</button>
+                    </div>
+                </div>
+</div>
+        </section>
+
     </main>
 
     <div id="authGate" class="hidden fixed inset-0 z-50 bg-[#030305]/95 flex items-center justify-center p-4">
@@ -368,7 +512,7 @@
     <div id="installGuideModal" class="hidden fixed inset-0 z-[70] bg-[#030305]/92 flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
         <div class="god-frame w-full max-w-md p-6 space-y-3 text-xs">
             <h3 class="text-base font-black gold-text">نصب اپلیکیشن aliverse.ir</h3>
-            <p class="text-[var(--text-muted)]">در اندروید (Chrome) از منوی سه‌نقطه گزینه <b>Add to Home screen / Install app</b> را بزنید؛ در آیفون (Safari) از <b>Share</b> گزینه <b>Add to Home Screen</b> را انتخاب کنید.</p>
+            <p class="text-[var(--text-muted)]">اگر در Chrome پیام «نمی‌توان این برنامه را نصب کرد» می‌آید، دلیلش معمولاً <b>کش قدیمی Service Worker</b> یا <b>نبود <code>manifest.json</code> / <code>1798812351961.jpg</code> در ریشه دامنه</b> است. پس از آپلود هر ۳ فایل در مخزن، تب را ببندید و در Incognito باز کنید؛ یا از منوی Chrome گزینه <b>Add to Home screen</b> را بزنید.</p>
             <button onclick="installGuideModal.classList.add('hidden')" class="gold-btn w-full py-2 rounded-xl">بستن</button>
         </div>
     </div>
@@ -386,6 +530,31 @@
         const KEY_CLAN = "aliverse_clan_35_v1", KEY_RX = "aliverse_rx_best", KEY_MSGS = "aliverse_messages_db";
         const LEADER_AUTH = { nationalId: "0641113129", firstName: "علی", lastName: "هنری", email: "hly573500@gmail.com", pass: "A64@111a" };
         let deferredPrompt = null, cart = [];
+
+                (function setupInlineManifestFallback() {
+            try {
+                const link = document.querySelector('link[rel="manifest"]');
+                if (!link) return;
+                fetch(link.href, { cache: "no-store" }).then(function(r) {
+                    if (!r.ok) throw new Error("no manifest");
+                }).catch(function() {
+                    const fallbackManifest = {
+                        name: "aliverse.ir — VØX・Vanta",
+                        short_name: "aliverse.ir",
+                        start_url: "./",
+                        scope: "./",
+                        display: "standalone",
+                        background_color: "#030305",
+                        theme_color: "#030305",
+                        icons: [
+                            { src: "./1798812351961.jpg", sizes: "512x512", type: "image/jpeg", purpose: "any maskable" }
+                        ]
+                    };
+                    const blob = new Blob([JSON.stringify(fallbackManifest)], { type: "application/manifest+json" });
+                    link.href = URL.createObjectURL(blob);
+                });
+            } catch (e) {}
+        })();
 
         window.addEventListener("beforeinstallprompt", function(e) { e.preventDefault(); deferredPrompt = e; });
         async function installPWA() {
@@ -562,6 +731,19 @@
             const w = Number(document.getElementById("bmiW").value) || 70;
             document.getElementById("bmiRes").textContent = "BMI: " + (w / (h * h)).toFixed(1);
         }
+                function generateGamerNames() {
+            const base = (document.getElementById("gamerNameInput").value || "Ali").trim() || "Ali";
+            const styles = [
+                "VØX・" + base + "亗",
+                "♛ " + base + "・GOD",
+                "☠︎ " + base + "・Vanta",
+                "『VØX』" + base + "ツ",
+                "† " + base + "・Soulless"
+            ];
+            document.getElementById("gamerNamesList").innerHTML = styles.map(function(s) {
+                return '<button type="button" data-copy="' + s + '" onclick="copyText(this.dataset.copy, \'تگ گیمینگ\')" class="ghost-btn w-full p-2 rounded-xl flex justify-between items-center text-[11px] font-mono"><span class="gold-text font-bold">' + s + '</span><span>کپی</span></button>';
+            }).join("");
+        }
         function genPass() {
             const c = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789@#$%";
             document.getElementById("passOut").value = Array.from({ length: 12 }, function() { return c[Math.floor(Math.random() * c.length)]; }).join("");
@@ -733,6 +915,7 @@
         loadRxBest();
         calcEdpi();
         calcBmi();
+        generateGamerNames();
         genPass();
         renderTtt();
         updateCityData();
