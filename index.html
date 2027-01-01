@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="aliverse.ir">
-    <title>aliverse.ir | جهان علی هنری — امپراطوری سلطنتی VØX・Vanta</title>
+    <title>aliverse.ir | امپراطوری علی هنری — VØX・Vanta</title>
     <link rel="manifest" href="./manifest.json">
     <link rel="icon" type="image/jpeg" href="./1798812351961.jpg">
     <link rel="apple-touch-icon" href="./1798812351961.jpg">
@@ -17,24 +17,21 @@
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         :root, [data-theme="royal"] {
-            --void: #030305; --obsidian: #09090E; --gold-1: #BF953F; --gold-2: #FCF6BA;
-            --gold-3: #B38728; --gold-4: #8A6214; --crimson: #7F1D1D; --crimson-bright: #DC2626;
-            --border-gold: rgba(212,175,55,0.36); --border-gold-strong: rgba(252,246,186,0.75);
-            --text-main: #F8F4EA; --text-muted: #B0A692;
+            --void: #030305; --gold-1: #BF953F; --gold-2: #FCF6BA; --gold-3: #B38728; --gold-4: #8A6214;
+            --crimson: #7F1D1D; --crimson-bright: #DC2626; --border-gold: rgba(212,175,55,0.36);
+            --border-gold-strong: rgba(252,246,186,0.75); --text-main: #F8F4EA; --text-muted: #B0A692;
             --bg-a: rgba(153,27,27,0.34); --bg-b: rgba(212,175,55,0.16);
         }
         [data-theme="cyber"] {
-            --void: #04050B; --obsidian: #0A0D1C; --gold-1: #38BDF8; --gold-2: #E0F2FE;
-            --gold-3: #0284C7; --gold-4: #0369A1; --crimson: #4C1D95; --crimson-bright: #8B5CF6;
-            --border-gold: rgba(56,189,248,0.4); --border-gold-strong: rgba(224,242,254,0.8);
-            --text-main: #F0F9FF; --text-muted: #94A3B8;
+            --void: #04050B; --gold-1: #38BDF8; --gold-2: #E0F2FE; --gold-3: #0284C7; --gold-4: #0369A1;
+            --crimson: #4C1D95; --crimson-bright: #8B5CF6; --border-gold: rgba(56,189,248,0.4);
+            --border-gold-strong: rgba(224,242,254,0.8); --text-main: #F0F9FF; --text-muted: #94A3B8;
             --bg-a: rgba(76,29,149,0.38); --bg-b: rgba(56,189,248,0.18);
         }
         [data-theme="emerald"] {
-            --void: #030706; --obsidian: #08120F; --gold-1: #10B981; --gold-2: #A7F3D0;
-            --gold-3: #059669; --gold-4: #047857; --crimson: #78350F; --crimson-bright: #D97706;
-            --border-gold: rgba(16,185,129,0.38); --border-gold-strong: rgba(167,243,208,0.78);
-            --text-main: #ECFDF5; --text-muted: #9CA3AF;
+            --void: #030706; --gold-1: #10B981; --gold-2: #A7F3D0; --gold-3: #059669; --gold-4: #047857;
+            --crimson: #78350F; --crimson-bright: #D97706; --border-gold: rgba(16,185,129,0.38);
+            --border-gold-strong: rgba(167,243,208,0.78); --text-main: #ECFDF5; --text-muted: #9CA3AF;
             --bg-a: rgba(16,185,129,0.28); --bg-b: rgba(217,119,6,0.16);
         }
         * { font-family: 'Vazirmatn', sans-serif; box-sizing: border-box; }
@@ -42,8 +39,7 @@
             background-color: var(--void); color: var(--text-main); overflow-x: hidden; line-height: 1.75;
             background-image:
                 radial-gradient(ellipse 85% 55% at 50% -12%, var(--bg-a), transparent 62%),
-                radial-gradient(ellipse 65% 48% at 90% 88%, var(--bg-b), transparent 58%),
-                repeating-linear-gradient(45deg, rgba(212,175,55,0.018) 0px, rgba(212,175,55,0.018) 1px, transparent 1px, transparent 28px);
+                radial-gradient(ellipse 65% 48% at 90% 88%, var(--bg-b), transparent 58%);
         }
         #royalCanvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
         .gold-text { background: linear-gradient(135deg, var(--gold-1), var(--gold-2) 45%, var(--gold-3) 76%, var(--gold-4)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
@@ -51,14 +47,10 @@
             position: relative; background: linear-gradient(160deg, rgba(20,18,28,0.96), rgba(8,8,13,0.98));
             border: 1px solid var(--border-gold); border-radius: 26px;
             box-shadow: 0 18px 52px rgba(0,0,0,0.82), inset 0 1px 0 rgba(252,246,186,0.08);
-            backdrop-filter: blur(14px); overflow: hidden; transition: transform .22s ease, border-color .22s ease;
+            backdrop-filter: blur(14px); overflow: hidden;
         }
-        .god-frame:hover { border-color: var(--border-gold-strong); }
-        .god-frame::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(212,175,55,0.16); border-radius: 20px; pointer-events: none; }
-        .god-corner { position: absolute; width: 20px; height: 20px; pointer-events: none; z-index: 3; border-color: var(--gold-2); opacity: .85; }
+        .god-corner { position: absolute; width: 20px; height: 20px; pointer-events: none; border-color: var(--gold-2); opacity: .85; }
         .god-corner.tl { top: 8px; right: 8px; border-top: 2.5px solid; border-right: 2.5px solid; border-top-right-radius: 6px; }
-        .god-corner.tr { top: 8px; left: 8px; border-top: 2.5px solid; border-left: 2.5px solid; border-top-left-radius: 6px; }
-        .god-corner.bl { bottom: 8px; right: 8px; border-bottom: 2.5px solid; border-right: 2.5px solid; border-bottom-right-radius: 6px; }
         .god-corner.br { bottom: 8px; left: 8px; border-bottom: 2.5px solid; border-left: 2.5px solid; border-bottom-left-radius: 6px; }
         .character-halo { border-radius: 28px; padding: 4px; background: conic-gradient(from 140deg, var(--gold-1), var(--crimson-bright), var(--gold-2), var(--crimson), var(--gold-1)); }
         .gold-btn { background: linear-gradient(135deg, var(--gold-1), var(--gold-2) 50%, var(--gold-3)); color: #090704; font-weight: 800; }
@@ -70,83 +62,9 @@
         .sub-tab.active { color: #090704; background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); font-weight: 800; }
         .royal-input { background: rgba(4,4,8,0.92); border: 1px solid var(--border-gold); color: var(--text-main); }
         .ttt-cell { width: 74px; height: 74px; border-radius: 16px; background: rgba(6,6,11,0.95); border: 1px solid var(--border-gold); font-size: 1.8rem; font-weight: 900; display: flex; align-items: center; justify-content: center; cursor: pointer; }
-        .view-fade { animation: viewEnter .24s ease forwards; }
-        @keyframes viewEnter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
-<svg class="hidden" aria-hidden="true">
-        <symbol id="ico-crown" viewBox="0 0 24 24" fill="none">
-            <path d="M3 18L5 7L9.5 11.5L12 4L14.5 11.5L19 7L21 18H3Z" fill="url(#goldGrad)" stroke="#FCF6BA" stroke-width="1.3"/>
-            <path d="M4 20.5H20" stroke="#FCF6BA" stroke-width="1.8" stroke-linecap="round"/>
-            <defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF6BA"/><stop offset="100%" stop-color="#B38728"/></linearGradient></defs>
-        </symbol>
-        <symbol id="ico-shield" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2.5L4.5 5.6V11.4C4.5 16.4 7.7 20.8 12 22C16.3 20.8 19.5 16.4 19.5 11.4V5.6L12 2.5Z" fill="rgba(153,27,27,0.35)" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M12 7L14.8 11.5L12 16L9.2 11.5L12 7Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-cpu" viewBox="0 0 24 24" fill="none">
-            <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="#FCF6BA" stroke-width="1.7"/>
-            <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#DC2626"/>
-            <path d="M9 2.5V6M15 2.5V6M9 18V21.5M15 18V21.5M2.5 9H6M2.5 15H6M18 9H21.5M18 15H21.5" stroke="#BF953F" stroke-width="1.6" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-crosshair" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="7" stroke="#FCF6BA" stroke-width="1.6"/>
-            <circle cx="12" cy="12" r="2.2" fill="#DC2626"/>
-            <path d="M12 2V6.5M12 17.5V22M2 12H6.5M17.5 12H22" stroke="#BF953F" stroke-width="1.7" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-play" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9.5" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M10 8.3L16.2 12L10 15.7V8.3Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-shop" viewBox="0 0 24 24" fill="none">
-            <path d="M4 9L6 4H18L20 9M5 9H19V20H5V9Z" stroke="#FCF6BA" stroke-width="1.6" stroke-linejoin="round"/>
-            <path d="M9.5 13H14.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-crescent" viewBox="0 0 24 24" fill="none">
-            <path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="rgba(252,246,186,0.25)" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M17.5 5.5L18.2 7.2L20 7.9L18.2 8.6L17.5 10.3L16.8 8.6L15 7.9L16.8 7.2Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-bolt" viewBox="0 0 24 24" fill="none">
-            <path d="M13.5 2.5L5 13.5H11.5L10.5 21.5L19 10.5H12.5L13.5 2.5Z" fill="#FCF6BA" stroke="#DC2626" stroke-width="1.1" stroke-linejoin="round"/>
-        </symbol>
-    </svg>
-<svg class="hidden" aria-hidden="true">
-        <symbol id="ico-crown" viewBox="0 0 24 24" fill="none">
-            <path d="M3 18L5 7L9.5 11.5L12 4L14.5 11.5L19 7L21 18H3Z" fill="url(#goldGrad)" stroke="#FCF6BA" stroke-width="1.3"/>
-            <path d="M4 20.5H20" stroke="#FCF6BA" stroke-width="1.8" stroke-linecap="round"/>
-            <defs><linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FCF6BA"/><stop offset="100%" stop-color="#B38728"/></linearGradient></defs>
-        </symbol>
-        <symbol id="ico-shield" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2.5L4.5 5.6V11.4C4.5 16.4 7.7 20.8 12 22C16.3 20.8 19.5 16.4 19.5 11.4V5.6L12 2.5Z" fill="rgba(153,27,27,0.35)" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M12 7L14.8 11.5L12 16L9.2 11.5L12 7Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-cpu" viewBox="0 0 24 24" fill="none">
-            <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="#FCF6BA" stroke-width="1.7"/>
-            <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#DC2626"/>
-            <path d="M9 2.5V6M15 2.5V6M9 18V21.5M15 18V21.5M2.5 9H6M2.5 15H6M18 9H21.5M18 15H21.5" stroke="#BF953F" stroke-width="1.6" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-crosshair" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="7" stroke="#FCF6BA" stroke-width="1.6"/>
-            <circle cx="12" cy="12" r="2.2" fill="#DC2626"/>
-            <path d="M12 2V6.5M12 17.5V22M2 12H6.5M17.5 12H22" stroke="#BF953F" stroke-width="1.7" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-play" viewBox="0 0 24 24" fill="none">
-            <circle cx="12" cy="12" r="9.5" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M10 8.3L16.2 12L10 15.7V8.3Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-shop" viewBox="0 0 24 24" fill="none">
-            <path d="M4 9L6 4H18L20 9M5 9H19V20H5V9Z" stroke="#FCF6BA" stroke-width="1.6" stroke-linejoin="round"/>
-            <path d="M9.5 13H14.5" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
-        </symbol>
-        <symbol id="ico-crescent" viewBox="0 0 24 24" fill="none">
-            <path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="rgba(252,246,186,0.25)" stroke="#FCF6BA" stroke-width="1.6"/>
-            <path d="M17.5 5.5L18.2 7.2L20 7.9L18.2 8.6L17.5 10.3L16.8 8.6L15 7.9L16.8 7.2Z" fill="#FCF6BA"/>
-        </symbol>
-        <symbol id="ico-bolt" viewBox="0 0 24 24" fill="none">
-            <path d="M13.5 2.5L5 13.5H11.5L10.5 21.5L19 10.5H12.5L13.5 2.5Z" fill="#FCF6BA" stroke="#DC2626" stroke-width="1.1" stroke-linejoin="round"/>
-        </symbol>
-    </svg>
     <canvas id="royalCanvas"></canvas>
     <div id="broadcastBanner" class="hidden relative z-50 bg-gradient-to-l from-[#5c0f0f] via-[#8f1d1d] to-[#5c0f0f] border-b border-[var(--gold-1)] text-amber-100 text-xs font-bold py-2 px-4 text-center"></div>
 
@@ -155,7 +73,7 @@
 
     <header class="sticky top-0 z-40 border-b border-[var(--border-gold)] bg-[#030305]/92 backdrop-blur-xl">
         <div class="max-w-7xl mx-auto px-3 sm:px-5 h-16 flex items-center justify-between gap-2">
-            <button onclick="switchView('home')" class="flex items-center gap-2.5 shrink-0 text-right">
+            <button type="button" data-view="home" class="flex items-center gap-2.5 shrink-0 text-right">
                 <img src="./1798812351961.jpg" onerror="this.onerror=null;this.src='./1791385408965.png';" alt="aliverse.ir" class="w-10 h-10 object-cover rounded-xl border border-[var(--border-gold-strong)] bg-[#07070b]">
                 <div class="leading-none">
                     <div class="font-black text-sm gold-text">aliverse.ir</div>
@@ -164,134 +82,94 @@
             </button>
 
             <nav class="hidden xl:flex items-center gap-1 h-full">
-                <button onclick="switchView('home')" data-view="home" class="nav-tab active h-full px-2.5 text-xs font-semibold flex items-center">خانه</button>
-                <button onclick="switchView('clan')" data-view="clan" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">کلن (۳۵ نفر)</button>
-                <button onclick="switchView('loadouts')" data-view="loadouts" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">اتچمنت گان‌ها</button>
-                <button onclick="switchView('rig')" data-view="rig" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">سیستم من</button>
-                <button onclick="switchView('media')" data-view="media" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">آپارات و یوتیوب</button>
-                <button onclick="switchView('tools')" data-view="tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزارها</button>
-                <button onclick="switchView('shop')" data-view="shop" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">فروشگاه</button>
-                <button onclick="switchView('religious')" data-view="religious" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">مذهبی و تقویم</button>
-                                <button onclick="switchView('extra-codm')" data-view="extra-codm" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">گان‌های بیشتر</button>
-                <button onclick="switchView('extra-tools')" data-view="extra-tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزار بیشتر</button>
-                <button id="navLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden nav-tab h-full px-2.5 text-xs font-bold gold-text items-center">پنل لیدر</button>
+                <button type="button" data-view="home" class="nav-tab active h-full px-2.5 text-xs font-semibold flex items-center">خانه</button>
+                <button type="button" data-view="clan" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">کلن (۳۵ نفر)</button>
+                <button type="button" data-view="loadouts" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">اتچمنت گان‌ها</button>
+                <button type="button" data-view="rig" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">سیستم من</button>
+                <button type="button" data-view="media" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">آپارات و یوتیوب</button>
+                <button type="button" data-view="tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزارها</button>
+                <button type="button" data-view="shop" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">فروشگاه</button>
+                <button type="button" data-view="religious" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">مذهبی و تقویم</button>
+                <button type="button" data-view="extra-codm" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">گان‌های بیشتر</button>
+                <button type="button" data-view="extra-tools" class="nav-tab h-full px-2.5 text-xs font-semibold flex items-center">ابزار بیشتر</button>
+                <button type="button" id="navLeaderBtn" data-view="leader" class="hidden nav-tab h-full px-2.5 text-xs font-bold gold-text items-center">پنل لیدر</button>
             </nav>
 
             <div class="flex items-center gap-2 shrink-0">
-                <button id="themeToggleBtn" onclick="cycleTheme()" class="ghost-btn px-2.5 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
+                <button type="button" id="themeToggleBtn" onclick="cycleTheme()" class="ghost-btn px-2.5 py-1.5 rounded-xl text-[11px] font-bold flex items-center gap-1.5">
                     <span id="themeDot" style="width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,#BF953F,#FCF6BA);display:inline-block;"></span>
                     <span id="themeLabel" class="hidden sm:inline">طلایی</span>
                 </button>
-                <button id="installAppBtn" onclick="installPWA()" class="gold-btn px-3 py-1.5 rounded-xl text-[11px]">نصب برنامه</button>
-                <button id="headerAuthOpenBtn" onclick="openAuthGate()" class="ghost-btn px-3 py-1.5 rounded-xl text-[11px] font-bold">ورود</button>
+                <button type="button" id="installAppBtn" onclick="installPWA()" class="gold-btn px-3 py-1.5 rounded-xl text-[11px]">نصب برنامه</button>
+                <button type="button" id="headerAuthOpenBtn" onclick="openAuthGate()" class="ghost-btn px-3 py-1.5 rounded-xl text-[11px] font-bold">ورود</button>
                 <div id="headerUserPill" class="hidden items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0b0b12] border border-[var(--border-gold)] text-[11px]">
                     <span id="headerUserName" class="font-bold gold-text">کاربر</span>
-                    <button onclick="logoutUser()" class="text-red-400 font-bold">✕</button>
+                    <button type="button" onclick="logoutUser()" class="text-red-400 font-bold">✕</button>
                 </div>
             </div>
         </div>
         <div class="xl:hidden flex items-center gap-1 overflow-x-auto px-3 pb-2 border-t border-white/5 pt-1.5">
-            <button onclick="switchView('home')" data-view="home" class="sub-tab active px-3 py-1.5 rounded-xl text-[11px]">خانه</button>
-            <button onclick="switchView('clan')" data-view="clan" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">کلن (۳۵)</button>
-            <button onclick="switchView('loadouts')" data-view="loadouts" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">اتچمنت</button>
-            <button onclick="switchView('rig')" data-view="rig" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">سیستم</button>
-            <button onclick="switchView('media')" data-view="media" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مدیا</button>
-            <button onclick="switchView('tools')" data-view="tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزارها</button>
-            <button onclick="switchView('shop')" data-view="shop" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">فروشگاه</button>
-            <button onclick="switchView('religious')" data-view="religious" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مذهبی</button>
-                        <button onclick="switchView('extra-codm')" data-view="extra-codm" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">گان‌های بیشتر</button>
-            <button onclick="switchView('extra-tools')" data-view="extra-tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزار بیشتر</button>
-            <button id="mNavLeaderBtn" onclick="switchView('leader')" data-view="leader" class="hidden sub-tab px-3 py-1.5 rounded-xl text-[11px] gold-text">لیدر</button>
+            <button type="button" data-view="home" class="sub-tab active px-3 py-1.5 rounded-xl text-[11px]">خانه</button>
+            <button type="button" data-view="clan" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">کلن (۳۵)</button>
+            <button type="button" data-view="loadouts" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">اتچمنت</button>
+            <button type="button" data-view="rig" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">سیستم</button>
+            <button type="button" data-view="media" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مدیا</button>
+            <button type="button" data-view="tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزارها</button>
+            <button type="button" data-view="shop" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">فروشگاه</button>
+            <button type="button" data-view="religious" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">مذهبی</button>
+            <button type="button" data-view="extra-codm" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">گان‌های بیشتر</button>
+            <button type="button" data-view="extra-tools" class="sub-tab px-3 py-1.5 rounded-xl text-[11px]">ابزار بیشتر</button>
+            <button type="button" id="mNavLeaderBtn" data-view="leader" class="hidden sub-tab px-3 py-1.5 rounded-xl text-[11px] gold-text">لیدر</button>
         </div>
     </header>
 
     <main class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-3 sm:px-5 py-6 space-y-6">
-        <section id="view-home" class="app-view view-fade space-y-6">
-            <!-- Hero Banner / Profile Crest (First thing seen on site entry) -->
+        <section id="view-home" class="app-view space-y-6">
             <div class="god-frame p-6 md:p-10 text-center flex flex-col items-center gap-5">
-                <span class="god-corner tl"></span><span class="god-corner tr"></span><span class="god-corner bl"></span><span class="god-corner br"></span>
-
-                <!-- Profile Portrait Centered at Top -->
+                <span class="god-corner tl"></span><span class="god-corner br"></span>
                 <div class="relative">
-                    <div class="character-halo w-36 h-36 sm:w-44 sm:h-44 mx-auto shadow-[0_0_45px_rgba(212,175,55,0.28)]">
+                    <div class="character-halo w-36 h-36 sm:w-44 sm:h-44 mx-auto">
                         <img id="heroAvatarImg" src="./1791385408965.png" onerror="this.onerror=null;this.src='./1798812351961.jpg';" alt="علی هنری" class="w-full h-full object-cover rounded-[24px] bg-[#050508]">
                     </div>
-                    <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-0.5 rounded-full bg-gradient-to-l from-[#7F1D1D] to-[#DC2626] border border-[var(--gold-2)] text-[10px] font-black text-white shadow-lg">
-                        LEADER • VØX・Vanta
-                    </span>
+                    <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap px-3.5 py-0.5 rounded-full bg-gradient-to-l from-[#7F1D1D] to-[#DC2626] border border-[var(--gold-2)] text-[10px] font-black text-white">LEADER • VØX・Vanta</span>
                 </div>
-
-                <!-- Titles -->
                 <div class="space-y-2 pt-2 max-w-2xl mx-auto">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#090910] border border-[var(--border-gold)] text-[11px] font-bold text-amber-200">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        aliverse.ir • پایگاه رسمی
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> aliverse.ir • پایگاه رسمی
                     </div>
-                    <h1 class="text-3xl sm:text-5xl font-black leading-tight">
-                        امپراطوری <span class="gold-text">علی هنری</span>
-                    </h1>
-                    <p class="text-sm sm:text-base font-bold text-red-400 tracking-wide">
-                        ارتش VØX・Vanta — کالاف دیوتی موبایل و دنیای گیمینگ
-                    </p>
+                    <h1 class="text-3xl sm:text-5xl font-black leading-tight">امپراطوری <span class="gold-text">علی هنری</span></h1>
+                    <p class="text-sm sm:text-base font-bold text-red-400">ارتش VØX・Vanta — کالاف دیوتی موبایل و دنیای گیمینگ</p>
                 </div>
-
-                <!-- Short Personal Bio / Introduction -->
                 <p class="text-xs sm:text-sm text-[var(--text-muted)] max-w-xl leading-7">
-                    من <b class="text-white">علی هنری</b> هستم؛ گیمر کالاف دیوتی موبایل (روی گوشی و شبیه‌ساز VazNext با ۱۲۰ فریم)، لیدر کلن ۳۵ نفره <b class="gold-text">VØX・Vanta</b> و تولیدکننده محتوا در آپارات، یوتیوب و اینستاگرام. اینجا پایگاه اصلی ارتش VØX، جدول اعضا، اتچمنت‌های متا و ابزارهای کاربردی گیمینگ است.
+                    من <b class="text-white">علی هنری</b> هستم؛ گیمر کالاف دیوتی موبایل (روی گوشی و شبیه‌ساز VazNext با ۱۲۰ فریم)، لیدر کلن ۳۵ نفره <b class="gold-text">VØX・Vanta</b> و تولیدکننده محتوا در آپارات، یوتیوب و اینستاگرام.
                 </p>
-
-                <!-- Quick Action Buttons -->
                 <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
-                    <button onclick="switchView('clan')" class="crimson-btn px-5 py-2.5 rounded-xl text-xs">ورود به ارتش VØX (۳۵ نفر)</button>
-                    <button onclick="switchView('loadouts')" class="gold-btn px-5 py-2.5 rounded-xl text-xs">اتچمنت گان‌ها (MP &amp; BR)</button>
-                    <button onclick="switchView('rig')" class="ghost-btn px-5 py-2.5 rounded-xl text-xs">سیستم گیمینگ من</button>
-                    <button onclick="copyText('@Soulless1388', 'آیدی @Soulless1388')" class="ghost-btn px-4 py-2.5 rounded-xl text-xs font-mono">کپی @Soulless1388</button>
+                    <button type="button" data-view="clan" class="crimson-btn px-5 py-2.5 rounded-xl text-xs">ورود به ارتش VØX (۳۵ نفر)</button>
+                    <button type="button" data-view="loadouts" class="gold-btn px-5 py-2.5 rounded-xl text-xs">اتچمنت گان‌ها (MP &amp; BR)</button>
+                    <button type="button" data-view="rig" class="ghost-btn px-5 py-2.5 rounded-xl text-xs">سیستم گیمینگ من</button>
+                    <button type="button" onclick="copyText('@Soulless1388', 'آیدی @Soulless1388')" class="ghost-btn px-4 py-2.5 rounded-xl text-xs font-mono">کپی @Soulless1388</button>
                 </div>
-
-                <!-- Compact Stats Strip inside Hero -->
                 <div class="w-full max-w-2xl grid grid-cols-3 gap-2.5 pt-3 border-t border-white/10 text-center">
-                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
-                        <div class="text-[10px] text-[var(--text-muted)]">اعضای ارتش VØX</div>
-                        <div id="homeClanCount" class="text-sm sm:text-base font-mono font-black text-emerald-400 mt-0.5">35</div>
-                    </div>
-                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
-                        <div class="text-[10px] text-[var(--text-muted)]">بهترین رفلکس</div>
-                        <div id="homeBestReaction" class="text-sm sm:text-base font-mono font-black gold-text mt-0.5">-- ms</div>
-                    </div>
-                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50">
-                        <div class="text-[10px] text-[var(--text-muted)]">فریم‌ریت سیستم</div>
-                        <div class="text-sm sm:text-base font-mono font-black text-red-400 mt-0.5">120 FPS</div>
-                    </div>
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50"><div class="text-[10px] text-[var(--text-muted)]">اعضای ارتش VØX</div><div id="homeClanCount" class="text-sm sm:text-base font-mono font-black text-emerald-400 mt-0.5">35</div></div>
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50"><div class="text-[10px] text-[var(--text-muted)]">بهترین رفلکس</div><div id="homeBestReaction" class="text-sm sm:text-base font-mono font-black gold-text mt-0.5">-- ms</div></div>
+                    <div class="p-2.5 rounded-xl bg-[#07070b]/80 border border-[var(--border-gold)]/50"><div class="text-[10px] text-[var(--text-muted)]">فریم‌ریت سیستم</div><div class="text-sm sm:text-base font-mono font-black text-red-400 mt-0.5">120 FPS</div></div>
                 </div>
             </div>
-
-            <!-- Social Channels Mini Strip -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <a href="https://www.aparat.com/Ali1388Honary" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
-                    <div><div class="text-[10px] text-[var(--text-muted)]">آپارات</div><div class="text-xs font-bold gold-text font-mono">Ali1388Honary</div></div>
-                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
-                </a>
-                <a href="https://youtube.com/@alihonari1388?si=ZSf2V1C609XrfQ7-" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
-                    <div><div class="text-[10px] text-[var(--text-muted)]">یوتیوب</div><div class="text-xs font-bold gold-text font-mono">@alihonari1388</div></div>
-                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
-                </a>
-                <a href="https://www.instagram.com/aliand1388?bqrl=M2lneHF2bzZpd2M5" target="_blank" class="god-frame p-4 flex items-center justify-between hover:scale-[1.01]">
-                    <div><div class="text-[10px] text-[var(--text-muted)]">اینستاگرام</div><div class="text-xs font-bold gold-text font-mono">aliand1388</div></div>
-                    <span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span>
-                </a>
+                <a href="https://www.aparat.com/Ali1388Honary" target="_blank" class="god-frame p-4 flex items-center justify-between"><div><div class="text-[10px] text-[var(--text-muted)]">آپارات</div><div class="text-xs font-bold gold-text font-mono">Ali1388Honary</div></div><span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span></a>
+                <a href="https://youtube.com/@alihonari1388?si=ZSf2V1C609XrfQ7-" target="_blank" class="god-frame p-4 flex items-center justify-between"><div><div class="text-[10px] text-[var(--text-muted)]">یوتیوب</div><div class="text-xs font-bold gold-text font-mono">@alihonari1388</div></div><span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span></a>
+                <a href="https://www.instagram.com/aliand1388?bqrl=M2lneHF2bzZpd2M5" target="_blank" class="god-frame p-4 flex items-center justify-between"><div><div class="text-[10px] text-[var(--text-muted)]">اینستاگرام</div><div class="text-xs font-bold gold-text font-mono">aliand1388</div></div><span class="text-xs px-2.5 py-1 rounded-lg bg-red-950/60 border border-[var(--border-gold)]">مشاهده</span></a>
             </div>
         </section>
 
-        <section id="view-clan" class="app-view hidden view-fade space-y-5">
+        <section id="view-clan" class="app-view hidden space-y-5">
             <div class="god-frame p-6 flex flex-wrap items-center justify-between gap-4">
                 <div><h2 class="text-2xl font-black gold-text">کلن VØX・Vanta (۳۵ عضو رسمی)</h2><p class="text-xs text-[var(--text-muted)]">جدول کامل ۳۵ نفر + فیلتر نقش و ثبت پروفایل شخصی</p></div>
                 <div class="flex gap-2">
                     <select id="clanRoleFilter" onchange="renderClanLeaderboard()" class="royal-input px-3 py-2 rounded-xl text-xs">
-                        <option value="ALL">همه نقش‌ها (۳۵)</option>
-                        <option value="Leader">Leader</option><option value="Co-Leader">Co-Leader</option><option value="Officer">Officer</option>
-                        <option value="Sniper">Sniper</option><option value="Rusher">Rusher</option><option value="BR Captain">BR Captain</option><option value="Member">Member</option>
+                        <option value="ALL">همه نقش‌ها (۳۵)</option><option value="Leader">Leader</option><option value="Co-Leader">Co-Leader</option><option value="Officer">Officer</option><option value="Sniper">Sniper</option><option value="Rusher">Rusher</option><option value="BR Captain">BR Captain</option><option value="Member">Member</option>
                     </select>
-                    <button onclick="resetClan35Seed()" class="ghost-btn px-3 py-2 rounded-xl text-xs">بازنشانی ۳۵ نفر</button>
+                    <button type="button" onclick="resetClan35Seed()" class="ghost-btn px-3 py-2 rounded-xl text-xs">بازنشانی ۳۵ نفر</button>
                 </div>
             </div>
             <div class="god-frame p-5 overflow-x-auto">
@@ -311,27 +189,27 @@
             </form>
         </section>
 
-        <section id="view-loadouts" class="app-view hidden view-fade space-y-5">
+        <section id="view-loadouts" class="app-view hidden space-y-5">
             <div class="god-frame p-6 flex flex-wrap justify-between items-center gap-3">
-                <div><h2 class="text-2xl font-black gold-text">اتچمنت‌های متای گان‌ها (MP & BR)</h2></div>
+                <div><h2 class="text-2xl font-black gold-text">اتچمنت‌های متای گان‌ها (MP &amp; BR)</h2></div>
                 <div class="flex gap-2">
-                    <button onclick="filterGuns('ALL',this)" class="sub-tab active px-3 py-1.5 rounded-xl text-xs">همه</button>
-                    <button onclick="filterGuns('MP',this)" class="sub-tab px-3 py-1.5 rounded-xl text-xs">مولتی (MP)</button>
-                    <button onclick="filterGuns('BR',this)" class="sub-tab px-3 py-1.5 rounded-xl text-xs">بتل (BR)</button>
+                    <button type="button" onclick="filterGuns('ALL',this)" class="sub-tab active px-3 py-1.5 rounded-xl text-xs">همه</button>
+                    <button type="button" onclick="filterGuns('MP',this)" class="sub-tab px-3 py-1.5 rounded-xl text-xs">مولتی (MP)</button>
+                    <button type="button" onclick="filterGuns('BR',this)" class="sub-tab px-3 py-1.5 rounded-xl text-xs">بتل (BR)</button>
                 </div>
             </div>
             <div id="gunsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
         </section>
 
-        <section id="view-rig" class="app-view hidden view-fade space-y-5">
+        <section id="view-rig" class="app-view hidden space-y-5">
             <div class="god-frame p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
                 <div class="lg:col-span-6 space-y-3 text-xs">
                     <h2 class="text-2xl font-black gold-text">سیستم گیمینگ علی هنری</h2>
                     <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">CPU: <b class="gold-text font-mono">Intel Core i3-12100F</b></div>
                     <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">GPU: <b class="text-red-300 font-mono">XFX AMD Radeon RX 5700 XT 8GB</b></div>
                     <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">RAM: <b class="gold-text font-mono">16GB DDR4 3200MHz</b></div>
-                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">Storage & Sim: <b class="text-emerald-400 font-mono">NVMe SSD • VazNext 120 FPS</b></div>
-                    <button onclick="document.getElementById('pcPhotoFileInput').click()" class="ghost-btn px-4 py-2 rounded-xl text-xs">تغییر عکس سیستم</button>
+                    <div class="p-3.5 rounded-2xl bg-[#07070b] border border-[var(--border-gold)]">Storage &amp; Sim: <b class="text-emerald-400 font-mono">NVMe SSD • VazNext 120 FPS</b></div>
+                    <button type="button" onclick="document.getElementById('pcPhotoFileInput').click()" class="ghost-btn px-4 py-2 rounded-xl text-xs">تغییر عکس سیستم</button>
                 </div>
                 <div class="lg:col-span-6">
                     <div class="character-halo aspect-video">
@@ -341,7 +219,7 @@
             </div>
         </section>
 
-        <section id="view-media" class="app-view hidden view-fade space-y-5">
+        <section id="view-media" class="app-view hidden space-y-5">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div class="god-frame p-5 space-y-2"><h3 class="font-bold gold-text">آپارات | Ali1388Honary</h3><a href="https://www.aparat.com/Ali1388Honary" target="_blank" class="gold-btn inline-flex px-4 py-2 rounded-xl text-xs">باز کردن</a></div>
                 <div class="god-frame p-5 space-y-2"><h3 class="font-bold gold-text">یوتیوب | @AliHonari1388</h3><a href="https://youtube.com/@alihonari1388?si=ZSf2V1C609XrfQ7-" target="_blank" class="gold-btn inline-flex px-4 py-2 rounded-xl text-xs">باز کردن</a></div>
@@ -349,15 +227,15 @@
             </div>
         </section>
 
-        <section id="view-tools" class="app-view hidden view-fade space-y-5">
+        <section id="view-tools" class="app-view hidden space-y-5">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                 <div class="god-frame p-5 space-y-3 text-center">
                     <div class="flex justify-between text-xs"><b class="gold-text">تست رفلکس</b><span id="rxBest" class="font-mono text-emerald-400">-- ms</span></div>
-                    <button id="rxBox" onclick="handleReactionClick()" class="w-full h-28 rounded-2xl border border-[var(--border-gold)] bg-[#0b0b12] font-black gold-text">برای شروع کلیک کن</button>
+                    <button type="button" id="rxBox" onclick="handleReactionClick()" class="w-full h-28 rounded-2xl border border-[var(--border-gold)] bg-[#0b0b12] font-black gold-text">برای شروع کلیک کن</button>
                 </div>
                 <div class="god-frame p-5 space-y-3 text-center">
                     <b class="gold-text text-xs">تست سرعت کلیک (CPS)</b>
-                    <button onclick="hitCps()" class="crimson-btn w-full h-24 rounded-2xl text-base">کلیک کن! (<span id="cpsCount">0</span>)</button>
+                    <button type="button" onclick="hitCps()" class="crimson-btn w-full h-24 rounded-2xl text-base">کلیک کن! (<span id="cpsCount">0</span>)</button>
                     <div id="cpsRes" class="text-xs text-[var(--text-muted)]">زمان تست: ۵ ثانیه</div>
                 </div>
                 <div class="god-frame p-5 space-y-2">
@@ -368,17 +246,17 @@
                 <div class="god-frame p-5 space-y-2">
                     <b class="gold-text text-xs">محاسبه BMI</b>
                     <div class="grid grid-cols-2 gap-2"><input id="bmiH" type="number" value="175" class="royal-input px-3 py-1.5 rounded-xl text-xs"><input id="bmiW" type="number" value="70" class="royal-input px-3 py-1.5 rounded-xl text-xs"></div>
-                    <div class="flex justify-between items-center"><button onclick="calcBmi()" class="ghost-btn px-3 py-1.5 rounded-xl text-xs">محاسبه</button><b id="bmiRes" class="text-xs gold-text">--</b></div>
+                    <div class="flex justify-between items-center"><button type="button" onclick="calcBmi()" class="ghost-btn px-3 py-1.5 rounded-xl text-xs">محاسبه</button><b id="bmiRes" class="text-xs gold-text">--</b></div>
                 </div>
                 <div class="god-frame p-5 space-y-2">
                     <b class="gold-text text-xs">رمزساز قوی</b>
-                    <div class="flex gap-2"><input id="passOut" readonly class="royal-input flex-1 px-3 py-1.5 rounded-xl text-xs font-mono"><button onclick="genPass()" class="gold-btn px-3 py-1.5 rounded-xl text-xs">تولید</button></div>
+                    <div class="flex gap-2"><input id="passOut" readonly class="royal-input flex-1 px-3 py-1.5 rounded-xl text-xs font-mono"><button type="button" onclick="genPass()" class="gold-btn px-3 py-1.5 rounded-xl text-xs">تولید</button></div>
                 </div>
-                                <div class="god-frame p-5 space-y-2.5">
+                <div class="god-frame p-5 space-y-2.5">
                     <b class="gold-text text-xs">تگ‌ساز و اسم گیمینگ VØX</b>
                     <div class="flex gap-2">
                         <input id="gamerNameInput" type="text" value="Ali" placeholder="اسم خودت..." class="royal-input flex-1 px-3 py-2 rounded-xl text-xs">
-                        <button onclick="generateGamerNames()" class="gold-btn px-4 rounded-xl text-xs">بساز</button>
+                        <button type="button" onclick="generateGamerNames()" class="gold-btn px-4 rounded-xl text-xs">بساز</button>
                     </div>
                     <div id="gamerNamesList" class="space-y-1.5 max-h-36 overflow-y-auto"></div>
                 </div>
@@ -391,20 +269,20 @@
                 <h3 class="text-sm font-black gold-text">مینی‌گیم دوز (Tic-Tac-Toe)</h3>
                 <div id="tttGrid" class="grid grid-cols-3 gap-2 justify-center mx-auto w-max"></div>
                 <div id="tttStatus" class="text-xs text-amber-200">نوبت شما (X)</div>
-                <button onclick="resetTtt()" class="ghost-btn px-4 py-1.5 rounded-xl text-xs">شروع مجدد</button>
+                <button type="button" onclick="resetTtt()" class="ghost-btn px-4 py-1.5 rounded-xl text-xs">شروع مجدد</button>
             </div>
         </section>
 
-        <section id="view-shop" class="app-view hidden view-fade space-y-5">
+        <section id="view-shop" class="app-view hidden space-y-5">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">طراحی لوگوی VØX</h3><button onclick="addToCart('لوگوی VØX')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
-                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">پک سنس و کی‌مپینگ</h3><button onclick="addToCart('پک سنس')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
-                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">بنر و کاور حرفه‌ای</h3><button onclick="addToCart('بنر و کاور')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
+                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">طراحی لوگوی VØX</h3><button type="button" onclick="addToCart('لوگوی VØX')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
+                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">پک سنس و کی‌مپینگ</h3><button type="button" onclick="addToCart('پک سنس')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
+                <div class="god-frame p-5 space-y-3"><h3 class="font-bold gold-text">بنر و کاور حرفه‌ای</h3><button type="button" onclick="addToCart('بنر و کاور')" class="gold-btn px-4 py-2 rounded-xl text-xs">افزودن</button></div>
             </div>
-            <div class="god-frame p-5 space-y-2"><div id="cartList" class="text-xs text-[var(--text-muted)]">سبد خرید خالی است.</div><button onclick="checkoutCart()" class="crimson-btn px-5 py-2 rounded-xl text-xs">ثبت سفارش</button></div>
+            <div class="god-frame p-5 space-y-2"><div id="cartList" class="text-xs text-[var(--text-muted)]">سبد خرید خالی است.</div><button type="button" onclick="checkoutCart()" class="crimson-btn px-5 py-2 rounded-xl text-xs">ثبت سفارش</button></div>
         </section>
 
-        <section id="view-religious" class="app-view hidden view-fade space-y-5">
+        <section id="view-religious" class="app-view hidden space-y-5">
             <div class="god-frame p-6 space-y-4">
                 <div class="flex flex-wrap justify-between items-center gap-2">
                     <h2 class="text-xl font-black gold-text">اوقات شرعی، تقویم و ذکر</h2>
@@ -420,98 +298,58 @@
                 </div>
                 <div id="prayerGrid" class="grid grid-cols-2 sm:grid-cols-6 gap-2 text-center"></div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-center">
-                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]">رکعت: <b id="rakatCount" class="text-2xl gold-text">0</b><div class="mt-2 flex justify-center gap-2"><button onclick="incRakat()" class="gold-btn px-3 py-1 rounded-lg text-xs">+۱</button><button onclick="resetRakat()" class="ghost-btn px-3 py-1 rounded-lg text-xs">صفر</button></div></div>
-                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]"><span id="tasbihLabel" class="text-xs">الله اکبر (۳۴)</span>: <b id="tasbihCount" class="text-2xl gold-text">0</b><div class="mt-2 flex justify-center gap-2"><button onclick="incTasbih()" class="crimson-btn px-3 py-1 rounded-lg text-xs">+۱</button><button onclick="resetTasbih()" class="ghost-btn px-3 py-1 rounded-lg text-xs">صفر</button></div></div>
-                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]">قبله <span id="qiblaCity">تهران</span>: <b id="qiblaDeg" class="gold-text">218°</b><div class="mt-2"><button onclick="playAzanChime()" class="gold-btn px-3 py-1 rounded-lg text-xs">یادآور اذان</button></div></div>
+                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]">رکعت: <b id="rakatCount" class="text-2xl gold-text">0</b><div class="mt-2 flex justify-center gap-2"><button type="button" onclick="incRakat()" class="gold-btn px-3 py-1 rounded-lg text-xs">+۱</button><button type="button" onclick="resetRakat()" class="ghost-btn px-3 py-1 rounded-lg text-xs">صفر</button></div></div>
+                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]"><span id="tasbihLabel" class="text-xs">الله اکبر (۳۴)</span>: <b id="tasbihCount" class="text-2xl gold-text">0</b><div class="mt-2 flex justify-center gap-2"><button type="button" onclick="incTasbih()" class="crimson-btn px-3 py-1 rounded-lg text-xs">+۱</button><button type="button" onclick="resetTasbih()" class="ghost-btn px-3 py-1 rounded-lg text-xs">صفر</button></div></div>
+                    <div class="p-4 rounded-xl bg-[#07070b] border border-[var(--border-gold)]">قبله <span id="qiblaCity">تهران</span>: <b id="qiblaDeg" class="gold-text">218°</b><div class="mt-2"><button type="button" onclick="playAzanChime()" class="gold-btn px-3 py-1 rounded-lg text-xs">یادآور اذان</button></div></div>
                 </div>
             </div>
         </section>
 
-        <section id="view-leader" class="app-view hidden view-fade space-y-5">
-            <div class="god-frame p-6 space-y-4">
-                <div class="flex justify-between items-center"><h2 class="text-xl font-black gold-text">پنل لیدر (علی هنری)</h2><button onclick="exportUsersCsv()" class="gold-btn px-4 py-2 rounded-xl text-xs">خروجی CSV</button></div>
-                <div class="flex gap-2"><input id="bcInput" placeholder="اعلان عمومی..." class="royal-input flex-1 px-3 py-2 rounded-xl text-xs"><button onclick="saveBroadcast()" class="gold-btn px-4 py-2 rounded-xl text-xs">انتشار</button><button onclick="clearBroadcast()" class="ghost-btn px-4 py-2 rounded-xl text-xs">حذف</button></div>
-                <div id="leaderMessagesList" class="space-y-2 text-xs"></div>
-            </div>
-        </section>
-    
-        <!-- ADDED (NON-DESTRUCTIVE): EXTRA CODM GUNS & BR GALLERY -->
-        <section id="view-extra-codm" class="app-view hidden view-fade space-y-5">
-            <div class="god-frame p-6 space-y-2">
-                <span class="god-corner tl"></span><span class="god-corner br"></span>
-                <h2 class="text-2xl font-black gold-text">گالری تکمیلی اتچمنت‌های کالاف (MP &amp; BR)</h2>
-                <p class="text-xs text-[var(--text-muted)]">مجموعه اضافه‌شده بدون حذف هیچ‌یک از بخش‌های قبلی سایت.</p>
-            </div>
+        <section id="view-extra-codm" class="app-view hidden space-y-5">
+            <div class="god-frame p-6 space-y-2"><h2 class="text-2xl font-black gold-text">گان‌های بیشتر (MP &amp; BR)</h2></div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">MG42 — MP Meta</b><p class="font-mono text-[var(--text-muted)]">VDD 685mm • Recoil Booster • Krausnick 56M • 13mm 200 • Polymer Grip</p><button onclick="copyText(this.previousElementSibling.textContent,'MG42')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">DR-H — Ranked MP</b><p class="font-mono text-[var(--text-muted)]">OWC Ranger • No Stock • OWC Laser • 25 OTM Mag • Granulated Grip</p><button onclick="copyText(this.previousElementSibling.textContent,'DR-H')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">AK47 — BR Custom</b><p class="font-mono text-[var(--text-muted)]">GRU Combo • Spetsnaz PKM • 40 Round • Serpent Wrap • Skeleton Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'AK47 BR')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">Type 19 — Hybrid</b><p class="font-mono text-[var(--text-muted)]">Maritime Barrel • Light Suppressor • Polymer Grip • 35 Round Mag • Agile Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'Type 19')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">USS 9 — Rush SMG</b><p class="font-mono text-[var(--text-muted)]">First Responder • FSS Carbine Pro • 32 Round 9mm • Stippled • No Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'USS 9')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">Locus — SnD Sniper</b><p class="font-mono text-[var(--text-muted)]">MIP Light • OWC Skeleton • OWC Laser • Stippled • Stopping Power</p><button onclick="copyText(this.previousElementSibling.textContent,'Locus')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-            
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">XM4 — Test Server Buff</b><p class="font-mono text-[var(--text-muted)]">Agency Suppressor • Task Force Barrel • 50 Round Mag • Serpent Wrap • Raider Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'XM4')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">RAM7 — MP &amp; BR</b><p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • Strike Barrel • 50 Round • Stippled Grip • No Stock</p><button onclick="copyText(this.previousElementSibling.textContent,'RAM7')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-                <div class="god-frame p-5 space-y-2"><b class="gold-text">OTs 9 — Rush Meta</b><p class="font-mono text-[var(--text-muted)]">GRU Suppressor • Task Force • 40 Round Fast • Serpent Wrap • KGB Pad</p><button onclick="copyText(this.previousElementSibling.textContent,'OTs 9')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
-
-                <div class="god-frame p-5 space-y-2.5">
-                    <img src="./1798814677343.webp" onerror="this.style.display='none'" alt="AK117 MP" class="w-full h-32 object-contain rounded-xl bg-[#050508] border border-[var(--border-gold)] p-2">
-                    <b class="gold-text">AK117 — اتچمنت مولتی (MP)</b>
-                    <p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag</p>
-                    <button data-copy="Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag" onclick="copyText(this.dataset.copy,'AK117 MP')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button>
-                </div>
-                <div class="god-frame p-5 space-y-2.5">
-                    <img src="./1798814677343.webp" onerror="this.style.display='none'" alt="AK117 BR" class="w-full h-32 object-contain rounded-xl bg-[#050508] border border-[var(--border-gold)] p-2">
-                    <b class="gold-text">AK117 — اتچمنت بتل (BR)</b>
-                    <p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Sleight of Hand</p>
-                    <button data-copy="Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Sleight of Hand" onclick="copyText(this.dataset.copy,'AK117 BR')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button>
-                </div>
-</div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">AK117 — MP</b><p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag</p><button type="button" data-copy="Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag" onclick="copyText(this.dataset.copy,'AK117 MP')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">AK117 — BR</b><p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Sleight of Hand</p><button type="button" data-copy="Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Sleight of Hand" onclick="copyText(this.dataset.copy,'AK117 BR')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">MG42 — MP Meta</b><p class="font-mono text-[var(--text-muted)]">VDD 685mm • Recoil Booster • Krausnick 56M • 13mm 200 • Polymer Grip</p><button type="button" data-copy="VDD 685mm • Recoil Booster • Krausnick 56M • 13mm 200 • Polymer Grip" onclick="copyText(this.dataset.copy,'MG42')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">XM4 — Buff</b><p class="font-mono text-[var(--text-muted)]">Agency Suppressor • Task Force Barrel • 50 Round Mag • Serpent Wrap • Raider Stock</p><button type="button" data-copy="Agency Suppressor • Task Force Barrel • 50 Round Mag • Serpent Wrap • Raider Stock" onclick="copyText(this.dataset.copy,'XM4')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">RAM7 — MP/BR</b><p class="font-mono text-[var(--text-muted)]">Monolithic Suppressor • Strike Barrel • 50 Round • Stippled Grip • No Stock</p><button type="button" data-copy="Monolithic Suppressor • Strike Barrel • 50 Round • Stippled Grip • No Stock" onclick="copyText(this.dataset.copy,'RAM7')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+                <div class="god-frame p-5 space-y-2"><b class="gold-text">OTs 9 — Rush</b><p class="font-mono text-[var(--text-muted)]">GRU Suppressor • Task Force • 40 Round Fast • Serpent Wrap • KGB Pad</p><button type="button" data-copy="GRU Suppressor • Task Force • 40 Round Fast • Serpent Wrap • KGB Pad" onclick="copyText(this.dataset.copy,'OTs 9')" class="gold-btn px-3 py-1.5 rounded-xl">کپی</button></div>
+            </div>
         </section>
 
-        <!-- ADDED (NON-DESTRUCTIVE): EXTRA PRACTICAL UTILITIES -->
-        <section id="view-extra-tools" class="app-view hidden view-fade space-y-5">
-            <div class="god-frame p-6 space-y-2">
-                <span class="god-corner tl"></span><span class="god-corner br"></span>
-                <h2 class="text-2xl font-black gold-text">ابزارهای تکمیلی روزمره و گیمینگ</h2>
-                <p class="text-xs text-[var(--text-muted)]">ماشین‌حساب K/D، تخمین زمان رنک، تبدیل فریم/پینگ و چک‌لیست اسکریم.</p>
-            </div>
+        <section id="view-extra-tools" class="app-view hidden space-y-5">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                 <div class="god-frame p-5 space-y-3">
                     <b class="gold-text">محاسبه K/D واقعی</b>
                     <div class="grid grid-cols-2 gap-2">
-                        <input id="kdKillsInput" type="number" value="25" placeholder="تعداد کیل" class="royal-input px-3 py-2 rounded-xl font-mono">
-                        <input id="kdDeathsInput" type="number" value="8" placeholder="تعداد مرگ" class="royal-input px-3 py-2 rounded-xl font-mono">
+                        <input id="kdKillsInput" type="number" value="25" class="royal-input px-3 py-2 rounded-xl font-mono">
+                        <input id="kdDeathsInput" type="number" value="8" class="royal-input px-3 py-2 rounded-xl font-mono">
                     </div>
-                    <button onclick="calcExtraKd()" class="gold-btn px-4 py-2 rounded-xl">محاسبه K/D</button>
+                    <button type="button" onclick="calcExtraKd()" class="gold-btn px-4 py-2 rounded-xl">محاسبه K/D</button>
                     <div id="kdExtraResult" class="font-mono text-emerald-400 font-bold">K/D: 3.13</div>
                 </div>
                 <div class="god-frame p-5 space-y-3">
-                    <b class="gold-text">چک‌لیست اسکریم کلن VØX</b>
-                    <ul class="space-y-1.5 text-[var(--text-muted)] list-disc list-inside">
-                        <li>تست پینگ و FPS روی VazNext (120 FPS)</li>
-                        <li>روشن بودن میکروفون و هماهنگی اسکواد</li>
-                        <li>آماده بودن لودآوت‌های MP و BR</li>
-                        <li>حضور ۱۰ دقیقه قبل از شروع کاستوم</li>
-                    </ul>
-                </div>
-            
-                <div class="god-frame p-5 space-y-3">
-                    <b class="gold-text text-xs">پشتیبان‌گیری و وضعیت ارتش ۳۵ نفره VØX</b>
-                    <p class="text-[var(--text-muted)]">خروجی JSON کامل لیست اعضا، رنک‌ها و امتیازها بدون حذف داده‌ها.</p>
+                    <b class="gold-text">پشتیبان‌گیری ۳۵ نفره VØX</b>
                     <div class="flex flex-wrap gap-2">
-                        <button onclick="downloadClan35JsonBackup()" class="gold-btn px-4 py-2 rounded-xl">دانلود پشتیبان JSON</button>
-                        <button onclick="exportUsersCsv()" class="ghost-btn px-4 py-2 rounded-xl">خروجی CSV</button>
+                        <button type="button" onclick="downloadClan35JsonBackup()" class="gold-btn px-4 py-2 rounded-xl">دانلود JSON</button>
+                        <button type="button" onclick="exportUsersCsv()" class="ghost-btn px-4 py-2 rounded-xl">دانلود CSV</button>
                     </div>
                 </div>
-</div>
+            </div>
         </section>
 
+        <section id="view-leader" class="app-view hidden space-y-5">
+            <div class="god-frame p-6 space-y-4">
+                <div class="flex justify-between items-center"><h2 class="text-xl font-black gold-text">پنل لیدر (علی هنری)</h2><button type="button" onclick="exportUsersCsv()" class="gold-btn px-4 py-2 rounded-xl text-xs">خروجی CSV</button></div>
+                <div class="flex gap-2"><input id="bcInput" placeholder="اعلان عمومی..." class="royal-input flex-1 px-3 py-2 rounded-xl text-xs"><button type="button" onclick="saveBroadcast()" class="gold-btn px-4 py-2 rounded-xl text-xs">انتشار</button><button type="button" onclick="clearBroadcast()" class="ghost-btn px-4 py-2 rounded-xl text-xs">حذف</button></div>
+                <div id="leaderMessagesList" class="space-y-2 text-xs"></div>
+            </div>
+        </section>
     </main>
 
     <div id="authGate" class="hidden fixed inset-0 z-50 bg-[#030305]/95 flex items-center justify-center p-4">
         <div class="god-frame w-full max-w-md p-6 space-y-4">
-            <div class="flex justify-between"><h3 class="font-black gold-text">ورود لیدر</h3><button onclick="authGate.classList.add('hidden')" class="ghost-btn px-2.5 py-1 rounded-lg text-xs">✕</button></div>
+            <div class="flex justify-between"><h3 class="font-black gold-text">ورود لیدر</h3><button type="button" onclick="document.getElementById('authGate').classList.add('hidden')" class="ghost-btn px-2.5 py-1 rounded-lg text-xs">✕</button></div>
             <form onsubmit="handleLeaderLogin(event)" class="space-y-2.5">
                 <input id="leaderNationalIdInput" required maxlength="10" placeholder="کد ملی لیدر" class="royal-input w-full px-3 py-2 rounded-xl text-xs font-mono" dir="ltr">
                 <div class="grid grid-cols-2 gap-2"><input id="leaderFirstNameInput" required placeholder="نام" class="royal-input px-3 py-2 rounded-xl text-xs"><input id="leaderLastNameInput" required placeholder="نام خانوادگی" class="royal-input px-3 py-2 rounded-xl text-xs"></div>
@@ -525,8 +363,8 @@
     <div id="installGuideModal" class="hidden fixed inset-0 z-[70] bg-[#030305]/92 flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
         <div class="god-frame w-full max-w-md p-6 space-y-3 text-xs">
             <h3 class="text-base font-black gold-text">نصب اپلیکیشن aliverse.ir</h3>
-            <p class="text-[var(--text-muted)]">اگر در Chrome پیام «نمی‌توان این برنامه را نصب کرد» می‌آید، دلیلش معمولاً <b>کش قدیمی Service Worker</b> یا <b>نبود <code>manifest.json</code> / <code>1798812351961.jpg</code> در ریشه دامنه</b> است. پس از آپلود هر ۳ فایل در مخزن، تب را ببندید و در Incognito باز کنید؛ یا از منوی Chrome گزینه <b>Add to Home screen</b> را بزنید.</p>
-            <button onclick="installGuideModal.classList.add('hidden')" class="gold-btn w-full py-2 rounded-xl">بستن</button>
+            <p class="text-[var(--text-muted)]">در Chrome منوی سه‌نقطه → <b>Add to Home screen / Install app</b> و در Safari → <b>Add to Home Screen</b> را بزنید.</p>
+            <button type="button" onclick="document.getElementById('installGuideModal').classList.add('hidden')" class="gold-btn w-full py-2 rounded-xl">بستن</button>
         </div>
     </div>
 
@@ -534,72 +372,35 @@
 
     <script>
         const SEED_35 = [{"id": "vox-01", "ign": "VØX・Ali亗", "role": "Leader", "level": 350, "brLeg": 14, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 420, "kd": 2.85}, {"id": "vox-02", "ign": "VØX・Shadow亗", "role": "Co-Leader", "level": 347, "brLeg": 13, "mpLeg": 14, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 411, "kd": 2.81}, {"id": "vox-03", "ign": "VØX・Ghost亗", "role": "Officer", "level": 344, "brLeg": 12, "mpLeg": 12, "mpRank": "Top 5000", "brRank": "Legendary", "missionPts": 402, "kd": 2.77}, {"id": "vox-04", "ign": "VØX・Vanta亗", "role": "Officer", "level": 341, "brLeg": 11, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 393, "kd": 2.73}, {"id": "vox-05", "ign": "VØX・Reza亗", "role": "Officer", "level": 338, "brLeg": 10, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 384, "kd": 2.69}, {"id": "vox-06", "ign": "VØX・Parsa亗", "role": "Rusher", "level": 335, "brLeg": 9, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 375, "kd": 2.65}, {"id": "vox-07", "ign": "VØX・Amir", "role": "BR Captain", "level": 332, "brLeg": 8, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 366, "kd": 2.61}, {"id": "vox-08", "ign": "VØX・Sina", "role": "Member", "level": 329, "brLeg": 7, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 357, "kd": 2.57}, {"id": "vox-09", "ign": "VØX・Kian", "role": "Sniper", "level": 326, "brLeg": 6, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 348, "kd": 2.53}, {"id": "vox-10", "ign": "VØX・Aria", "role": "Rusher", "level": 323, "brLeg": 14, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 339, "kd": 2.49}, {"id": "vox-11", "ign": "VØX・Nima", "role": "BR Captain", "level": 320, "brLeg": 13, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 330, "kd": 2.45}, {"id": "vox-12", "ign": "VØX・Armin", "role": "Member", "level": 317, "brLeg": 12, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 321, "kd": 2.41}, {"id": "vox-13", "ign": "VØX・Dorsa", "role": "Sniper", "level": 314, "brLeg": 11, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 312, "kd": 2.37}, {"id": "vox-14", "ign": "VØX・Rayan", "role": "Rusher", "level": 311, "brLeg": 10, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 303, "kd": 2.33}, {"id": "vox-15", "ign": "VØX・Taha", "role": "BR Captain", "level": 308, "brLeg": 9, "mpLeg": 10, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 294, "kd": 2.29}, {"id": "vox-16", "ign": "VØX・Mahdi", "role": "Member", "level": 305, "brLeg": 8, "mpLeg": 8, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 285, "kd": 2.25}, {"id": "vox-17", "ign": "VØX・Erfan", "role": "Sniper", "level": 302, "brLeg": 7, "mpLeg": 6, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 276, "kd": 2.21}, {"id": "vox-18", "ign": "VØX・Pouya", "role": "Rusher", "level": 299, "brLeg": 6, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 267, "kd": 2.17}, {"id": "vox-19", "ign": "VØX・Kourosh", "role": "BR Captain", "level": 296, "brLeg": 14, "mpLeg": 13, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 258, "kd": 2.13}, {"id": "vox-20", "ign": "VØX・Soroush", "role": "Member", "level": 293, "brLeg": 13, "mpLeg": 11, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 249, "kd": 2.09}, {"id": "vox-21", "ign": "VØX・Farhad", "role": "Sniper", "level": 290, "brLeg": 12, "mpLeg": 9, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 240, "kd": 2.05}, {"id": "vox-22", "ign": "VØX・Milad", "role": "Rusher", "level": 287, "brLeg": 11, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Grand Master", "missionPts": 231, "kd": 2.01}, {"id": "vox-23", "ign": "VØX・Sepehr", "role": "BR Captain", "level": 284, "brLeg": 10, "mpLeg": 16, "mpRank": "Legendary", "brRank": "Master", "missionPts": 222, "kd": 1.97}, {"id": "vox-24", "ign": "VØX・Omid", "role": "Member", "level": 281, "brLeg": 9, "mpLeg": 14, "mpRank": "Legendary", "brRank": "Legendary", "missionPts": 213, "kd": 1.93}, {"id": "vox-25", "ign": "VØX・Hamed", "role": "Sniper", "level": 278, "brLeg": 8, "mpLeg": 12, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 204, "kd": 1.89}, {"id": "vox-26", "ign": "VØX・Behzad", "role": "Rusher", "level": 275, "brLeg": 7, "mpLeg": 10, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 195, "kd": 1.85}, {"id": "vox-27", "ign": "VØX・Danial", "role": "BR Captain", "level": 272, "brLeg": 6, "mpLeg": 8, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 186, "kd": 1.81}, {"id": "vox-28", "ign": "VØX・Matin", "role": "Member", "level": 269, "brLeg": 14, "mpLeg": 6, "mpRank": "Master", "brRank": "Legendary", "missionPts": 177, "kd": 1.77}, {"id": "vox-29", "ign": "VØX・Yasin", "role": "Sniper", "level": 266, "brLeg": 13, "mpLeg": 15, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 168, "kd": 1.73}, {"id": "vox-30", "ign": "VØX・Arash", "role": "Rusher", "level": 263, "brLeg": 12, "mpLeg": 13, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 159, "kd": 1.69}, {"id": "vox-31", "ign": "VØX・Salar", "role": "BR Captain", "level": 260, "brLeg": 11, "mpLeg": 11, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 150, "kd": 1.65}, {"id": "vox-32", "ign": "VØX・Cyrus", "role": "Member", "level": 257, "brLeg": 10, "mpLeg": 9, "mpRank": "Master", "brRank": "Legendary", "missionPts": 141, "kd": 1.61}, {"id": "vox-33", "ign": "VØX・Titan", "role": "Sniper", "level": 254, "brLeg": 9, "mpLeg": 7, "mpRank": "Legendary", "brRank": "Top 5000", "missionPts": 132, "kd": 1.57}, {"id": "vox-34", "ign": "VØX・Viper", "role": "Rusher", "level": 251, "brLeg": 8, "mpLeg": 16, "mpRank": "Top 5000", "brRank": "Grand Master", "missionPts": 123, "kd": 1.53}, {"id": "vox-35", "ign": "VØX・Nova", "role": "BR Captain", "level": 248, "brLeg": 7, "mpLeg": 14, "mpRank": "Grand Master", "brRank": "Master", "missionPts": 114, "kd": 1.49}];
-        const GUNS = [
-            { mode: "MP", name: "AK117 — مولتی‌پلیر (MP Meta)", img: "./1798814677343.webp", build: "Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag" },
-            { mode: "BR", name: "AK117 — بتل‌رویال (BR Custom)", img: "./1798814677343.webp", build: "Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Disable / Sleight" },
-            { mode: "MP", name: "Fennec — Ascended", img: "./1798814677343.webp", build: "YKM Light Suppressor • No Stock • Extended Mag A • Granulated Grip Tape • Sleight of Hand" },
-            { mode: "BR", name: "BP50 — Battle Meta", img: "./1798814677343.webp", build: "Leroy 438mm • Lore 9mm 60 • Stippled Grip • Tactical Foregrip A • Agency Suppressor" },
-            { mode: "BR", name: "DL Q33 — Zealot", img: "./1798814677343.webp", build: "MIP Light • RTC Laser 7mW • FMJ • Sleight of Hand • Light Suppressor" }
-        ];
+        const GUNS = [{"mode": "MP", "name": "AK117 — مولتی‌پلیر (MP Meta)", "img": "./1798814677343.webp", "build": "Monolithic Suppressor • OWC Marksman • No Stock • OWC Laser Tactical • 48 Round Mag"}, {"mode": "BR", "name": "AK117 — بتل‌رویال (BR Custom)", "img": "./1798814677343.webp", "build": "Monolithic Suppressor • Extended Mag B • Granulated Grip Tape • RTC Laser 7mW • Sleight of Hand"}, {"mode": "MP", "name": "Fennec — Ascended", "img": "./1798814677343.webp", "build": "YKM Light Suppressor • No Stock • Extended Mag A • Granulated Grip Tape • Sleight of Hand"}, {"mode": "BR", "name": "BP50 — Battle Meta", "img": "./1798814677343.webp", "build": "Leroy 438mm • Lore 9mm 60 • Stippled Grip • Tactical Foregrip A • Agency Suppressor"}, {"mode": "BR", "name": "DL Q33 — Zealot", "img": "./1798814677343.webp", "build": "MIP Light • RTC Laser 7mW • FMJ • Sleight of Hand • Light Suppressor"}];
         const KEY_CLAN = "aliverse_clan_35_v1", KEY_RX = "aliverse_rx_best", KEY_MSGS = "aliverse_messages_db";
         const LEADER_AUTH = { nationalId: "0641113129", firstName: "علی", lastName: "هنری", email: "hly573500@gmail.com", pass: "A64@111a" };
         let deferredPrompt = null, cart = [];
 
-                (function setupInlineManifestFallback() {
-            try {
-                const link = document.querySelector('link[rel="manifest"]');
-                if (!link) return;
-                fetch(link.href, { cache: "no-store" }).then(function(r) {
-                    if (!r.ok) throw new Error("no manifest");
-                }).catch(function() {
-                    const fallbackManifest = {
-                        name: "aliverse.ir — VØX・Vanta",
-                        short_name: "aliverse.ir",
-                        start_url: "./",
-                        scope: "./",
-                        display: "standalone",
-                        background_color: "#030305",
-                        theme_color: "#030305",
-                        icons: [
-                            { src: "./1798812351961.jpg", sizes: "512x512", type: "image/jpeg", purpose: "any maskable" }
-                        ]
-                    };
-                    const blob = new Blob([JSON.stringify(fallbackManifest)], { type: "application/manifest+json" });
-                    link.href = URL.createObjectURL(blob);
-                });
-            } catch (e) {}
-        })();
-
         window.addEventListener("beforeinstallprompt", function(e) { e.preventDefault(); deferredPrompt = e; });
         async function installPWA() {
-            if (deferredPrompt) {
-                deferredPrompt.prompt();
-                try { await deferredPrompt.userChoice; } catch (err) {}
-                deferredPrompt = null;
-            } else {
-                document.getElementById("installGuideModal").classList.remove("hidden");
-            }
+            if (deferredPrompt) { deferredPrompt.prompt(); try { await deferredPrompt.userChoice; } catch (e) {} deferredPrompt = null; }
+            else document.getElementById("installGuideModal").classList.remove("hidden");
         }
         function showToast(m) {
-            const el = document.getElementById("toast");
-            el.textContent = m;
-            el.classList.remove("hidden");
-            clearTimeout(window._t);
-            window._t = setTimeout(function() { el.classList.add("hidden"); }, 2400);
+            const el = document.getElementById("toast"); el.textContent = m; el.classList.remove("hidden");
+            clearTimeout(window._t); window._t = setTimeout(function() { el.classList.add("hidden"); }, 2400);
         }
         function copyText(t, l) {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(t).catch(function() {});
-            }
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).catch(function() {});
             showToast((l || "متن") + " کپی شد");
         }
         function switchView(id) {
             document.querySelectorAll(".app-view").forEach(function(v) { v.classList.add("hidden"); });
-            const target = document.getElementById("view-" + id);
-            if (target) target.classList.remove("hidden");
+            const el = document.getElementById("view-" + id);
+            if (el) el.classList.remove("hidden");
             document.querySelectorAll("[data-view]").forEach(function(b) { b.classList.toggle("active", b.dataset.view === id); });
             window.scrollTo({ top: 0, behavior: "smooth" });
         }
+        document.addEventListener("click", function(ev) {
+            const btn = ev.target.closest("[data-view]");
+            if (btn && btn.dataset.view) switchView(btn.dataset.view);
+        });
 
         const THEMES = [
             { id: "royal", label: "طلایی", dot: "linear-gradient(135deg,#BF953F,#FCF6BA)" },
@@ -616,379 +417,119 @@
         function cycleTheme() {
             const cur = localStorage.getItem("aliverse_theme") || "royal";
             const idx = THEMES.findIndex(function(x) { return x.id === cur; });
-            const nxt = THEMES[(idx + 1) % THEMES.length];
-            applyTheme(nxt.id);
-            showToast("تم: " + nxt.label);
+            applyTheme(THEMES[(idx + 1) % THEMES.length].id);
         }
-        applyTheme(localStorage.getItem("aliverse_theme") || "royal");
 
         function getClan35() {
-            try {
-                const r = JSON.parse(localStorage.getItem(KEY_CLAN));
-                if (Array.isArray(r) && r.length) return r;
-            } catch (e) {}
-            localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35));
-            return SEED_35.slice();
+            try { const r = JSON.parse(localStorage.getItem(KEY_CLAN)); if (Array.isArray(r) && r.length) return r; } catch (e) {}
+            localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35)); return SEED_35.slice();
         }
-        function resetClan35Seed() {
-            localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35));
-            renderClanLeaderboard();
-            showToast("لیست ۳۵ نفره بازنشانی شد");
-        }
-        function calcScore(m) {
-            return (m.level || 0) * 2 + (m.brLeg || 0) * 150 + (m.mpLeg || 0) * 150 + (m.missionPts || 0) + (m.mpRank === "Top 5000" ? 600 : 350);
-        }
+        function resetClan35Seed() { localStorage.setItem(KEY_CLAN, JSON.stringify(SEED_35)); renderClanLeaderboard(); showToast("لیست ۳۵ نفره بازنشانی شد"); }
+        function calcScore(m) { return (m.level || 0) * 2 + (m.brLeg || 0) * 150 + (m.mpLeg || 0) * 150 + (m.missionPts || 0) + (m.mpRank === "Top 5000" ? 600 : 350); }
         function renderClanLeaderboard() {
             const f = document.getElementById("clanRoleFilter").value;
             const raw = getClan35();
             document.getElementById("homeClanCount").textContent = raw.length;
-            const list = raw
-                .filter(function(m) { return f === "ALL" || m.role === f; })
-                .map(function(m) { return Object.assign({}, m, { score: calcScore(m) }); })
-                .sort(function(a, b) { return b.score - a.score; });
+            const list = raw.filter(function(m) { return f === "ALL" || m.role === f; }).map(function(m) { return Object.assign({}, m, { score: calcScore(m) }); }).sort(function(a, b) { return b.score - a.score; });
             document.getElementById("clanLeaderboardBody").innerHTML = list.map(function(m, i) {
-                const rankTag = i === 0 ? "👑 #1" : (i === 1 ? "🥈 #2" : (i === 2 ? "🥉 #3" : "#" + (i + 1)));
-                return '<tr>' +
-                    '<td class="py-2.5 px-2 font-mono font-bold ' + (i < 3 ? 'gold-text' : '') + '">' + rankTag + '</td>' +
-                    '<td class="py-2.5 px-2 font-bold">' + m.ign + '</td>' +
-                    '<td class="py-2.5 px-2"><span class="px-2 py-0.5 rounded-full bg-red-950/60 border border-[var(--border-gold)] text-[10px]">' + m.role + '</span></td>' +
-                    '<td class="py-2.5 px-2 font-mono">' + m.level + '</td>' +
-                    '<td class="py-2.5 px-2 font-mono text-emerald-400">' + m.kd + '</td>' +
-                    '<td class="py-2.5 px-2 font-mono text-amber-200">' + m.brLeg + ' / ' + m.mpLeg + '</td>' +
-                    '<td class="py-2.5 px-2 text-[10px]">' + m.mpRank + '</td>' +
-                    '<td class="py-2.5 px-2 font-mono font-black gold-text">' + m.score.toLocaleString("en-US") + '</td>' +
-                    '</tr>';
+                return '<tr><td class="py-2.5 px-2 font-mono font-bold">' + (i === 0 ? "👑 #1" : "#" + (i + 1)) + '</td><td class="py-2.5 px-2 font-bold">' + m.ign + '</td><td class="py-2.5 px-2">' + m.role + '</td><td class="py-2.5 px-2 font-mono">' + m.level + '</td><td class="py-2.5 px-2 font-mono text-emerald-400">' + m.kd + '</td><td class="py-2.5 px-2 font-mono">' + m.brLeg + ' / ' + m.mpLeg + '</td><td class="py-2.5 px-2">' + m.mpRank + '</td><td class="py-2.5 px-2 font-mono font-black gold-text">' + m.score.toLocaleString("en-US") + '</td></tr>';
             }).join("");
         }
         function saveMyClanProfile(e) {
             e.preventDefault();
             const list = getClan35();
-            list.unshift({
-                id: "m-" + Date.now(),
-                ign: document.getElementById("cpIgn").value.trim(),
-                role: document.getElementById("cpRole").value,
-                level: Number(document.getElementById("cpLevel").value) || 300,
-                kd: 2.4,
-                brLeg: Number(document.getElementById("cpBrLeg").value) || 0,
-                mpLeg: Number(document.getElementById("cpMpLeg").value) || 0,
-                mpRank: "Legendary",
-                brRank: "Legendary",
-                missionPts: 210
-            });
-            localStorage.setItem(KEY_CLAN, JSON.stringify(list));
-            e.target.reset();
-            renderClanLeaderboard();
-            showToast("عضو جدید اضافه شد");
+            list.unshift({ id: "m-" + Date.now(), ign: document.getElementById("cpIgn").value.trim(), role: document.getElementById("cpRole").value, level: Number(document.getElementById("cpLevel").value) || 300, kd: 2.4, brLeg: Number(document.getElementById("cpBrLeg").value) || 0, mpLeg: Number(document.getElementById("cpMpLeg").value) || 0, mpRank: "Legendary", brRank: "Legendary", missionPts: 210 });
+            localStorage.setItem(KEY_CLAN, JSON.stringify(list)); e.target.reset(); renderClanLeaderboard(); showToast("عضو جدید اضافه شد");
         }
 
         function filterGuns(mode, btn) {
             document.querySelectorAll("#view-loadouts .sub-tab").forEach(function(b) { b.classList.remove("active"); });
-            btn.classList.add("active");
-            renderGuns(mode);
+            btn.classList.add("active"); renderGuns(mode);
         }
         function renderGuns(mode) {
             const m = mode || "ALL";
-            document.getElementById("gunsGrid").innerHTML = GUNS
-                .filter(function(g) { return m === "ALL" || g.mode === m; })
-                .map(function(g) {
-                    const imgHtml = g.img ? '<img src="' + g.img + '" onerror="this.style.display=\'none\'" alt="' + g.name + '" class="w-full h-36 object-contain rounded-2xl bg-[#050508] border border-[var(--border-gold)] p-2">' : '';
-                    return '<div class="god-frame p-5 space-y-3">' +
-                        imgHtml +
-                        '<div class="flex justify-between items-center"><h3 class="font-black gold-text">' + g.name + '</h3>' +
-                        '<span class="text-[10px] px-2 py-0.5 rounded-full bg-red-950 border border-[var(--border-gold)]">' + g.mode + '</span></div>' +
-                        '<p class="text-xs font-mono text-[var(--text-muted)] leading-6">' + g.build + '</p>' +
-                        '<button data-copy="' + g.build + '" data-label="اتچمنت ' + g.name + '" onclick="copyText(this.dataset.copy, this.dataset.label)" class="gold-btn px-4 py-2 rounded-xl text-xs">کپی اتچمنت</button>' +
-                        '</div>';
-                }).join("");
+            document.getElementById("gunsGrid").innerHTML = GUNS.filter(function(g) { return m === "ALL" || g.mode === m; }).map(function(g) {
+                return '<div class="god-frame p-5 space-y-3"><img src="' + g.img + '" onerror="this.style.display=\'none\'" alt="' + g.name + '" class="w-full h-36 object-contain rounded-2xl bg-[#050508] border border-[var(--border-gold)] p-2"><div class="flex justify-between items-center"><h3 class="font-black gold-text">' + g.name + '</h3><span class="text-[10px] px-2 py-0.5 rounded-full bg-red-950 border border-[var(--border-gold)]">' + g.mode + '</span></div><p class="text-xs font-mono text-[var(--text-muted)]">' + g.build + '</p><button type="button" data-copy="' + g.build + '" data-label="اتچمنت ' + g.name + '" onclick="copyText(this.dataset.copy, this.dataset.label)" class="gold-btn px-4 py-2 rounded-xl text-xs">کپی اتچمنت</button></div>';
+            }).join("");
         }
 
         let rxState = "idle", rxTimer = null, rxStart = 0, cpsCount = 0, cpsActive = false, board = Array(9).fill(""), rakat = 0, tasbih = 0;
-        function loadRxBest() {
-            const b = localStorage.getItem(KEY_RX);
-            const t = b ? b + " ms" : "-- ms";
-            document.getElementById("rxBest").textContent = t;
-            document.getElementById("homeBestReaction").textContent = t;
-        }
+        function loadRxBest() { const b = localStorage.getItem(KEY_RX); const t = b ? b + " ms" : "-- ms"; document.getElementById("rxBest").textContent = t; document.getElementById("homeBestReaction").textContent = t; }
         function handleReactionClick() {
             const rxBox = document.getElementById("rxBox");
-            if (rxState === "idle" || rxState === "done") {
-                rxState = "waiting"; rxBox.style.background = "#450a0a"; rxBox.textContent = "صبر کن...";
-                rxTimer = setTimeout(function() {
-                    rxState = "ready"; rxStart = performance.now(); rxBox.style.background = "#064e3b"; rxBox.textContent = "بزن!";
-                }, 1100 + Math.random() * 1800);
-            } else if (rxState === "waiting") {
-                clearTimeout(rxTimer); rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = "زود زدی!";
-            } else {
-                const ms = Math.round(performance.now() - rxStart);
-                rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = ms + " ms";
-                const p = Number(localStorage.getItem(KEY_RX));
-                if (!p || ms < p) localStorage.setItem(KEY_RX, String(ms));
-                loadRxBest();
-            }
+            if (rxState === "idle" || rxState === "done") { rxState = "waiting"; rxBox.style.background = "#450a0a"; rxBox.textContent = "صبر کن..."; rxTimer = setTimeout(function() { rxState = "ready"; rxStart = performance.now(); rxBox.style.background = "#064e3b"; rxBox.textContent = "بزن!"; }, 1100 + Math.random() * 1800); }
+            else if (rxState === "waiting") { clearTimeout(rxTimer); rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = "زود زدی!"; }
+            else { const ms = Math.round(performance.now() - rxStart); rxState = "done"; rxBox.style.background = "#0b0b12"; rxBox.textContent = ms + " ms"; const p = Number(localStorage.getItem(KEY_RX)); if (!p || ms < p) localStorage.setItem(KEY_RX, String(ms)); loadRxBest(); }
         }
-        function hitCps() {
-            if (!cpsActive) {
-                cpsActive = true; cpsCount = 0;
-                setTimeout(function() {
-                    cpsActive = false;
-                    document.getElementById("cpsRes").textContent = "سرعت: " + (cpsCount / 5).toFixed(1) + " CPS";
-                }, 5000);
-            }
-            cpsCount++;
-            document.getElementById("cpsCount").textContent = cpsCount;
-        }
-        function calcEdpi() {
-            const e = Math.round((Number(document.getElementById("edpiDpi").value) || 0) * (Number(document.getElementById("edpiSens").value) || 0));
-            document.getElementById("edpiResult").textContent = e;
-            document.getElementById("edpiStyle").textContent = e < 900 ? "دقیق" : (e <= 1800 ? "متعادل" : "سریع");
-        }
-        function calcBmi() {
-            const h = (Number(document.getElementById("bmiH").value) || 175) / 100;
-            const w = Number(document.getElementById("bmiW").value) || 70;
-            document.getElementById("bmiRes").textContent = "BMI: " + (w / (h * h)).toFixed(1);
-        }
-                function generateGamerNames() {
-            const rawInput = (document.getElementById("gamerNameInput").value || "Ali").trim() || "Ali";
-            const prefix = "VØX・";
-            const glyphMaps = {
-                royal: {
-                    a:"Ʌ", b:"ẞ", c:"Ƈ", d:"Ɖ", e:"Є", f:"Ƒ", g:"Ǥ", h:"Ӈ", i:"ỉ", j:"Ｊ",
-                    k:"Ҟ", l:"Ł", m:"爪", n:"Ɲ", o:"Ø", p:"Ƥ", q:"Ｑ", r:"Я", s:"Ṩ", t:"Ҭ",
-                    u:"Ʉ", v:"ꪜ", w:"ꪝ", x:"Ӽ", y:"Ɏ", z:"乙"
-                },
-                gothic: {
-                    a:"ꪖ", b:"乃", c:"匚", d:"Ɗ", e:"モ", f:"下", g:"ム", h:"卄", i:"工", j:"Ｊ",
-                    k:"Ｋ", l:"ㄥ", m:"爪", n:"れ", o:"口", p:"ㄗ", q:"Ｑ", r:"尺", s:"Ｓ", t:"匕",
-                    u:"∪", v:"∨", w:"山", x:"メ", y:"ㄚ", z:"乙"
-                },
-                mini: {
-                    a:"ą", b:"ც", c:"ƈ", d:"ɖ", e:"ɛ", f:"ʄ", g:"ɠ", h:"ɧ", i:"ı", j:"ʝ",
-                    k:"ƙ", l:"Ɩ", m:"ɱ", n:"ŋ", o:"ơ", p:"℘", q:"զ", r:"ཞ", s:"ʂ", t:"ɬ",
-                    u:"ų", v:"۷", w:"ῳ", x:"ҳ", y:"ყ", z:"ʑ"
-                },
-                cyrillic: {
-                    a:"Ѧ", b:"Б", c:"Ȼ", d:"Д", e:"Э", f:"Ғ", g:"Ҕ", h:"Һ", i:"Ḯ", j:"Ј",
-                    k:"Ҡ", l:"Л", m:"Ӎ", n:"И", o:"Ѻ", p:"Р", q:"Ҩ", r:"Ȑ", s:"Ѕ", t:"Т",
-                    u:"Ѵ", v:"Ѵ", w:"Ш", x:"Х", y:"Ү", z:"Ȥ"
-                },
-                alt: {
-                    a:"Ⱥ", b:"Ƀ", c:"Ç", d:"Ð", e:"Ę", f:"Ʒ", g:"Ɠ", h:"Ħ", i:"ī", j:"ɉ",
-                    k:"Ӄ", l:"Ŀ", m:"ꪑ", n:"ղ", o:"Ơ", p:"や", q:"Ʀ", r:"Ɍ", s:"Ş", t:"Ⱦ",
-                    u:"น", v:"ꪜ", w:"ꪝ", x:"ӽ", y:"Ɣ", z:"Ƶ"
-                }
-            };
-            function stylize(str, map) {
-                return str.split("").map(function(ch) {
-                    const lower = ch.toLowerCase();
-                    if (map[lower]) return map[lower];
-                    if (map[ch]) return map[ch];
-                    return ch;
-                }).join("");
-            }
-            function withZalgo(str) {
-                return str.split("").map(function(ch) {
-                    return ch === " " ? " " : ch + "҉";
-                }).join("");
-            }
-            const cleanBase = rawInput.replace(/^VØX・/i, "").trim() || "Ali";
-            const variants = [
-                { label: "سلطنتی", tag: prefix + stylize(cleanBase, glyphMaps.royal) },
-                { label: "گوتیک", tag: prefix + stylize(cleanBase, glyphMaps.gothic) },
-                { label: "مینی", tag: prefix + stylize(cleanBase, glyphMaps.mini) },
-                { label: "سایه", tag: prefix + stylize(cleanBase, glyphMaps.cyrillic) },
-                { label: "خاص", tag: prefix + stylize(cleanBase, glyphMaps.alt) },
-                { label: "نشان‌دار", tag: prefix + withZalgo(cleanBase.toUpperCase()) },
-                { label: "اسکواد", tag: prefix + stylize(cleanBase, glyphMaps.gothic) + "亗" },
-                { label: "لیدر", tag: prefix + "♛" + stylize(cleanBase, glyphMaps.royal) + "♛" },
-                { label: "ترکیبی", tag: prefix + stylize(cleanBase, glyphMaps.mini) + "・Vanta" }
+        function hitCps() { if (!cpsActive) { cpsActive = true; cpsCount = 0; setTimeout(function() { cpsActive = false; document.getElementById("cpsRes").textContent = "سرعت: " + (cpsCount / 5).toFixed(1) + " CPS"; }, 5000); } cpsCount++; document.getElementById("cpsCount").textContent = cpsCount; }
+        function calcEdpi() { const e = Math.round((Number(document.getElementById("edpiDpi").value) || 0) * (Number(document.getElementById("edpiSens").value) || 0)); document.getElementById("edpiResult").textContent = e; document.getElementById("edpiStyle").textContent = e < 900 ? "دقیق" : (e <= 1800 ? "متعادل" : "سریع"); }
+        function calcBmi() { const h = (Number(document.getElementById("bmiH").value) || 175) / 100; const w = Number(document.getElementById("bmiW").value) || 70; document.getElementById("bmiRes").textContent = "BMI: " + (w / (h * h)).toFixed(1); }
+        function calcExtraKd() { const k = Number(document.getElementById("kdKillsInput").value) || 0; const d = Math.max(1, Number(document.getElementById("kdDeathsInput").value) || 1); document.getElementById("kdExtraResult").textContent = "K/D: " + (k / d).toFixed(2); }
+        function generateGamerNames() {
+            const raw = (document.getElementById("gamerNameInput").value || "Ali").trim() || "Ali";
+            const clean = raw.replace(/^VØX・/i, "").trim() || "Ali";
+            const map = { a:"Ʌ",b:"ẞ",c:"Ƈ",d:"Ɖ",e:"Є",f:"Ƒ",g:"Ǥ",h:"Ӈ",i:"ỉ",j:"Ｊ",k:"Ҟ",l:"Ł",m:"爪",n:"Ɲ",o:"Ø",p:"Ƥ",q:"Ｑ",r:"Я",s:"Ṩ",t:"Ҭ",u:"Ʉ",v:"ꪜ",w:"ꪝ",x:"Ӽ",y:"Ɏ",z:"乙" };
+            const st = clean.split("").map(function(c) { return map[c.toLowerCase()] || c; }).join("");
+            const out = [
+                { l: "سلطنتی", v: "VØX・" + st },
+                { l: "اسکواد", v: "VØX・" + st + "亗" },
+                { l: "لیدر", v: "VØX・♛" + st + "♛" },
+                { l: "نشان‌دار", v: "VØX・" + clean.toUpperCase().split("").map(function(c) { return c === " " ? " " : c + "҉"; }).join("") }
             ];
-            document.getElementById("gamerNamesList").innerHTML = variants.map(function(v) {
-                return '<button type="button" data-copy="' + v.tag + '" onclick="copyText(this.dataset.copy, 'تگ ' + v.label + '')" class="ghost-btn w-full p-2 rounded-xl flex justify-between items-center text-[11px] font-mono gap-2"><span class="gold-text font-bold truncate">' + v.tag + '</span><span class="text-[10px] text-[var(--text-muted)] shrink-0">' + v.label + ' • کپی</span></button>';
+            document.getElementById("gamerNamesList").innerHTML = out.map(function(x) {
+                return '<button type="button" data-copy="' + x.v + '" data-label="تگ ' + x.l + '" onclick="copyText(this.dataset.copy, this.dataset.label)" class="ghost-btn w-full p-2 rounded-xl flex justify-between text-[11px] font-mono"><span class="gold-text font-bold truncate">' + x.v + '</span><span>' + x.l + '</span></button>';
             }).join("");
         }
-        function genPass() {
-            const c = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789@#$%";
-            document.getElementById("passOut").value = Array.from({ length: 12 }, function() { return c[Math.floor(Math.random() * c.length)]; }).join("");
-        }
-        function renderTtt() {
-            document.getElementById("tttGrid").innerHTML = board.map(function(v, i) {
-                return '<div class="ttt-cell" onclick="moveTtt(' + i + ')">' + v + '</div>';
-            }).join("");
-        }
-        function checkWin(b) {
-            const wins = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
-            for (let i = 0; i < wins.length; i++) {
-                const a = wins[i][0], c = wins[i][1], d = wins[i][2];
-                if (b[a] && b[a] === b[c] && b[a] === b[d]) return b[a];
-            }
-            return b.indexOf("") !== -1 ? null : "draw";
-        }
-        function moveTtt(i) {
-            if (board[i] || checkWin(board)) return;
-            board[i] = "X";
-            let w = checkWin(board);
-            if (!w) {
-                const empty = [];
-                for (let k = 0; k < board.length; k++) if (!board[k]) empty.push(k);
-                if (empty.length) board[empty[Math.floor(Math.random() * empty.length)]] = "O";
-                w = checkWin(board);
-            }
-            renderTtt();
-            document.getElementById("tttStatus").textContent = w === "X" ? "بردی!" : (w === "O" ? "ربات برد!" : (w === "draw" ? "مساوی!" : "نوبت شما (X)"));
-        }
-        function resetTtt() {
-            board = Array(9).fill(""); renderTtt();
-            document.getElementById("tttStatus").textContent = "نوبت شما (X)";
-        }
+        function genPass() { const c = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789@#$%"; document.getElementById("passOut").value = Array.from({ length: 12 }, function() { return c[Math.floor(Math.random() * c.length)]; }).join(""); }
+        function renderTtt() { document.getElementById("tttGrid").innerHTML = board.map(function(v, i) { return '<div class="ttt-cell" onclick="moveTtt(' + i + ')">' + v + '</div>'; }).join(""); }
+        function checkWin(b) { const w = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]]; for (let i = 0; i < w.length; i++) { const [a,c,d] = w[i]; if (b[a] && b[a] === b[c] && b[a] === b[d]) return b[a]; } return b.indexOf("") !== -1 ? null : "draw"; }
+        function moveTtt(i) { if (board[i] || checkWin(board)) return; board[i] = "X"; let w = checkWin(board); if (!w) { const e = []; for (let k = 0; k < board.length; k++) if (!board[k]) e.push(k); if (e.length) board[e[Math.floor(Math.random() * e.length)]] = "O"; w = checkWin(board); } renderTtt(); document.getElementById("tttStatus").textContent = w === "X" ? "بردی!" : (w === "O" ? "ربات برد!" : (w === "draw" ? "مساوی!" : "نوبت شما (X)")); }
+        function resetTtt() { board = Array(9).fill(""); renderTtt(); document.getElementById("tttStatus").textContent = "نوبت شما (X)"; }
 
-        function addToCart(x) {
-            cart.push(x);
-            document.getElementById("cartList").innerHTML = cart.map(function(i) { return "• " + i; }).join("<br>");
-            showToast(x + " اضافه شد");
-        }
-        function checkoutCart() {
-            if (!cart.length) return showToast("سبد خالی است");
-            const m = JSON.parse(localStorage.getItem(KEY_MSGS) || "[]");
-            m.unshift({ sender: "سفارش", contact: "فروشگاه", body: cart.join("، "), date: new Date().toLocaleString("fa-IR") });
-            localStorage.setItem(KEY_MSGS, JSON.stringify(m));
-            cart = [];
-            document.getElementById("cartList").textContent = "سبد خرید خالی است.";
-            showToast("ثبت شد");
-        }
+        function addToCart(x) { cart.push(x); document.getElementById("cartList").innerHTML = cart.map(function(i) { return "• " + i; }).join("<br>"); showToast(x + " اضافه شد"); }
+        function checkoutCart() { if (!cart.length) return showToast("سبد خالی است"); const m = JSON.parse(localStorage.getItem(KEY_MSGS) || "[]"); m.unshift({ sender: "سفارش", contact: "فروشگاه", body: cart.join("، "), date: new Date().toLocaleString("fa-IR") }); localStorage.setItem(KEY_MSGS, JSON.stringify(m)); cart = []; document.getElementById("cartList").textContent = "سبد خرید خالی است."; showToast("ثبت شد"); }
 
-        const CITIES = {
-            "تهران": ["05:45","07:12","12:10","14:52","17:10","18:32"],
-            "مشهد": ["05:14","06:40","11:38","14:20","16:38","18:00"],
-            "اصفهان": ["05:40","07:03","12:04","14:50","17:08","18:28"],
-            "شیراز": ["05:35","06:56","12:00","14:50","17:09","18:26"],
-            "تبریز": ["06:10","07:38","12:30","15:08","17:25","18:50"],
-            "قم": ["05:44","07:09","12:09","14:52","17:11","18:31"]
-        };
+        const CITIES = { "تهران":["05:45","07:12","12:10","14:52","17:10","18:32"],"مشهد":["05:14","06:40","11:38","14:20","16:38","18:00"],"اصفهان":["05:40","07:03","12:04","14:50","17:08","18:28"],"شیراز":["05:35","06:56","12:00","14:50","17:09","18:26"],"تبریز":["06:10","07:38","12:30","15:08","17:25","18:50"],"قم":["05:44","07:09","12:09","14:52","17:11","18:31"] };
         const PN = ["صبح","طلوع","ظهر","عصر","مغرب","عشا"];
-        function updateCityData() {
-            const c = document.getElementById("citySelect").value;
-            const t = CITIES[c] || CITIES["تهران"];
-            document.getElementById("prayerGrid").innerHTML = t.map(function(x, i) {
-                return '<div class="p-2 rounded-xl bg-[#07070b] border border-white/10"><div class="text-[10px]">' + PN[i] + '</div><b class="font-mono gold-text">' + x + '</b></div>';
-            }).join("");
-        }
-        function incRakat() { document.getElementById("rakatCount").textContent = ++rakat; }
-        function resetRakat() { rakat = 0; document.getElementById("rakatCount").textContent = 0; }
-        function incTasbih() {
-            tasbih = (tasbih + 1) % 100;
-            document.getElementById("tasbihCount").textContent = tasbih;
-            document.getElementById("tasbihLabel").textContent = tasbih < 34 ? "الله اکبر (۳۴)" : (tasbih < 67 ? "الحمدلله (۳۳)" : "سبحان الله (۳۳)");
-        }
-        function resetTasbih() { tasbih = 0; document.getElementById("tasbihCount").textContent = 0; }
+        function updateCityData() { const c = document.getElementById("citySelect").value; const t = CITIES[c] || CITIES["تهران"]; document.getElementById("prayerGrid").innerHTML = t.map(function(x, i) { return '<div class="p-2 rounded-xl bg-[#07070b] border border-white/10"><div class="text-[10px]">' + PN[i] + '</div><b class="font-mono gold-text">' + x + '</b></div>'; }).join(""); }
+        function incRakat() { document.getElementById("rakatCount").textContent = ++rakat; } function resetRakat() { rakat = 0; document.getElementById("rakatCount").textContent = 0; }
+        function incTasbih() { tasbih = (tasbih + 1) % 100; document.getElementById("tasbihCount").textContent = tasbih; document.getElementById("tasbihLabel").textContent = tasbih < 34 ? "الله اکبر (۳۴)" : (tasbih < 67 ? "الحمدلله (۳۳)" : "سبحان الله (۳۳)"); } function resetTasbih() { tasbih = 0; document.getElementById("tasbihCount").textContent = 0; }
         function playAzanChime() { showToast("یادآور اذان فعال شد"); }
-        function tick() {
-            const n = new Date();
-            document.getElementById("relClockBig").textContent = n.toLocaleTimeString("en-GB");
-            try {
-                document.getElementById("calShamsi").textContent = new Intl.DateTimeFormat("fa-IR", { dateStyle: "full" }).format(n);
-                document.getElementById("calGhamari").textContent = new Intl.DateTimeFormat("fa-IR-u-ca-islamic", { dateStyle: "full" }).format(n);
-            } catch (e) {}
-            document.getElementById("calMiladi").textContent = n.toLocaleDateString("en-US");
-        }
+        function tick() { const n = new Date(); document.getElementById("relClockBig").textContent = n.toLocaleTimeString("en-GB"); try { document.getElementById("calShamsi").textContent = new Intl.DateTimeFormat("fa-IR", { dateStyle: "full" }).format(n); document.getElementById("calGhamari").textContent = new Intl.DateTimeFormat("fa-IR-u-ca-islamic", { dateStyle: "full" }).format(n); } catch (e) {} document.getElementById("calMiladi").textContent = n.toLocaleDateString("en-US"); }
 
         function openAuthGate() { document.getElementById("authGate").classList.remove("hidden"); }
         function handleLeaderLogin(e) {
             e.preventDefault();
-            const ok =
-                document.getElementById("leaderNationalIdInput").value.trim() === LEADER_AUTH.nationalId &&
-                document.getElementById("leaderFirstNameInput").value.trim() === LEADER_AUTH.firstName &&
-                document.getElementById("leaderLastNameInput").value.trim() === LEADER_AUTH.lastName &&
-                document.getElementById("leaderEmailInput").value.trim().toLowerCase() === LEADER_AUTH.email &&
-                document.getElementById("leaderPassInput").value.trim() === LEADER_AUTH.pass;
+            const ok = document.getElementById("leaderNationalIdInput").value.trim() === LEADER_AUTH.nationalId && document.getElementById("leaderFirstNameInput").value.trim() === LEADER_AUTH.firstName && document.getElementById("leaderLastNameInput").value.trim() === LEADER_AUTH.lastName && document.getElementById("leaderEmailInput").value.trim().toLowerCase() === LEADER_AUTH.email && document.getElementById("leaderPassInput").value.trim() === LEADER_AUTH.pass;
             if (!ok) return showToast("اطلاعات لیدر اشتباه است");
             document.getElementById("authGate").classList.add("hidden");
-            document.getElementById("navLeaderBtn").classList.remove("hidden");
-            document.getElementById("navLeaderBtn").classList.add("flex");
+            document.getElementById("navLeaderBtn").classList.remove("hidden"); document.getElementById("navLeaderBtn").classList.add("flex");
             document.getElementById("mNavLeaderBtn").classList.remove("hidden");
             document.getElementById("headerAuthOpenBtn").classList.add("hidden");
-            document.getElementById("headerUserPill").classList.remove("hidden");
-            document.getElementById("headerUserPill").classList.add("flex");
-            document.getElementById("headerUserName").textContent = "علی هنری";
-            switchView("leader");
+            document.getElementById("headerUserPill").classList.remove("hidden"); document.getElementById("headerUserPill").classList.add("flex");
+            document.getElementById("headerUserName").textContent = "علی هنری"; switchView("leader");
         }
-        function logoutUser() {
-            document.getElementById("navLeaderBtn").classList.add("hidden");
-            document.getElementById("mNavLeaderBtn").classList.add("hidden");
-            document.getElementById("headerUserPill").classList.add("hidden");
-            document.getElementById("headerAuthOpenBtn").classList.remove("hidden");
-            switchView("home");
-        }
+        function logoutUser() { document.getElementById("navLeaderBtn").classList.add("hidden"); document.getElementById("mNavLeaderBtn").classList.add("hidden"); document.getElementById("headerUserPill").classList.add("hidden"); document.getElementById("headerAuthOpenBtn").classList.remove("hidden"); switchView("home"); }
         function saveBroadcast() { localStorage.setItem("aliverse_broadcast", document.getElementById("bcInput").value.trim()); applyBroadcast(); }
         function clearBroadcast() { localStorage.removeItem("aliverse_broadcast"); applyBroadcast(); }
-        function applyBroadcast() {
-            const v = localStorage.getItem("aliverse_broadcast") || "";
-            const b = document.getElementById("broadcastBanner");
-            b.classList.toggle("hidden", !v);
-            b.textContent = v;
-        }
-        function exportUsersCsv() {
-            const csvText = "﻿name,role,level,kd\n" + getClan35().map(function(m) {
-                return [m.ign, m.role, m.level, m.kd].join(",");
-            }).join("\n");
-            const a = document.createElement("a");
-            a.href = URL.createObjectURL(new Blob([csvText], { type: "text/csv;charset=utf-8;" }));
-            a.download = "vox_clan_35.csv";
-            a.click();
-        }
-        function handlePhotoUpload(e) {
-            const f = e.target.files && e.target.files[0];
-            if (!f) return;
-            const r = new FileReader();
-            r.onload = function(ev) {
-                localStorage.setItem("aliverse_leader_photo", ev.target.result);
-                document.getElementById("heroAvatarImg").src = ev.target.result;
-            };
-            r.readAsDataURL(f);
-        }
-        function handlePcPhotoUpload(e) {
-            const f = e.target.files && e.target.files[0];
-            if (!f) return;
-            const r = new FileReader();
-            r.onload = function(ev) {
-                localStorage.setItem("aliverse_pc_photo", ev.target.result);
-                document.getElementById("pcRigImg").src = ev.target.result;
-            };
-            r.readAsDataURL(f);
-        }
+        function applyBroadcast() { const v = localStorage.getItem("aliverse_broadcast") || ""; const b = document.getElementById("broadcastBanner"); b.classList.toggle("hidden", !v); b.textContent = v; }
+        function exportUsersCsv() { const csv = "\ufeffname,role,level,kd\n" + getClan35().map(function(m) { return [m.ign, m.role, m.level, m.kd].join(","); }).join("\n"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8;" })); a.download = "vox_clan_35.csv"; a.click(); }
+        function downloadClan35JsonBackup() { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(getClan35(), null, 2)], { type: "application/json;charset=utf-8;" })); a.download = "vox_clan_35_backup.json"; a.click(); }
+        function handlePhotoUpload(e) { const f = e.target.files && e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = function(ev) { localStorage.setItem("aliverse_leader_photo", ev.target.result); document.getElementById("heroAvatarImg").src = ev.target.result; }; r.readAsDataURL(f); }
+        function handlePcPhotoUpload(e) { const f = e.target.files && e.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = function(ev) { localStorage.setItem("aliverse_pc_photo", ev.target.result); document.getElementById("pcRigImg").src = ev.target.result; }; r.readAsDataURL(f); }
 
-        const cv = document.getElementById("royalCanvas"), cx = cv.getContext("2d");
-        let pts = [];
-        function rz() { cv.width = window.innerWidth; cv.height = window.innerHeight; }
-        window.addEventListener("resize", rz); rz();
+        const cv = document.getElementById("royalCanvas"), cx = cv.getContext("2d"); let pts = [];
+        function rz() { cv.width = window.innerWidth; cv.height = window.innerHeight; } window.addEventListener("resize", rz); rz();
         for (let i = 0; i < 36; i++) pts.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: Math.random() * 2 + 0.6, vy: Math.random() * 0.6 + 0.2, c: i % 3 ? "252,246,186" : "220,38,38" });
-        (function lp() {
-            cx.clearRect(0, 0, cv.width, cv.height);
-            pts.forEach(function(p) {
-                p.y -= p.vy;
-                if (p.y < 0) p.y = cv.height;
-                cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                cx.fillStyle = "rgba(" + p.c + ",0.5)"; cx.fill();
-            });
-            requestAnimationFrame(lp);
-        })();
+        (function lp() { cx.clearRect(0, 0, cv.width, cv.height); pts.forEach(function(p) { p.y -= p.vy; if (p.y < 0) p.y = cv.height; cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, Math.PI * 2); cx.fillStyle = "rgba(" + p.c + ",0.5)"; cx.fill(); }); requestAnimationFrame(lp); })();
 
-        renderClanLeaderboard();
-        renderGuns("ALL");
-        loadRxBest();
-        calcEdpi();
-        calcBmi();
-        generateGamerNames();
-        genPass();
-        renderTtt();
-        updateCityData();
-        applyBroadcast();
-        tick();
-        setInterval(tick, 1000);
-        document.getElementById("quickNote").value = localStorage.getItem("aliverse_note") || "";
+        document.addEventListener("DOMContentLoaded", function() {
+            applyTheme(localStorage.getItem("aliverse_theme") || "royal");
+            [renderClanLeaderboard, function() { renderGuns("ALL"); }, loadRxBest, calcEdpi, calcBmi, generateGamerNames, genPass, renderTtt, updateCityData, applyBroadcast, tick, function() { const q = document.getElementById("quickNote"); if (q) q.value = localStorage.getItem("aliverse_note") || ""; }].forEach(function(fn) { try { fn(); } catch (e) {} });
+        });
+        setInterval(function() { try { tick(); } catch (e) {} }, 1000);
         if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-            window.addEventListener("load", function() {
-                navigator.serviceWorker.register("./sw.js").catch(function() {});
-            });
+            window.addEventListener("load", function() { navigator.serviceWorker.register("./sw.js").catch(function() {}); });
         }
     </script>
 </body>
